@@ -43,6 +43,7 @@ One finding is especially easy to inspect. Compare [the front of folio 100](http
 21. [Two rows, two wheels](notes/21-rows.md) follows two complete plant labels from 88r and 99v back to two different sky wheels.
 22. [Can we find autumn with the headings hidden?](notes/22-autumn.md) checks whether an order learned on one subject predicts the order on another.
 23. [Mica, liquorice and the missing question](notes/23-taste.md) finds a repeated question in a Chinese text and tests a proposed match against the rest of the Voynich passages.
+24. [Who stands in the middle?](notes/24-middle.md) tries a practical reading of two diagrams on a single sheet and distinguishes a join from a crossing.
 
 ## Verify the saved runs
 
