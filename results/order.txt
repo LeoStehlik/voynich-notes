@@ -1,0 +1,340 @@
+
+ ZL3b-n.txt split doubtful spaces False
+training paragraphs 246 rules 2611 trim line ends False train on interior lines alone False
+S total entries 285 lines 1080
+ all 1325/2563 (51.70%) entries 249 panels 23 pairs 1016 terms 200 null mean,sd 1281.50 27.29
+  right/tie/wrong by panel 14 1 8 by pair 443 172 401
+  omit two busiest forms ['chedy', 'daiin'] 1033/1980 (52.17%)
+  shuffles: central 95% 1228 1335 at least observed 593 of 9999 upper tail (+1) 0.0594
+ middle 411/862 (47.68%) entries 99 panels 23 pairs 561 terms 153 null mean,sd 431.00 14.13
+  right/tie/wrong by panel 10 0 13 by pair 223 71 267
+  omit two busiest forms ['daiin', 'ol'] 322/652 (49.39%)
+  shuffles: central 95% 404 459 at least observed 9305 of 9999 upper tail (+1) 0.9306
+  all with ends fixed, observed and conditional mean 1325 1345.0 immovable decisions 1701
+  most tested, training for/against then transfer for/against
+   chedy qokeedy 2 1 7 11
+   chedy qokaiin 3 1 8 8
+   aiin daiin 6 3 10 5
+   chey daiin 4 3 4 11
+   chedy chey 3 1 9 5
+   ol chedy 2 1 5 9
+P total entries 44 lines 223
+ all 496/963 (51.51%) entries 43 panels 16 pairs 651 terms 158 null mean,sd 481.50 19.16
+  right/tie/wrong by panel 11 0 5 by pair 295 74 282
+  omit two busiest forms ['chor', 's'] 401/783 (51.21%)
+  shuffles: central 95% 444 518 at least observed 2370 of 9999 upper tail (+1) 0.2371
+ middle 214/392 (54.59%) entries 36 panels 15 pairs 322 terms 121 null mean,sd 196.00 12.20
+  right/tie/wrong by panel 9 1 5 by pair 163 23 136
+  omit two busiest forms ['dar', 's'] 170/320 (53.12%)
+  shuffles: central 95% 173 220 at least observed 824 of 9999 upper tail (+1) 0.0825
+  all with ends fixed, observed and conditional mean 496 478.0 immovable decisions 571
+  most tested, training for/against then transfer for/against
+   aiin dar 3 2 5 1
+   cheol aiin 5 1 2 3
+   aiin daiin 6 3 3 2
+   cheol ol 2 1 2 3
+   s chey 6 4 3 2
+   dal chor 6 2 4 1
+B total entries 78 lines 674
+ all 909/1753 (51.85%) entries 77 panels 19 pairs 856 terms 160 null mean,sd 876.50 23.17
+  right/tie/wrong by panel 10 0 9 by pair 381 130 345
+  omit two busiest forms ['chckhy', 'dar'] 774/1485 (52.12%)
+  shuffles: central 95% 831 922 at least observed 839 of 9999 upper tail (+1) 0.0840
+ middle 599/1152 (52.00%) entries 68 panels 19 pairs 679 terms 140 null mean,sd 576.00 19.21
+  right/tie/wrong by panel 10 1 8 by pair 305 98 276
+  omit two busiest forms ['chckhy', 'dy'] 504/953 (52.89%)
+  shuffles: central 95% 538 613 at least observed 1188 of 9999 upper tail (+1) 0.1189
+  all with ends fixed, observed and conditional mean 909 886.0 immovable decisions 601
+  most tested, training for/against then transfer for/against
+   shey qoky 3 2 5 5
+   chckhy shey 3 0 4 4
+   shey daiin 5 3 4 4
+   otedy qokeey 2 1 5 3
+   qokar chckhy 6 2 3 4
+   qokeey chckhy 3 2 5 2
+Extra sensitivity checks
+training paragraphs 246 rules 1139 trim line ends True train on interior lines alone False
+S total entries 285 lines 1080
+ all 545/1069 (50.98%) entries 202 panels 23 pairs 451 terms 126 null mean,sd 534.50 17.72
+  right/tie/wrong by panel 12 0 11 by pair 204 72 175
+  omit two busiest forms ['chckhy', 'chedy'] 399/776 (51.42%)
+ middle 173/363 (47.66%) entries 78 panels 23 pairs 237 terms 96 null mean,sd 181.50 9.84
+  right/tie/wrong by panel 11 2 10 by pair 101 23 113
+  omit two busiest forms ['chckhy', 'chedy'] 125/260 (48.08%)
+  all with ends fixed, observed and conditional mean 545 553.5 immovable decisions 706
+P total entries 44 lines 223
+ all 185/361 (51.25%) entries 41 panels 16 pairs 253 terms 99 null mean,sd 180.50 10.91
+  right/tie/wrong by panel 11 1 4 by pair 118 26 109
+  omit two busiest forms ['chor', 's'] 135/269 (50.19%)
+ middle 74/130 (56.92%) entries 32 panels 15 pairs 114 terms 72 null mean,sd 65.00 6.42
+  right/tie/wrong by panel 8 4 3 by pair 62 6 46
+  omit two busiest forms ['aiin', 's'] 53/97 (54.64%)
+  all with ends fixed, observed and conditional mean 185 176.0 immovable decisions 231
+B total entries 78 lines 674
+ all 315/631 (49.92%) entries 72 panels 19 pairs 336 terms 97 null mean,sd 315.50 13.39
+  right/tie/wrong by panel 8 2 9 by pair 148 44 144
+  omit two busiest forms ['chckhy', 'dar'] 246/496 (49.60%)
+ middle 208/418 (49.76%) entries 60 panels 19 pairs 275 terms 90 null mean,sd 209.00 10.58
+  right/tie/wrong by panel 8 4 7 by pair 118 43 114
+  omit two busiest forms ['chckhy', 'dar'] 167/325 (51.38%)
+  all with ends fixed, observed and conditional mean 315 316.0 immovable decisions 213
+training paragraphs 246 rules 945 trim line ends False train on interior lines alone True
+S total entries 285 lines 1080
+ all 553/1093 (50.59%) entries 199 panels 23 pairs 395 terms 124 null mean,sd 546.50 18.27
+  right/tie/wrong by panel 10 5 8 by pair 168 69 158
+  omit two busiest forms ['aiin', 'daiin'] 408/803 (50.81%)
+ middle 174/364 (47.80%) entries 80 panels 23 pairs 238 terms 99 null mean,sd 182.00 9.87
+  right/tie/wrong by panel 8 5 10 by pair 97 34 107
+  omit two busiest forms ['aiin', 'daiin'] 127/258 (49.22%)
+  all with ends fixed, observed and conditional mean 553 561.0 immovable decisions 729
+P total entries 44 lines 223
+ all 178/395 (45.06%) entries 42 panels 16 pairs 265 terms 104 null mean,sd 197.50 11.37
+  right/tie/wrong by panel 5 0 11 by pair 102 27 136
+  omit two busiest forms ['aiin', 's'] 133/299 (44.48%)
+ middle 72/157 (45.86%) entries 32 panels 15 pairs 134 terms 75 null mean,sd 78.50 7.49
+  right/tie/wrong by panel 6 0 9 by pair 58 9 67
+  omit two busiest forms ['aiin', 's'] 52/115 (45.22%)
+  all with ends fixed, observed and conditional mean 178 184.5 immovable decisions 238
+B total entries 78 lines 674
+ all 356/733 (48.57%) entries 75 panels 19 pairs 347 terms 113 null mean,sd 366.50 15.59
+  right/tie/wrong by panel 7 0 12 by pair 139 58 150
+  omit two busiest forms ['dal', 'dar'] 279/572 (48.78%)
+ middle 234/482 (48.55%) entries 61 panels 19 pairs 286 terms 99 null mean,sd 241.00 12.24
+  right/tie/wrong by panel 7 1 11 by pair 116 43 127
+  omit two busiest forms ['daiin', 'dar'] 183/377 (48.54%)
+  all with ends fixed, observed and conditional mean 356 363.0 immovable decisions 251
+
+Exploratory controls by IVTFF H field and gathering
+ proposed hands H [('1', 178), ('2', 42), ('3', 15), ('5', 11)]
+ proposed hands P [('1', 44)]
+ proposed hands S [('3', 272), ('@', 13)]
+ proposed hands B [('2', 78)]
+P hand 1 same herbal training 178 entries 1537 rules all 290/619 (46.85%) middle 120/235 (51.06%)
+P hand 1 other herbal training 68 entries 575 rules all 106/185 (57.30%) middle 35/72 (48.61%)
+B hand 2 same herbal training 42 entries 282 rules all 201/363 (55.37%) middle 133/257 (51.75%)
+B hand 2 other herbal training 204 entries 1731 rules all 466/942 (49.47%) middle 309/609 (50.74%)
+S hand 3 same herbal training 15 entries 2 rules all 1/4 (25.00%) middle 0/1 (0.00%)
+S hand 3 other herbal training 231 entries 2416 rules all 1093/2144 (50.98%) middle 336/721 (46.60%)
+H within subject, set aside one sheet at a time all 2715/5428 (50.02%) middle 1460/3032 (48.15%)
+P within subject, set aside one sheet at a time all 42/88 (47.73%) middle 18/37 (48.65%)
+B within subject, set aside one sheet at a time all 1213/2398 (50.58%) middle 756/1561 (48.43%)
+S within subject, set aside one sheet at a time all 1855/3453 (53.72%) middle 574/1137 (50.48%)
+P gathering O vs all herbals all 226/430 (52.56%) middle 100/179 (55.87%)
+P gathering O vs different gathering herbals all 210/395 (53.16%) middle 92/166 (55.42%)
+P gathering S vs all herbals all 270/533 (50.66%) middle 114/213 (53.52%)
+P gathering S vs different gathering herbals all 270/533 (50.66%) middle 114/213 (53.52%)
+
+Exploratory: group unlike forms by their outer characters
+Hide 1 characters at end rules 3180
+S all 1899/3789 (50.12%) middle 607/1255 (48.37%)
+P all 587/1115 (52.65%) middle 251/475 (52.84%)
+B all 1236/2406 (51.37%) middle 791/1540 (51.36%)
+Hide 2 characters at end rules 3934
+S all 2712/5055 (53.65%) middle 741/1524 (48.62%)
+P all 915/1713 (53.42%) middle 320/620 (51.61%)
+B all 1482/2835 (52.28%) middle 910/1756 (51.82%)
+Hide 1 characters at start rules 3267
+S all 2241/4223 (53.07%) middle 601/1197 (50.21%)
+P all 675/1319 (51.18%) middle 282/521 (54.13%)
+B all 1291/2567 (50.29%) middle 781/1604 (48.69%)
+Hide 2 characters at start rules 3673
+S all 2842/5403 (52.60%) middle 673/1391 (48.38%)
+P all 922/1859 (49.60%) middle 319/657 (48.55%)
+B all 1559/3008 (51.83%) middle 890/1776 (50.11%)
+
+ ZL3b-n.txt split doubtful spaces True
+training paragraphs 246 rules 3666 trim line ends False train on interior lines alone False
+S total entries 285 lines 1080
+ all 2448/4771 (51.31%) entries 271 panels 23 pairs 1636 terms 247 null mean,sd 2385.50 39.99
+  right/tie/wrong by panel 14 0 9 by pair 717 265 654
+  omit two busiest forms ['aiin', 'daiin'] 2009/3906 (51.43%)
+ middle 797/1607 (49.60%) entries 112 panels 23 pairs 979 terms 190 null mean,sd 803.50 21.96
+  right/tie/wrong by panel 11 0 12 by pair 416 132 431
+  omit two busiest forms ['daiin', 'y'] 648/1296 (50.00%)
+  all with ends fixed, observed and conditional mean 2448 2454.5 immovable decisions 3164
+P total entries 44 lines 223
+ all 762/1490 (51.14%) entries 44 panels 16 pairs 986 terms 189 null mean,sd 745.00 24.23
+  right/tie/wrong by panel 9 1 6 by pair 452 112 422
+  omit two busiest forms ['aiin', 'chor'] 634/1252 (50.64%)
+ middle 305/571 (53.42%) entries 37 panels 15 pairs 474 terms 139 null mean,sd 285.50 15.03
+  right/tie/wrong by panel 8 3 4 by pair 239 32 203
+  omit two busiest forms ['aiin', 'chol'] 243/458 (53.06%)
+  all with ends fixed, observed and conditional mean 762 742.5 immovable decisions 919
+B total entries 78 lines 674
+ all 1504/2931 (51.31%) entries 77 panels 19 pairs 1320 terms 197 null mean,sd 1465.50 31.41
+  right/tie/wrong by panel 14 0 5 by pair 571 202 547
+  omit two busiest forms ['or', 'y'] 1299/2552 (50.90%)
+ middle 950/1871 (50.77%) entries 71 panels 19 pairs 1063 terms 174 null mean,sd 935.50 25.42
+  right/tie/wrong by panel 10 2 7 by pair 461 154 448
+  omit two busiest forms ['dy', 'y'] 815/1624 (50.18%)
+  all with ends fixed, observed and conditional mean 1504 1489.5 immovable decisions 1060
+
+ IT2a-n.txt split doubtful spaces False
+training paragraphs 251 rules 3400 trim line ends False train on interior lines alone False
+S total entries 285 lines 1079
+ all 1951/3754 (51.97%) entries 259 panels 23 pairs 1429 terms 229 null mean,sd 1877.00 35.63
+  right/tie/wrong by panel 18 0 5 by pair 641 210 578
+  omit two busiest forms ['daiin', 'ol'] 1604/3087 (51.96%)
+  shuffles: central 95% 1809 1946 at least observed 183 of 9999 upper tail (+1) 0.0184
+ middle 578/1143 (50.57%) entries 110 panels 23 pairs 743 terms 169 null mean,sd 571.50 18.41
+  right/tie/wrong by panel 11 0 12 by pair 321 103 319
+  omit two busiest forms ['daiin', 'ol'] 471/922 (51.08%)
+  shuffles: central 95% 535 607 at least observed 3708 of 9999 upper tail (+1) 0.3709
+  all with ends fixed, observed and conditional mean 1951 1944.5 immovable decisions 2611
+  most tested, training for/against then transfer for/against
+   ol al 2 1 8 11
+   aiin chedy 4 1 5 11
+   chedy qokaiin 3 1 8 8
+   daiin chedy 2 1 4 11
+   okeey ol 2 1 6 8
+   aiin al 4 1 5 8
+P total entries 46 lines 223
+ all 708/1370 (51.68%) entries 46 panels 16 pairs 887 terms 178 null mean,sd 685.00 22.99
+  right/tie/wrong by panel 10 0 6 by pair 397 117 373
+  omit two busiest forms ['chol', 'dar'] 590/1142 (51.66%)
+  shuffles: central 95% 640 730 at least observed 1716 of 9999 upper tail (+1) 0.1717
+ middle 288/531 (54.24%) entries 36 panels 15 pairs 447 terms 134 null mean,sd 265.50 13.23
+  right/tie/wrong by panel 10 1 4 by pair 224 32 191
+  omit two busiest forms ['chol', 'dar'] 235/429 (54.78%)
+  shuffles: central 95% 240 292 at least observed 483 of 9999 upper tail (+1) 0.0484
+  all with ends fixed, observed and conditional mean 708 685.5 immovable decisions 839
+  most tested, training for/against then transfer for/against
+   aiin s 3 2 3 3
+   aiin sheol 3 0 4 2
+   dal chor 8 3 4 2
+   cheol aiin 4 2 3 2
+   cheor aiin 5 0 1 4
+   dar aiin 3 2 1 4
+B total entries 78 lines 674
+ all 1187/2394 (49.58%) entries 77 panels 19 pairs 1170 terms 191 null mean,sd 1197.00 29.44
+  right/tie/wrong by panel 9 1 9 by pair 486 182 502
+  omit two busiest forms ['dar', 'or'] 1001/2040 (49.07%)
+  shuffles: central 95% 1140 1256 at least observed 6396 of 9999 upper tail (+1) 0.6397
+ middle 740/1522 (48.62%) entries 71 panels 19 pairs 923 terms 168 null mean,sd 761.00 23.36
+  right/tie/wrong by panel 9 2 8 by pair 370 148 405
+  omit two busiest forms ['dar', 'dy'] 637/1314 (48.48%)
+  shuffles: central 95% 716 807 at least observed 8234 of 9999 upper tail (+1) 0.8235
+  all with ends fixed, observed and conditional mean 1187 1208.0 immovable decisions 872
+  most tested, training for/against then transfer for/against
+   shey or 3 0 6 5
+   sol dar 4 1 4 6
+   shey qoky 3 2 7 2
+   shey daiin 4 3 4 4
+   shey dar 3 2 4 4
+   aiin al 4 1 2 5
+Extra sensitivity checks
+training paragraphs 251 rules 1467 trim line ends True train on interior lines alone False
+S total entries 285 lines 1079
+ all 815/1595 (51.10%) entries 235 panels 23 pairs 646 terms 152 null mean,sd 797.50 20.76
+  right/tie/wrong by panel 12 0 11 by pair 296 84 266
+  omit two busiest forms ['chedy', 'chol'] 667/1282 (52.03%)
+ middle 241/502 (48.01%) entries 94 panels 23 pairs 332 terms 114 null mean,sd 251.00 11.79
+  right/tie/wrong by panel 9 1 13 by pair 138 41 153
+  omit two busiest forms ['chol', 'ol'] 197/406 (48.52%)
+  all with ends fixed, observed and conditional mean 815 825.0 immovable decisions 1093
+P total entries 46 lines 223
+ all 285/571 (49.91%) entries 42 panels 16 pairs 381 terms 105 null mean,sd 285.50 13.36
+  right/tie/wrong by panel 8 1 7 by pair 165 49 167
+  omit two busiest forms ['chey', 'chol'] 213/434 (49.08%)
+ middle 100/202 (49.50%) entries 33 panels 15 pairs 182 terms 83 null mean,sd 101.00 6.77
+  right/tie/wrong by panel 6 0 9 by pair 86 9 87
+  omit two busiest forms ['chol', 's'] 70/143 (48.95%)
+  all with ends fixed, observed and conditional mean 285 286.0 immovable decisions 369
+B total entries 78 lines 674
+ all 441/880 (50.11%) entries 75 panels 19 pairs 486 terms 118 null mean,sd 440.00 15.99
+  right/tie/wrong by panel 11 0 8 by pair 211 64 211
+  omit two busiest forms ['dar', 'shey'] 363/726 (50.00%)
+ middle 265/548 (48.36%) entries 66 panels 19 pairs 373 terms 104 null mean,sd 274.00 12.69
+  right/tie/wrong by panel 8 2 9 by pair 160 48 165
+  omit two busiest forms ['chol', 'shey'] 220/456 (48.25%)
+  all with ends fixed, observed and conditional mean 441 450.0 immovable decisions 332
+training paragraphs 251 rules 1314 trim line ends False train on interior lines alone True
+S total entries 285 lines 1079
+ all 830/1708 (48.59%) entries 234 panels 23 pairs 612 terms 160 null mean,sd 854.00 23.87
+  right/tie/wrong by panel 8 1 14 by pair 235 103 274
+  omit two busiest forms ['chol', 'ol'] 658/1370 (48.03%)
+ middle 256/520 (49.23%) entries 96 panels 23 pairs 330 terms 114 null mean,sd 260.00 13.01
+  right/tie/wrong by panel 11 1 11 by pair 136 50 144
+  omit two busiest forms ['daiin', 'ol'] 200/409 (48.90%)
+  all with ends fixed, observed and conditional mean 830 834.0 immovable decisions 1188
+P total entries 46 lines 223
+ all 337/696 (48.42%) entries 46 panels 16 pairs 423 terms 115 null mean,sd 348.00 14.18
+  right/tie/wrong by panel 5 0 11 by pair 171 60 192
+  omit two busiest forms ['chol', 'dar'] 264/534 (49.44%)
+ middle 132/273 (48.35%) entries 32 panels 15 pairs 223 terms 92 null mean,sd 136.50 9.48
+  right/tie/wrong by panel 5 2 8 by pair 96 19 108
+  omit two busiest forms ['chol', 'dar'] 99/202 (49.01%)
+  all with ends fixed, observed and conditional mean 337 341.5 immovable decisions 423
+B total entries 78 lines 674
+ all 521/1107 (47.06%) entries 77 panels 19 pairs 531 terms 135 null mean,sd 553.50 18.29
+  right/tie/wrong by panel 5 2 12 by pair 205 83 243
+  omit two busiest forms ['dal', 'dar'] 418/885 (47.23%)
+ middle 313/696 (44.97%) entries 66 panels 19 pairs 423 terms 122 null mean,sd 348.00 15.23
+  right/tie/wrong by panel 6 1 12 by pair 149 71 203
+  omit two busiest forms ['chey', 'dar'] 258/569 (45.34%)
+  all with ends fixed, observed and conditional mean 521 556.0 immovable decisions 411
+
+Exploratory controls by IVTFF H field and gathering
+ proposed hands H [('1', 181), ('2', 44), ('3', 15), ('5', 11)]
+ proposed hands P [('1', 46)]
+ proposed hands S [('3', 272), ('@', 13)]
+ proposed hands B [('2', 78)]
+P hand 1 same herbal training 181 entries 2057 rules all 496/985 (50.36%) middle 210/380 (55.26%)
+P hand 1 other herbal training 70 entries 776 rules all 144/304 (47.37%) middle 53/116 (45.69%)
+B hand 2 same herbal training 44 entries 343 rules all 253/494 (51.21%) middle 162/333 (48.65%)
+B hand 2 other herbal training 207 entries 2327 rules all 652/1353 (48.19%) middle 405/856 (47.31%)
+S hand 3 same herbal training 15 entries 10 rules all 14/21 (66.67%) middle 5/7 (71.43%)
+S hand 3 other herbal training 236 entries 3076 rules all 1571/3057 (51.39%) middle 474/947 (50.05%)
+H within subject, set aside one sheet at a time all 3962/7919 (50.03%) middle 2157/4452 (48.45%)
+P within subject, set aside one sheet at a time all 69/135 (51.11%) middle 28/59 (47.46%)
+B within subject, set aside one sheet at a time all 1579/2955 (53.43%) middle 984/1895 (51.93%)
+S within subject, set aside one sheet at a time all 2649/4968 (53.32%) middle 788/1559 (50.55%)
+P gathering O vs all herbals all 340/680 (50.00%) middle 143/259 (55.21%)
+P gathering O vs different gathering herbals all 316/633 (49.92%) middle 136/245 (55.51%)
+P gathering S vs all herbals all 368/690 (53.33%) middle 145/272 (53.31%)
+P gathering S vs different gathering herbals all 368/690 (53.33%) middle 145/272 (53.31%)
+
+Exploratory: group unlike forms by their outer characters
+Hide 1 characters at end rules 4012
+S all 2748/5401 (50.88%) middle 778/1597 (48.72%)
+P all 747/1466 (50.95%) middle 297/598 (49.67%)
+B all 1628/3196 (50.94%) middle 995/1964 (50.66%)
+Hide 2 characters at end rules 4897
+S all 3811/6924 (55.04%) middle 994/1946 (51.08%)
+P all 1235/2252 (54.84%) middle 436/807 (54.03%)
+B all 1991/3867 (51.49%) middle 1164/2328 (50.00%)
+Hide 1 characters at start rules 4119
+S all 3087/5819 (53.05%) middle 875/1666 (52.52%)
+P all 841/1747 (48.14%) middle 332/654 (50.76%)
+B all 1814/3501 (51.81%) middle 1059/2103 (50.36%)
+Hide 2 characters at start rules 4415
+S all 3736/6987 (53.47%) middle 922/1797 (51.31%)
+P all 1194/2355 (50.70%) middle 425/801 (53.06%)
+B all 2093/4062 (51.53%) middle 1179/2362 (49.92%)
+
+ IT2a-n.txt split doubtful spaces True
+training paragraphs 251 rules 3400 trim line ends False train on interior lines alone False
+S total entries 285 lines 1079
+ all 1951/3754 (51.97%) entries 259 panels 23 pairs 1429 terms 229 null mean,sd 1877.00 35.63
+  right/tie/wrong by panel 18 0 5 by pair 641 210 578
+  omit two busiest forms ['daiin', 'ol'] 1604/3087 (51.96%)
+ middle 578/1143 (50.57%) entries 110 panels 23 pairs 743 terms 169 null mean,sd 571.50 18.41
+  right/tie/wrong by panel 11 0 12 by pair 321 103 319
+  omit two busiest forms ['daiin', 'ol'] 471/922 (51.08%)
+  all with ends fixed, observed and conditional mean 1951 1944.5 immovable decisions 2611
+P total entries 46 lines 223
+ all 708/1370 (51.68%) entries 46 panels 16 pairs 887 terms 178 null mean,sd 685.00 22.99
+  right/tie/wrong by panel 10 0 6 by pair 397 117 373
+  omit two busiest forms ['chol', 'dar'] 590/1142 (51.66%)
+ middle 288/531 (54.24%) entries 36 panels 15 pairs 447 terms 134 null mean,sd 265.50 13.23
+  right/tie/wrong by panel 10 1 4 by pair 224 32 191
+  omit two busiest forms ['chol', 'dar'] 235/429 (54.78%)
+  all with ends fixed, observed and conditional mean 708 685.5 immovable decisions 839
+B total entries 78 lines 674
+ all 1187/2394 (49.58%) entries 77 panels 19 pairs 1170 terms 191 null mean,sd 1197.00 29.44
+  right/tie/wrong by panel 9 1 9 by pair 486 182 502
+  omit two busiest forms ['dar', 'or'] 1001/2040 (49.07%)
+ middle 740/1522 (48.62%) entries 71 panels 19 pairs 923 terms 168 null mean,sd 761.00 23.36
+  right/tie/wrong by panel 9 2 8 by pair 370 148 405
+  omit two busiest forms ['dar', 'dy'] 637/1314 (48.48%)
+  all with ends fixed, observed and conditional mean 1187 1208.0 immovable decisions 872

@@ -1,0 +1,45 @@
+Source table SHA-256 54907a7d300e5872ebdd1ce5184c75c2d1dce3f8d3f1d2e27db0fd6a2a7f292c
+Original verse lines, slash at line break. Dashes mask rare words.
+Eligible star, herb and stone terms are marked h.
+
+Mask group terms False
+First seven stanzas to last eight
+training paragraphs 7 rules 41 trim line ends False train on interior lines alone False
+late total entries 8 lines 63
+ all 63/69 (91.30%) entries 8 panels 8 pairs 25 terms 11 null mean,sd 34.50 7.08
+  right/tie/wrong by panel 7 0 1 by pair 23 2 0
+  omit two busiest forms ['h26', 'h9'] 17/18 (94.44%)
+  shuffles: central 95% 21 48 at least observed 0 of 9999 upper tail (+1) 0.0001
+ middle 36/40 (90.00%) entries 8 panels 8 pairs 23 terms 10 null mean,sd 20.00 6.04
+  right/tie/wrong by panel 7 0 1 by pair 21 2 0
+  omit two busiest forms ['h27', 'h9'] 7/7 (100.00%)
+  shuffles: central 95% 9 31 at least observed 14 of 9999 upper tail (+1) 0.0015
+  all with ends fixed, observed and conditional mean 63 47.0 immovable decisions 29
+  most tested, training for/against then transfer for/against
+   h26 h9 5 0 7 1
+   h27 h9 6 0 5 2
+   h26 h27 5 0 6 0
+   h26 w17 3 0 6 0
+   w17 h27 5 0 6 0
+   w17 h9 5 0 6 0
+Leave one stanza out, pooled all 284/324 (87.65%) middle 203/227 (89.43%) stanzas with votes 15
+
+Mask group terms True
+First seven stanzas to last eight
+training paragraphs 7 rules 13 trim line ends False train on interior lines alone False
+late total entries 8 lines 63
+ all 4/4 (100.00%) entries 2 panels 2 pairs 4 terms 5 null mean,sd 2.00 1.58
+  right/tie/wrong by panel 2 0 0 by pair 4 0 0
+  omit two busiest forms ['w17', 'w24'] 0/0
+  shuffles: central 95% 0 4 at least observed 2525 of 9999 upper tail (+1) 0.2526
+ middle 4/4 (100.00%) entries 2 panels 2 pairs 4 terms 5 null mean,sd 2.00 1.58
+  right/tie/wrong by panel 2 0 0 by pair 4 0 0
+  omit two busiest forms ['w17', 'w24'] 0/0
+  shuffles: central 95% 0 4 at least observed 2525 of 9999 upper tail (+1) 0.2526
+  all with ends fixed, observed and conditional mean 4 2.0 immovable decisions 0
+  most tested, training for/against then transfer for/against
+   w13 w24 2 1 1 0
+   w17 w24 3 0 1 0
+   w32 w17 2 1 1 0
+   w3 w24 3 1 1 0
+Leave one stanza out, pooled all 28/35 (80.00%) middle 23/29 (79.31%) stanzas with votes 15

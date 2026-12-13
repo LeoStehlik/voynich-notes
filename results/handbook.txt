@@ -1,0 +1,117 @@
+Source table SHA-256 1e4da98df7c61e585e348e89542f46a82d7e32e20bf44041ae21b1e1e474064c
+59 distinct entries Counter({'test': 34, 'learn': 25})
+Printed headings present in the masked vocabulary are prefixed h.
+Tokens represented 2217
+
+Latin, words per artificial line 8 mask False close known gaps False
+training paragraphs 25 rules 399 trim line ends False train on interior lines alone False
+other entries total entries 34 lines 177
+ all 1883/1928 (97.67%) entries 34 panels 34 pairs 287 terms 43 null mean,sd 964.00 77.15
+  right/tie/wrong by panel 34 0 0 by pair 274 4 9
+  omit two busiest forms ['h17', 'h37'] 1186/1224 (96.90%)
+  shuffles: central 95% 815 1115 at least observed 0 of 9999 upper tail (+1) 0.0001
+ middle 741/759 (97.63%) entries 34 panels 34 pairs 186 terms 38 null mean,sd 379.50 48.59
+  right/tie/wrong by panel 34 0 0 by pair 176 2 8
+  omit two busiest forms ['h37', 'h47'] 366/377 (97.08%)
+  shuffles: central 95% 285 472 at least observed 0 of 9999 upper tail (+1) 0.0001
+  all with ends fixed, observed and conditional mean 1883 1521.5 immovable decisions 1169
+Autumn, testing the rules estimated on the early entries
+43/43 (100.00%)
+
+Latin, words per artificial line 8 mask True close known gaps False
+training paragraphs 25 rules 108 trim line ends False train on interior lines alone False
+other entries total entries 34 lines 177
+ all 170/180 (94.44%) entries 30 panels 30 pairs 61 terms 27 null mean,sd 90.00 11.53
+  right/tie/wrong by panel 27 2 1 by pair 57 0 4
+  omit two busiest forms ['w15', 'w46'] 35/40 (87.50%)
+  shuffles: central 95% 68 113 at least observed 0 of 9999 upper tail (+1) 0.0001
+ middle 67/71 (94.37%) entries 20 panels 20 pairs 35 terms 22 null mean,sd 35.50 7.31
+  right/tie/wrong by panel 18 1 1 by pair 32 0 3
+  omit two busiest forms ['w15', 'w49'] 9/12 (75.00%)
+  shuffles: central 95% 21 49 at least observed 0 of 9999 upper tail (+1) 0.0001
+  all with ends fixed, observed and conditional mean 170 138.5 immovable decisions 109
+Autumn, testing the rules estimated on the early entries
+3/3 (100.00%)
+  earlier and later w15 w32 lines 3 5 as predicted True
+  earlier and later w15 w46 lines 3 6 as predicted True
+  earlier and later w32 w46 lines 5 6 as predicted True
+
+Latin, words per artificial line 8 mask True close known gaps True
+training paragraphs 25 rules 91 trim line ends False train on interior lines alone False
+other entries total entries 34 lines 144
+ all 141/150 (94.00%) entries 30 panels 30 pairs 52 terms 28 null mean,sd 75.00 10.35
+  right/tie/wrong by panel 28 0 2 by pair 48 0 4
+  omit two busiest forms ['w15', 'w46'] 25/31 (80.65%)
+ middle 41/46 (89.13%) entries 15 panels 15 pairs 27 terms 23 null mean,sd 23.00 5.82
+  right/tie/wrong by panel 13 0 2 by pair 23 0 4
+  omit two busiest forms ['w15', 'w49'] 6/10 (60.00%)
+  all with ends fixed, observed and conditional mean 141 123.0 immovable decisions 104
+Autumn, testing the rules estimated on the early entries
+3/3 (100.00%)
+
+Latin, words per artificial line 6 mask False close known gaps False
+training paragraphs 25 rules 445 trim line ends False train on interior lines alone False
+other entries total entries 34 lines 233
+ all 2033/2088 (97.37%) entries 34 panels 34 pairs 321 terms 44 null mean,sd 1044.00 71.59
+  right/tie/wrong by panel 34 0 0 by pair 301 6 14
+  omit two busiest forms ['h17', 'h37'] 1293/1341 (96.42%)
+ middle 1091/1130 (96.55%) entries 34 panels 34 pairs 251 terms 42 null mean,sd 565.00 50.68
+  right/tie/wrong by panel 34 0 0 by pair 235 2 14
+  omit two busiest forms ['h37', 'h47'] 598/624 (95.83%)
+  all with ends fixed, observed and conditional mean 2033 1507.0 immovable decisions 958
+
+Latin, words per artificial line 6 mask True close known gaps False
+training paragraphs 25 rules 120 trim line ends False train on interior lines alone False
+other entries total entries 34 lines 233
+ all 195/206 (94.66%) entries 30 panels 30 pairs 69 terms 30 null mean,sd 103.00 11.94
+  right/tie/wrong by panel 28 1 1 by pair 64 1 4
+  omit two busiest forms ['w15', 'w46'] 52/58 (89.66%)
+ middle 127/135 (94.07%) entries 28 panels 28 pairs 56 terms 28 null mean,sd 67.50 9.95
+  right/tie/wrong by panel 24 3 1 by pair 52 0 4
+  omit two busiest forms ['w15', 'w33'] 36/37 (97.30%)
+  all with ends fixed, observed and conditional mean 195 135.5 immovable decisions 71
+
+Latin, words per artificial line 6 mask True close known gaps True
+training paragraphs 25 rules 105 trim line ends False train on interior lines alone False
+other entries total entries 34 lines 189
+ all 180/187 (96.26%) entries 31 panels 31 pairs 61 terms 27 null mean,sd 93.50 11.33
+  right/tie/wrong by panel 29 2 0 by pair 57 0 4
+  omit two busiest forms ['w15', 'w46'] 40/42 (95.24%)
+ middle 91/94 (96.81%) entries 23 panels 23 pairs 45 terms 26 null mean,sd 47.00 8.37
+  right/tie/wrong by panel 23 0 0 by pair 42 1 2
+  omit two busiest forms ['w15', 'w49'] 17/19 (89.47%)
+  all with ends fixed, observed and conditional mean 180 136.0 immovable decisions 93
+
+Latin, words per artificial line 10 mask False close known gaps False
+training paragraphs 25 rules 368 trim line ends False train on interior lines alone False
+other entries total entries 34 lines 143
+ all 1738/1777 (97.81%) entries 34 panels 34 pairs 269 terms 43 null mean,sd 888.50 84.33
+  right/tie/wrong by panel 34 0 0 by pair 254 3 12
+  omit two busiest forms ['h17', 'h31'] 1051/1088 (96.60%)
+ middle 520/537 (96.83%) entries 26 panels 26 pairs 170 terms 38 null mean,sd 268.50 48.23
+  right/tie/wrong by panel 26 0 0 by pair 155 2 13
+  omit two busiest forms ['h37', 'h47'] 251/265 (94.72%)
+  all with ends fixed, observed and conditional mean 1738 1486.5 immovable decisions 1240
+
+Latin, words per artificial line 10 mask True close known gaps False
+training paragraphs 25 rules 93 trim line ends False train on interior lines alone False
+other entries total entries 34 lines 143
+ all 152/158 (96.20%) entries 30 panels 30 pairs 54 terms 29 null mean,sd 79.00 12.00
+  right/tie/wrong by panel 28 2 0 by pair 51 0 3
+  omit two busiest forms ['w15', 'w46'] 29/30 (96.67%)
+ middle 53/55 (96.36%) entries 15 panels 15 pairs 31 terms 23 null mean,sd 27.50 7.42
+  right/tie/wrong by panel 14 0 1 by pair 29 0 2
+  omit two busiest forms ['w15', 'w49'] 8/9 (88.89%)
+  all with ends fixed, observed and conditional mean 152 126.5 immovable decisions 103
+
+Latin, words per artificial line 10 mask True close known gaps True
+training paragraphs 25 rules 81 trim line ends False train on interior lines alone False
+other entries total entries 34 lines 118
+ all 122/128 (95.31%) entries 31 panels 31 pairs 44 terms 27 null mean,sd 64.00 10.24
+  right/tie/wrong by panel 27 2 2 by pair 41 0 3
+  omit two busiest forms ['w15', 'w46'] 18/19 (94.74%)
+ middle 28/30 (93.33%) entries 11 panels 11 pairs 18 terms 17 null mean,sd 15.00 5.26
+  right/tie/wrong by panel 10 0 1 by pair 16 1 1
+  omit two busiest forms ['w15', 'w49'] 2/3 (66.67%)
+  all with ends fixed, observed and conditional mean 122 109.0 immovable decisions 98
+h codes mark eligible words from the heading stop list. A dash is an unidentifiable word for this test.

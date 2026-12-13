@@ -97,8 +97,11 @@ def main():
         ("star_pairs", "star-pairs"),
         ("trail", "trail"),
         ("echoes", "echoes"),
+        ("order", "order"),
     ]:
         jobs.append((name, ["--data", "."], text))
+    for name in ("handbook", "stanza"):
+        jobs.append((name, [], name))
     if opts.image or opts.with_ink:
         jobs.append(
             ("ink", ["--image", str(opts.image.resolve())] if opts.image else [], "ink")
