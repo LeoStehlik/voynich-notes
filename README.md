@@ -2,9 +2,9 @@
 
 What could a reader have looked up in [Yale, Beinecke MS 408](https://collections.library.yale.edu/catalog/2002046)? These are exploratory tests. No word here has an established translation. Latin letters in code style stand for marks in a modern transcription. They do not assign sounds to the script.
 
-**[Read the illustrated guide](notes/Voynich-If-the-book-could-speak.pdf)** · 20 pages · [Open the research notebook in Wrenlore](https://kb.cuveebits.com/s/general/p/8IkGX32WrY)
+**[Read the illustrated guide](notes/Voynich-If-the-book-could-speak.pdf)** · 24 pages · [Open the research notebook in Wrenlore](https://kb.cuveebits.com/s/general/p/8IkGX32WrY)
 
-The guide follows the two photographs through the book. Page 3 has a prediction you can check with a finger. On page 13 try a date from the life of a Japanese monk. Pages 14 to 16 test the two wheels. Page 20 brings together two channels that disappear into the binding. For bookmarks and clickable sources, open the PDF in a reader.
+The guide follows the two photographs through the book. Page 3 has a prediction you can check with a finger. Turn to pages 8 to 11 to try the jar count. On page 17 try a date from the life of a Japanese monk. Pages 18 to 20 test two astronomical wheels and a tempting key to the zodiac. Page 24 brings together two channels that disappear into the binding. For bookmarks and clickable sources, open the PDF in a reader.
 
 ## Field notes
 
@@ -17,6 +17,8 @@ The guide follows the two photographs through the book. Page 3 has a prediction 
 7. [Where the pen stopped](notes/07-gap.md) tests whether the writing can locate a plant without the picture. It includes a correction for two special transcription markers.
 8. [The day that survived a rewrite](notes/08-nectar.md) follows Ennin from a recorded date into two versions of an astronomical manual and tests whether we can recover known syllables.
 9. [The mirror across the moons](notes/09-mirror.md) checks two possible planetary readings of folio 67r2 against the colours, the spacing and the later zodiac series.
+10. [Do the jars mark entries?](notes/10-jars.md) counts the vessels and plant rows on sixteen panels and compares them with three readings of the paragraph divisions.
+11. [Hide the jars and keep the writing](notes/11-openings.md) tests whether the writing can locate those divisions when the illustrations are hidden.
 
 ## Repeat the checks
 
@@ -34,9 +36,11 @@ python3 scripts/interruptions.py
 python3 scripts/tag_check.py
 python3 scripts/known_sounds.py
 python3 scripts/sectors.py
+python3 scripts/containers.py
+python3 scripts/paragraphs.py
 ```
 
-These scripts read [public transcriptions](https://www.voynich.nu/transcr.html) over HTTPS. They also take local inputs as described in each file. A disagreement between transcriptions describes uncertainty about the same marks on one manuscript. The two readings are not independent sets of evidence.
+These scripts read [public transcriptions](https://www.voynich.nu/transcr.html) over HTTPS. They also take local inputs as described in each file. A disagreement between transcriptions describes uncertainty about the same marks on one manuscript. Several readings of one book share much of their evidence.
 
 The English labels for manuscript sections follow the illustrations. Historical material is discussed as evidence about books and their readers. A comparison with a calendar or medical text establishes a possible form for a book. A claim of common ancestry would require further evidence.
 
@@ -75,3 +79,13 @@ Ties for first share the credit equally. The log score is the average base-two l
 ## The twelve sectors
 
 [sectors.py](scripts/sectors.py) records the colour sequence from Yale image 1006194, counting clockwise from the red crescent immediately above nine. The seven records are the extra L0 inscriptions following blocks of Pb lines, as distinguished in ZL and the aligned files. The phrase “one per ruler” is an experimental assumption. The program tests all 24 orientations, checks their equivalence to the reflection rule for every seven-sector subset and enumerates two alternative comparison sets. The vocabulary and paragraph checks exclude the red outer texts. In the zodiac lookup, the joining of a multiword heading and comparisons with a whole label are explicit choices. This does not test abbreviated forms or every way of referring to planets.
+
+## Paragraph openings
+
+[containers.py](scripts/containers.py) records the observed vessel and plant-row counts, checks the set of panels and computes alternatives from the [three files](results/containers.txt). In addition to the ZL and IT files in `data408.py`, use [GC2a-n.txt](https://www.voynich.nu/data/GC2a-n.txt) for an offline rerun. Its SHA-256 digest is checked by the script. In this part of the study every marked beginning of a P paragraph counts, including the centred line on 101v. The IVTFF gathering and bifolio fields jointly identify a physical sheet.
+
+[paragraphs.py](scripts/paragraphs.py) treats each internal join between successive running lines (P0 or Pc) as a possible paragraph break. Keep one question mark for each unknown sign, take the first reading of a bracket pair, remove spaces and other markup. For each of the two texts, exclude the entire gatherings Q15 and Q19 (O and S) from training. Fit a separate logistic regression with unit L2 penalty and an unpenalized intercept to the remaining marked and unmarked joins. Input includes each line length divided by the longest line on the panel, the last letter before the join, the first after, and indicators for a p or f on the preceding line and after the first character on the new line. Additional models use subsets of the training pages or features.
+
+The [complete scores and checks](results/paragraphs.txt) give the one-based record numbers, the scores of every possible internal break in sequence, and the threshold and ranking results. The 0.5 cutoff tends to miss breaks. The within-panel comparison supplies a count from jars, plant rows or a constant of three, then takes the highest scoring joins up to this count minus one. For the other ranking test, supply one total for the whole section and take that many internal joins regardless of panel.
+
+For an alternative way of testing the jar counts, assign a join of score p the odds p / (1 − p). A proposed count k on a panel requires k − 1 internal breaks. Sum the products of odds over all subsets of k − 1 joins, then add the logs of those sums over all panels. This treats independence as a scoring convention. Multiplying all the odds by a positive constant c adds 29 log(c) to the score of every arrangement with 45 vessels on 16 panels. Thus every arrangement has the same shift. The program checks this by direct calculation. The comparisons are descriptive and were developed after looking at the pages.

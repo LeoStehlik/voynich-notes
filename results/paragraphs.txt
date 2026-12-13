@@ -1,0 +1,240 @@
+ZL3b-n.txt all both training panels / slots / marked openings 181 3432 466
+coefficients [('const', -1.282), ('ends a', -0.074), ('ends b', 0.01), ('ends c', -0.005), ('ends d', -0.588), ('ends e', -0.002), ('ends f', -0.141), ('ends g', -0.262), ('ends h', -0.035), ('ends i', -0.009), ('ends j', -0.002), ('ends l', -0.065), ('ends m', -0.328), ('ends n', 0.661), ('ends o', 0.343), ('ends p', -0.03), ('ends r', 0.016), ('ends s', -0.064), ('ends t', 0.363), ('ends u', -0.061), ('ends y', 0.521), ('next length', 5.94), ('opens a', -0.189), ('opens c', -0.982), ('opens d', -1.22), ('opens e', -0.038), ('opens f', 1.622), ('opens k', 1.69), ('opens l', -0.778), ('opens o', -1.09), ('opens p', 3.242), ('opens q', -0.577), ('opens r', -0.208), ('opens s', -1.428), ('opens t', 1.349), ('opens x', -0.004), ('opens y', -1.074), ('pf after initial', 1.915), ('pf previously', -0.745), ('previous length', -8.771)]
+f88r jars 3 rows 4 marked [7, 18, 26] called [7, 18, 26]
+  scores for all lines after first 0.005 0.003 0.034 0.001 0.814 0.006 0.004 0.119 0.002 0.895 0.026 0.006 0.313 0.067 0.001
+f88v jars 3 rows 3 marked [6, 15, 21] called [6, 15, 21]
+  scores for all lines after first 0.012 0.008 0.002 0.000 0.991 0.006 0.008 0.013 0.004 0.002 0.875 0.004 0.154 0.003 0.005 0.001
+f89r1 jars 3 rows 3 marked [6, 15, 19] called [6, 15, 19]
+  scores for all lines after first 0.007 0.005 0.003 0.146 0.652 0.003 0.016 0.001 0.974 0.006 0.102 0.018 0.002
+f89r2 jars 4 rows 4 marked [6, 12, 22] called [6, 12, 22]
+  scores for all lines after first 0.003 0.011 0.968 0.002 0.087 0.002 0.952 0.006 0.013 0.010 0.003 0.023 0.003
+f89v2 jars 3 rows 3 marked [7, 15, 19] called [7, 19]
+  scores for all lines after first 0.001 0.007 0.001 0.016 0.029 0.107 0.009 0.754 0.005 0.004 0.001
+f89v1 jars 2 rows 2 marked [5, 13] called [5, 13]
+  scores for all lines after first 0.002 0.008 0.013 0.091 0.056 0.003 0.000 0.999 0.004 0.009 0.014 0.004 0.013 0.012 0.002
+f99r jars 4 rows 5 marked [15, 28, 41, 47] called [15, 28, 41, 48]
+  scores for all lines after first 0.005 0.006 0.025 0.590 0.004 0.027 0.001 0.915 0.002 0.006 0.005 0.002 0.666 0.016 0.008 0.009 0.001
+f99v jars 4 rows 4 marked [10, 21, 32, 37] called [10, 32]
+  scores for all lines after first 0.017 0.031 0.003 0.466 0.002 0.028 0.000 0.611 0.003 0.008 0.001 0.048 0.028 0.022 0.017 0.065 0.026 0.001
+f100r jars 2 rows 3 marked [12, 22] called [12, 22]
+  scores for all lines after first 0.002 0.003 0.002 0.878 0.030 0.001 0.009 0.003 0.001
+f100v jars 1 rows 3 marked [14] called [14]
+  scores for all lines after first 0.002 0.006 0.015 0.077 0.010 0.008 0.002 0.000
+f101r jars 3 rows 3 marked [1, 3, 7] called [1]
+  scores for all lines after first 0.001 0.092 0.006 0.010 0.001 0.282 0.002 0.009 0.004
+f101v jars 3 rows 3 marked [19, 22, 25] called [19, 22]
+  scores for all lines after first 0.011 0.002 0.967 0.004 0.020 0.036 0.005 0.007 0.003
+f102r1 jars 3 rows 3 marked [3, 8, 13] called [3, 8]
+  scores for all lines after first 0.009 0.008 0.001 0.997 0.007 0.012 0.009 0.382 0.004 0.008 0.009 0.002
+f102r2 jars 3 rows 3 marked [2, 8, 16] called [2, 8]
+  scores for all lines after first 0.015 0.014 0.060 0.075 0.729 0.011 0.002 0.275 0.004 0.278 0.005 0.004 0.038 0.003
+f102v2 jars 2 rows 3 marked [17, 30] called [17, 30]
+  scores for all lines after first 0.001 0.091 0.347 0.003 0.009 0.000 0.996 0.004 0.007 0.043 0.020 0.086 0.004 0.162 0.012 0.003
+f102v1 jars 2 rows 2 marked [7, 19] called [7, 19]
+  scores for all lines after first 0.002 0.233 0.053 0.010 0.060 0.057 0.001 0.821 0.008 0.005 0.005 0.174 0.000
+sites, starts, called, recovered 208 28 20 19
+exact count matches with marks / jars / plant rows 10 9 4
+on five unequal panels, jar match / row match 5 0
+within-panel ranking fraction, pair-weighted / panel-weighted 0.9537 0.9721
+fixed # calls per panel, random mean / tail for starts recovered 2.8589 2.34408e-17
+constant total rows + gathering better/tied/all 22 1 210 best changes {'f88r': 4, 'f89r2': 3, 'f101v': 2, 'f102v2': 3}
+constant total rows + sheet better/tied/all 11 1 72 best changes {'f88r': 4, 'f89r2': 3, 'f102r1': 2, 'f102v2': 3}
+constant total rows + number of lines better/tied/all 0 1 6 best changes {}
+constant total rows + sheet + lines better/tied/all 0 1 3 best changes {}
+Ranking within each panel. Needed extra starts / found / exact sets / total missed+extra
+marks 28 25 13 6
+   jar-constrained f88r [18, 26] of [18, 26]
+   jar-constrained f88v [15, 21] of [15, 21]
+   jar-constrained f89r1 [15, 19] of [15, 19]
+   jar-constrained f89r2 [12, 14, 22] of [12, 22]
+   jar-constrained f89v2 [17, 19] of [15, 19]
+   jar-constrained f89v1 [13] of [13]
+   jar-constrained f99r [28, 41, 48] of [28, 41, 47]
+   jar-constrained f99v [21, 32, 41] of [21, 32, 37]
+   jar-constrained f100r [22] of [22]
+   jar-constrained f100v [] of []
+   jar-constrained f101r [3, 7] of [3, 7]
+   jar-constrained f101v [22, 25] of [22, 25]
+   jar-constrained f102r1 [8, 13] of [8, 13]
+   jar-constrained f102r2 [8, 16] of [8, 16]
+   jar-constrained f102v2 [30] of [30]
+   jar-constrained f102v1 [19] of [19]
+jars 29 25 12 7
+plant rows 35 25 8 13
+three 32 24 8 12
+Fixed number of all internal calls / found / jars / rows / jar hits, row hits on 5
+20 19 9 4 5 0
+28 23 7 6 3 2
+29 23 7 6 3 2
+31 23 6 4 3 1
+35 23 6 3 3 0
+Alternative threshold / total calls / found / vessel matches / rows
+0.15 31 23 6 4
+0.25 27 23 8 7
+0.35 22 21 10 5
+0.45 21 20 9 4
+0.5 20 19 9 4
+0.55 20 19 9 4
+0.65 18 17 8 4
+0.75 15 15 7 3
+0.85 12 12 5 2
+ZL3b-n.txt all letters training panels / slots / marked openings 181 3432 466
+sites, starts, called, recovered 208 28 18 18
+exact count matches with marks / jars / plant rows 9 8 4
+on five unequal panels, jar match / row match 4 0
+within-panel ranking fraction, pair-weighted / panel-weighted 0.9568 0.9503
+fixed # calls per panel, random mean / tail for starts recovered 2.6055 1.16507e-17
+constant total rows + gathering better/tied/all 15 1 210 best changes {'f88r': 4, 'f89r2': 3, 'f101r': 2, 'f102v2': 3}
+constant total rows + sheet better/tied/all 4 1 72 best changes {'f88r': 4, 'f89r2': 3}
+constant total rows + number of lines better/tied/all 0 1 6 best changes {}
+constant total rows + sheet + lines better/tied/all 0 1 3 best changes {}
+ZL3b-n.txt all length training panels / slots / marked openings 181 3432 466
+sites, starts, called, recovered 208 28 14 12
+exact count matches with marks / jars / plant rows 4 4 3
+on five unequal panels, jar match / row match 2 1
+within-panel ranking fraction, pair-weighted / panel-weighted 0.8889 0.9278
+fixed # calls per panel, random mean / tail for starts recovered 1.8876 3.29131e-10
+constant total rows + gathering better/tied/all 36 1 210 best changes {'f88r': 4, 'f89r2': 3, 'f101r': 2, 'f102v2': 3}
+constant total rows + sheet better/tied/all 19 1 72 best changes {'f88r': 4, 'f89r2': 3, 'f102r1': 2, 'f102v2': 3}
+constant total rows + number of lines better/tied/all 3 1 6 best changes {'f88v': 2, 'f102v2': 3}
+constant total rows + sheet + lines better/tied/all 0 1 3 best changes {}
+ZL3b-n.txt herbal both training panels / slots / marked openings 122 1394 114
+sites, starts, called, recovered 208 28 17 17
+exact count matches with marks / jars / plant rows 9 8 4
+on five unequal panels, jar match / row match 4 0
+within-panel ranking fraction, pair-weighted / panel-weighted 0.9753 0.9788
+fixed # calls per panel, random mean / tail for starts recovered 2.3339 5.42205e-17
+constant total rows + gathering better/tied/all 24 1 210 best changes {'f88r': 4, 'f89r2': 3, 'f101r': 2, 'f102v2': 3}
+constant total rows + sheet better/tied/all 12 1 72 best changes {'f88r': 4, 'f89r2': 3}
+constant total rows + number of lines better/tied/all 0 1 6 best changes {}
+constant total rows + sheet + lines better/tied/all 0 1 3 best changes {}
+ZL3b-n.txt hand1 both training panels / slots / marked openings 90 1074 82
+sites, starts, called, recovered 208 28 18 18
+exact count matches with marks / jars / plant rows 9 8 4
+on five unequal panels, jar match / row match 4 0
+within-panel ranking fraction, pair-weighted / panel-weighted 0.9753 0.9778
+fixed # calls per panel, random mean / tail for starts recovered 2.5158 9.85828e-18
+constant total rows + gathering better/tied/all 19 1 210 best changes {'f88r': 4, 'f89r2': 3, 'f101r': 2, 'f102v2': 3}
+constant total rows + sheet better/tied/all 7 1 72 best changes {'f88r': 4, 'f89r2': 3}
+constant total rows + number of lines better/tied/all 0 1 6 best changes {}
+constant total rows + sheet + lines better/tied/all 0 1 3 best changes {}
+IT2a-n.txt all both training panels / slots / marked openings 181 3431 488
+coefficients [('const', -0.35), ('ends a', -0.093), ('ends d', -0.562), ('ends f', -0.18), ('ends g', -0.249), ('ends h', -0.118), ('ends i', -0.009), ('ends l', -0.002), ('ends m', -0.13), ('ends n', 0.637), ('ends o', 0.183), ('ends p', -0.035), ('ends r', 0.111), ('ends s', -0.219), ('ends t', 0.31), ('ends y', 0.362), ('next length', 3.877), ('opens a', -0.126), ('opens c', -1.071), ('opens d', -0.826), ('opens e', -0.16), ('opens f', 1.222), ('opens h', -0.046), ('opens k', 1.779), ('opens l', -1.083), ('opens o', -0.887), ('opens p', 3.145), ('opens q', -0.793), ('opens r', -0.451), ('opens s', -1.189), ('opens t', 1.296), ('opens x', -0.007), ('opens y', -1.13), ('pf after initial', 2.002), ('pf previously', -0.778), ('previous length', -7.48)]
+f88r jars 3 rows 4 marked [7, 18, 26] called [7, 18, 26]
+  scores for all lines after first 0.001 0.007 0.026 0.002 0.860 0.009 0.009 0.114 0.003 0.926 0.022 0.010 0.350 0.094 0.003
+f88v jars 3 rows 3 marked [6, 15, 21] called [6, 15, 21]
+  scores for all lines after first 0.019 0.009 0.004 0.002 0.986 0.006 0.009 0.013 0.008 0.005 0.848 0.008 0.170 0.006 0.008 0.002
+f89r1 jars 3 rows 3 marked [6, 15, 19] called [6, 15, 19]
+  scores for all lines after first 0.011 0.006 0.005 0.176 0.693 0.005 0.015 0.004 0.974 0.009 0.123 0.021 0.006
+f89r2 jars 4 rows 4 marked [6, 12, 22] called [6, 12, 22]
+  scores for all lines after first 0.003 0.021 0.960 0.004 0.092 0.003 0.948 0.010 0.013 0.013 0.008 0.020 0.008
+f89v2 jars 3 rows 3 marked [7, 15, 19] called [7, 19]
+  scores for all lines after first 0.002 0.009 0.004 0.029 0.055 0.148 0.017 0.704 0.010 0.008 0.003
+f89v1 jars 2 rows 2 marked [5, 13] called [5, 13]
+  scores for all lines after first 0.004 0.009 0.017 0.115 0.102 0.007 0.001 0.997 0.004 0.014 0.012 0.006 0.012 0.021 0.003
+f99r jars 4 rows 5 marked [15, 28, 41, 47] called [15, 28, 41, 48]
+  scores for all lines after first 0.016 0.012 0.022 0.655 0.007 0.038 0.003 0.895 0.003 0.012 0.006 0.011 0.530 0.026 0.011 0.013 0.003
+f99v jars 4 rows 4 marked [10, 21, 32, 37] called [10, 21]
+  scores for all lines after first 0.030 0.031 0.008 0.554 0.004 0.024 0.001 0.497 0.005 0.009 0.002 0.077 0.046 0.045 0.034 0.065 0.043 0.003
+f100r jars 2 rows 3 marked [12, 22] called [12, 22]
+  scores for all lines after first 0.004 0.005 0.005 0.887 0.038 0.003 0.012 0.005 0.002
+f100v jars 1 rows 3 marked [14] called [14]
+  scores for all lines after first 0.002 0.006 0.014 0.090 0.016 0.012 0.004 0.002
+f101r jars 3 rows 3 marked [1, 3, 7] called [1]
+  scores for all lines after first 0.002 0.087 0.008 0.017 0.004 0.267 0.003 0.017 0.027
+f101v jars 3 rows 3 marked [19, 22, 25, 28] called [19, 22]
+  scores for all lines after first 0.015 0.004 0.954 0.006 0.032 0.052 0.009 0.010 0.012
+f102r1 jars 3 rows 3 marked [3, 8, 13] called [3, 8]
+  scores for all lines after first 0.013 0.009 0.003 0.996 0.010 0.012 0.016 0.456 0.007 0.015 0.019 0.004
+f102r2 jars 3 rows 3 marked [2, 8, 16] called [2, 8]
+  scores for all lines after first 0.018 0.035 0.119 0.101 0.773 0.014 0.004 0.275 0.005 0.235 0.005 0.007 0.028 0.004
+f102v2 jars 2 rows 3 marked [17, 30, 37] called [17, 30]
+  scores for all lines after first 0.002 0.120 0.229 0.005 0.007 0.001 0.995 0.006 0.017 0.041 0.033 0.110 0.009 0.221 0.029 0.007
+f102v1 jars 2 rows 2 marked [7, 13, 19] called [7, 19]
+  scores for all lines after first 0.004 0.198 0.085 0.013 0.066 0.065 0.002 0.663 0.010 0.006 0.007 0.190 0.001
+sites, starts, called, recovered 208 31 20 19
+exact count matches with marks / jars / plant rows 8 9 4
+on five unequal panels, jar match / row match 5 0
+within-panel ranking fraction, pair-weighted / panel-weighted 0.9459 0.9536
+fixed # calls per panel, random mean / tail for starts recovered 3.1094 1.30129e-16
+constant total rows + gathering better/tied/all 22 1 210 best changes {'f88r': 4, 'f89r2': 3, 'f101r': 2, 'f102v2': 3}
+constant total rows + sheet better/tied/all 11 1 72 best changes {'f88r': 4, 'f89r2': 3, 'f102r2': 2, 'f102v2': 3}
+constant total rows + number of lines better/tied/all 0 1 6 best changes {}
+constant total rows + sheet + lines better/tied/all 0 1 3 best changes {}
+Ranking within each panel. Needed extra starts / found / exact sets / total missed+extra
+marks 31 25 10 12
+   jar-constrained f88r [18, 26] of [18, 26]
+   jar-constrained f88v [15, 21] of [15, 21]
+   jar-constrained f89r1 [15, 19] of [15, 19]
+   jar-constrained f89r2 [12, 14, 22] of [12, 22]
+   jar-constrained f89v2 [17, 19] of [15, 19]
+   jar-constrained f89v1 [13] of [13]
+   jar-constrained f99r [28, 41, 48] of [28, 41, 47]
+   jar-constrained f99v [21, 32, 37] of [21, 32, 37]
+   jar-constrained f100r [22] of [22]
+   jar-constrained f100v [] of []
+   jar-constrained f101r [3, 7] of [3, 7]
+   jar-constrained f101v [22, 25] of [22, 25, 28]
+   jar-constrained f102r1 [8, 13] of [8, 13]
+   jar-constrained f102r2 [8, 11] of [8, 16]
+   jar-constrained f102v2 [30] of [30, 37]
+   jar-constrained f102v1 [19] of [13, 19]
+jars 29 25 9 10
+plant rows 35 25 6 16
+three 32 24 6 15
+Fixed number of all internal calls / found / jars / rows / jar hits, row hits on 5
+20 19 9 4 5 0
+28 24 8 6 3 1
+29 24 7 5 3 1
+31 24 6 4 3 1
+35 24 6 4 3 1
+Alternative threshold / total calls / found / vessel matches / rows
+0.15 32 24 5 3
+0.25 25 22 10 7
+0.35 22 21 10 5
+0.45 22 21 10 5
+0.5 20 19 9 4
+0.55 19 19 8 4
+0.65 18 18 8 4
+0.75 14 14 6 2
+0.85 12 12 5 1
+IT2a-n.txt all letters training panels / slots / marked openings 181 3431 488
+sites, starts, called, recovered 208 31 18 18
+exact count matches with marks / jars / plant rows 8 8 4
+on five unequal panels, jar match / row match 4 0
+within-panel ranking fraction, pair-weighted / panel-weighted 0.9373 0.928
+fixed # calls per panel, random mean / tail for starts recovered 2.7791 3.49521e-17
+constant total rows + gathering better/tied/all 7 1 210 best changes {'f88r': 4, 'f89r2': 3, 'f101r': 2, 'f102v2': 3}
+constant total rows + sheet better/tied/all 1 1 72 best changes {'f88r': 4, 'f89r2': 3}
+constant total rows + number of lines better/tied/all 0 1 6 best changes {}
+constant total rows + sheet + lines better/tied/all 0 1 3 best changes {}
+IT2a-n.txt all length training panels / slots / marked openings 181 3431 488
+sites, starts, called, recovered 208 31 13 11
+exact count matches with marks / jars / plant rows 3 3 3
+on five unequal panels, jar match / row match 1 1
+within-panel ranking fraction, pair-weighted / panel-weighted 0.8632 0.887
+fixed # calls per panel, random mean / tail for starts recovered 2.0895 2.81033e-08
+constant total rows + gathering better/tied/all 42 1 210 best changes {'f88r': 4, 'f89r2': 3, 'f101r': 2, 'f102v2': 3}
+constant total rows + sheet better/tied/all 23 1 72 best changes {'f88r': 4, 'f89r2': 3, 'f102r1': 2, 'f102v2': 3}
+constant total rows + number of lines better/tied/all 3 1 6 best changes {'f88v': 2, 'f102v2': 3}
+constant total rows + sheet + lines better/tied/all 0 1 3 best changes {}
+IT2a-n.txt herbal both training panels / slots / marked openings 122 1394 130
+sites, starts, called, recovered 208 31 17 17
+exact count matches with marks / jars / plant rows 7 8 4
+on five unequal panels, jar match / row match 4 0
+within-panel ranking fraction, pair-weighted / panel-weighted 0.9658 0.9625
+fixed # calls per panel, random mean / tail for starts recovered 2.5845 3.25323e-16
+constant total rows + gathering better/tied/all 19 1 210 best changes {'f88r': 4, 'f89r2': 3, 'f101r': 2, 'f102v2': 3}
+constant total rows + sheet better/tied/all 9 1 72 best changes {'f88r': 4, 'f89r2': 3, 'f102r2': 2, 'f102v2': 3}
+constant total rows + number of lines better/tied/all 0 1 6 best changes {}
+constant total rows + sheet + lines better/tied/all 0 1 3 best changes {}
+IT2a-n.txt hand1 both training panels / slots / marked openings 90 1074 92
+sites, starts, called, recovered 208 31 17 17
+exact count matches with marks / jars / plant rows 7 8 4
+on five unequal panels, jar match / row match 4 0
+within-panel ranking fraction, pair-weighted / panel-weighted 0.963 0.9631
+fixed # calls per panel, random mean / tail for starts recovered 2.5845 3.25323e-16
+constant total rows + gathering better/tied/all 16 1 210 best changes {'f88r': 4, 'f89r2': 3, 'f101r': 2, 'f102v2': 3}
+constant total rows + sheet better/tied/all 6 1 72 best changes {'f88r': 4, 'f89r2': 3, 'f102r2': 2, 'f102v2': 3}
+constant total rows + number of lines better/tied/all 0 1 6 best changes {}
+constant total rows + sheet + lines better/tied/all 0 1 3 best changes {}
