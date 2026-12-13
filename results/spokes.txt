@@ -1,0 +1,165 @@
+hand estimates centre 790 809 pale mean / dark mean / difference / dark farther from centre than previous and following pale
+cap centre 433.52 514.19 80.67 14 14
+outer end 660.89 729.73 68.84 14 14
+inner end 498.52 572.49 73.97 14 14
+midpoint 579.71 651.11 71.4 14 14
+radial span 162.37 157.24 -5.13 5 7
+inner end minus cap centre 65.0 58.3 -6.7 5 6
+hand estimates centre 760 819 pale mean / dark mean / difference / dark farther from centre than previous and following pale
+cap centre 435.51 516.08 80.57 14 14
+outer end 662.64 731.42 68.79 14 14
+inner end 500.47 574.19 73.72 14 14
+midpoint 581.55 652.81 71.26 14 14
+radial span 162.17 157.23 -4.93 5 6
+inner end minus cap centre 64.96 58.11 -6.85 5 6
+ZL3b-n.txt 8 version(s)
+4 pale okeeysar
+5 dark okeody
+6 pale ochoyk
+7 dark ykeey
+8 pale ytory
+9 dark oeesy
+10 pale ytody
+11 dark okody
+12 pale otody
+13 dark okeal/okeol
+14 pale okeod
+15 dark oteeys
+16 pale oteol
+17 dark ykeydy
+18 pale okeod
+19 dark saral
+20 pale saiir
+21 dark okolar
+22 pale ykeody
+23 dark sarydy
+24 pale otchy
+25 dark okeeydy
+26 pale okeyd/okeyg
+27 dark okeod
+28 pale okodchy
+29 dark okeody
+30 pale okcheyr/okcheys
+31 dark oaralys
+lengths: pale and dark totals, two-sided tails out of 16384, dark with preceding / following pale
+letters [(79, 80, 16384, 16384)]
+grouped [(75, 80, 6144, 4608)]
+matching: within (182 pairs), across (196), tails >=within for each pairing out of 16384
+exact [(2, 2, 10240, 10240)]
+prefix [(166, 197, 15154, 14108), (169, 199, 14800, 13288)]
+suffix [(86, 101, 9568, 10992), (87, 99, 8084, 9876), (88, 97, 8036, 8504), (88, 102, 9024, 10596), (89, 95, 6664, 7604), (89, 100, 7452, 9460), (90, 98, 7172, 8060), (91, 96, 5692, 7084)]
+group repeats and circular separations ((5, 29, 'okeody', 4), (14, 18, 'okeod', 4), (14, 27, 'okeod', 13), (18, 27, 'okeod', 9))
+{'all': 70200, 'same gap across different labels': 15288, 'any repeated gap': 21888, 'four across different labels': 1152}
+IT2a-n.txt 1 version(s)
+4 pale okchysar
+5 dark okeody
+6 pale ochoyk
+7 dark ykeey
+8 pale ytary
+9 dark oeesa
+10 pale ytody
+11 dark okody
+12 pale otody
+13 dark okeol
+14 pale okeod
+15 dark oteeys
+16 pale oteol
+17 dark ykeydy
+18 pale okeod
+19 dark saral
+20 pale saiir
+21 dark okolar
+22 pale ykeody
+23 dark sarydy
+24 pale otchy
+25 dark okchydy
+26 pale okeyd
+27 dark okeod
+28 pale okodchy
+29 dark okeody
+30 pale okcheys
+31 dark oaralys
+lengths: pale and dark totals, two-sided tails out of 16384, dark with preceding / following pale
+letters [(79, 80, 16384, 16384)]
+grouped [(74, 79, 3072, 3072)]
+matching: within (182 pairs), across (196), tails >=within for each pairing out of 16384
+exact [(2, 2, 10240, 10240)]
+prefix [(163, 194, 15098, 13872)]
+suffix [(80, 96, 10268, 11772)]
+group repeats and circular separations ((5, 29, 'okeody', 4), (14, 18, 'okeod', 4), (14, 27, 'okeod', 13), (18, 27, 'okeod', 9))
+{'all': 70200, 'same gap across different labels': 15288, 'any repeated gap': 21888, 'four across different labels': 1152}
+RF1b-er.txt 1 version(s)
+4 pale okeeysar
+5 dark okeody
+6 pale ochoyk
+7 dark ykeey
+8 pale ytary
+9 dark oeesy
+10 pale ytody
+11 dark okody
+12 pale otody
+13 dark okeol
+14 pale okeod
+15 dark okeeys
+16 pale oteol
+17 dark ykeydy
+18 pale okeod
+19 dark saral
+20 pale saiir
+21 dark okolar
+22 pale ykeody
+23 dark sarydy
+24 pale otchy
+25 dark okeeydy
+26 pale okeyd
+27 dark okead
+28 pale okodchy
+29 dark okeody
+30 pale okcheys
+31 dark oaralys
+lengths: pale and dark totals, two-sided tails out of 16384, dark with preceding / following pale
+letters [(79, 80, 16384, 16384)]
+grouped [(75, 80, 6144, 4608)]
+matching: within (182 pairs), across (196), tails >=within for each pairing out of 16384
+exact [(2, 0, 4096, 4096)]
+prefix [(177, 204, 13432, 12434)]
+suffix [(88, 94, 4872, 7652)]
+group repeats and circular separations ((5, 29, 'okeody', 4), (14, 18, 'okeod', 4))
+{'all': 8775, 'same gap across different labels': 663, 'any repeated gap': 663, 'four across different labels': 50}
+GC2a-n.txt 1 version(s)
+4 pale ohC9say
+5 dark ohco89
+6 pale o1o9h
+7 dark 9hC9
+8 pale 9kay9
+9 dark occs9
+10 pale 9ko79
+11 dark oho89
+12 pale oko79
+13 dark ohcoe
+14 pale ohco8
+15 dark ohC9s
+16 pale okcoe
+17 dark 9hc989
+18 pale ohco8
+19 dark sayae
+20 pale saZ
+21 dark ohoeay
+22 pale 9hco89
+23 dark say979
+24 pale ok19
+25 dark ohC989
+26 pale ohc97
+27 dark ohcA8
+28 pale oho819
+29 dark ohco89
+30 pale oh1c9s
+31 dark oayae9s
+lengths: pale and dark totals, two-sided tails out of 16384, dark with preceding / following pale
+letters [(72, 77, 6144, 4608)]
+matching: within (182 pairs), across (196), tails >=within for each pairing out of 16384
+exact [(2, 0, 4096, 4096)]
+prefix [(164, 191, 14060, 13322)]
+suffix [(72, 74, 5320, 6652)]
+group repeats and circular separations ((5, 29, 'ohco89', 4), (14, 18, 'ohco8', 4))
+{'all': 8775, 'same gap across different labels': 663, 'any repeated gap': 663, 'four across different labels': 50}

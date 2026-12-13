@@ -1,10 +1,10 @@
 # Reading the Voynich manuscript
 
-What could a reader have looked up in [Yale, Beinecke MS 408](https://collections.library.yale.edu/catalog/2002046)? These are exploratory tests. No word here has an established translation. Latin letters in code style stand for marks in a modern transcription. They do not assign sounds to the script.
+What could a reader have looked up in [Yale, Beinecke MS 408](https://collections.library.yale.edu/catalog/2002046)? These are exploratory tests. No word here has an established translation. Lowercase labels in the notes represent marks in a modern transcription. No pronunciation has been assigned to them. Uppercase codes in the puzzle are invented for a separate experiment.
 
-**[Read the illustrated guide](notes/Voynich-If-the-book-could-speak.pdf)** · 24 pages · [Open the research notebook in Wrenlore](https://kb.cuveebits.com/s/general/p/8IkGX32WrY)
+**[Read the illustrated guide](notes/Voynich-If-the-book-could-speak.pdf)** · 28 pages · [Open the research notebook in Wrenlore](https://kb.cuveebits.com/s/general/p/8IkGX32WrY)
 
-The guide follows the two photographs through the book. Page 3 has a prediction you can check with a finger. Turn to pages 8 to 11 to try the jar count. On page 17 try a date from the life of a Japanese monk. Pages 18 to 20 test two astronomical wheels and a tempting key to the zodiac. Page 24 brings together two channels that disappear into the binding. For bookmarks and clickable sources, open the PDF in a reader.
+The guide follows the two photographs through the book. Page 3 has a prediction you can check with a finger. Turn to pages 8 to 11 to try the jar count. On page 17 try a date from the life of a Japanese monk. On pages 18 to 20 watch a change between editions make a missing word easier to interpret, then try restoring it. Pages 21 to 24 test two astronomical wheels and a tempting key to the zodiac. Page 28 brings together two channels that disappear into the binding. For bookmarks and clickable sources, open the PDF in a reader.
 
 ## Field notes
 
@@ -19,10 +19,12 @@ The guide follows the two photographs through the book. Page 3 has a prediction 
 9. [The mirror across the moons](notes/09-mirror.md) checks two possible planetary readings of folio 67r2 against the colours, the spacing and the later zodiac series.
 10. [Do the jars mark entries?](notes/10-jars.md) counts the vessels and plant rows on sixteen panels and compares them with three readings of the paragraph divisions.
 11. [Hide the jars and keep the writing](notes/11-openings.md) tests whether the writing can locate those divisions when the illustrations are hidden.
+12. [The words move with the spokes](notes/12-spokes.md) asks how a scribe fits writing into a wheel with unequal spokes.
+13. [Which shoulder did the visitor touch?](notes/13-shoulders.md) compares a Ming variant with an 1897 print and tests whether one could restore a missing word in a known 28-part list.
 
 ## Repeat the checks
 
-Python 3.9 or later and its standard library are enough. From the repository root run
+Python 3.9 or later and its standard library are enough for the following checks. The optional pixel check below uses Pillow and NumPy. From the repository root run
 
 ```sh
 python3 scripts/voynich_check.py
@@ -38,6 +40,8 @@ python3 scripts/known_sounds.py
 python3 scripts/sectors.py
 python3 scripts/containers.py
 python3 scripts/paragraphs.py
+python3 scripts/spokes.py
+python3 scripts/shoulders.py
 ```
 
 These scripts read [public transcriptions](https://www.voynich.nu/transcr.html) over HTTPS. They also take local inputs as described in each file. A disagreement between transcriptions describes uncertainty about the same marks on one manuscript. Several readings of one book share much of their evidence.
@@ -89,3 +93,19 @@ Ties for first share the credit equally. The log score is the average base-two l
 The [complete scores and checks](results/paragraphs.txt) give the one-based record numbers, the scores of every possible internal break in sequence, and the threshold and ranking results. The 0.5 cutoff tends to miss breaks. The within-panel comparison supplies a count from jars, plant rows or a constant of three, then takes the highest scoring joins up to this count minus one. For the other ranking test, supply one total for the whole section and take that many internal joins regardless of panel.
 
 For an alternative way of testing the jar counts, assign a join of score p the odds p / (1 − p). A proposed count k on a panel requires k − 1 internal breaks. Sum the products of odds over all subsets of k − 1 joins, then add the logs of those sums over all panels. This treats independence as a scoring convention. Multiplying all the odds by a positive constant c adds 29 log(c) to the score of every arrangement with 45 vessels on 16 panels. Thus every arrangement has the same shift. The program checks this by direct calculation. The comparisons are descriptive and were developed after looking at the pages.
+
+## The spokes
+
+[spokes.py](scripts/spokes.py) joins all parts of each f69v Ri inscription, with the original directions preserved. ZL gives three independent two-way ambiguities. All eight readings are tested. Grouped signs collapse the common ch, sh and four gallows clusters as described above. No such conversion is applied to GC. Compare neighbouring pairs in both possible matchings. The length check is two-sided. The other checks count how many of the 16,384 within-pair swaps give at least as large a sum of common prefix lengths, common suffix lengths or complete matches over same-colour pairs. Exchanging a complete neighbouring pair reverses its assignment to the two classes. The distance check fixes one member of a repeated pair at position zero, tries each other position for its partner and chooses an unordered group of two or three of the remaining 26 positions. A shorter circular separation is used throughout. The model preserves the observed multiplicities, with no attempt to model why forms recur.
+
+The [hand estimates](results/f69v-points.csv) use [this unscaled Yale crop](https://collections.library.yale.edu/iiif/2/1006199/1120,920,1590,1600/full/0/default.jpg), with (0,0) at top left and two alternative origins near the centre. Coordinates mark approximate centres of the green ovals, the start of the writing at the outside and the end near the oval. An inscription’s radial span is the difference of the distances from the origin to its endpoints. The midpoint statistic averages these two distances.
+
+The optional [ink check](scripts/ink.py) requires Pillow and NumPy. Run `python3 scripts/ink.py` or pass the unmodified [larger Yale JPEG](https://collections.library.yale.edu/iiif/2/1006199/1010,830,1800,1800/full/0/default.jpg) using `--image FILE`. The two regions are at the same scale. The centre of the first measurement (790,809) shifts to (900,899). Only angles from the earlier display markers are used. Select pixels within four degrees in either direction, at radii 430 to 800 inclusive, where green is below 139 on a 0 to 255 scale, red exceeds green by at least 10 and green exceeds blue by at least 16. The median is taken per sector, and the two means are then computed giving each inscription equal weight. The program also varies the grid, origin, colours, angular windows and radii. These are exploratory measures of ink position, with visible limitations described in the chapter. Minor pixel variation can arise with different JPEG decoders.
+
+## The shoulder test
+
+[shoulders.py](scripts/shoulders.py) uses the five inputs in `data408.py` and GC2a-n.txt from `containers.py`. Use `--data DIR` to read local copies. The program extracts 28 prompts and their stations from T1299. It checks the flank variants in the apparatus and prints the five additional variant notes. The identifications of the readings in the Japanese printing are visual judgements. The control swaps the third pair only. It does not purport to reproduce the whole Ming or Japanese wording.
+
+Number the first prompt as 1. The target pairs start at positions 9, 15, 18 and 24. For a common nonempty string X, two forms must read A+X and B+X, with A and B distinct nonempty strings. A and B are fixed across pairs, with X free to vary. Trying the same test on reversed strings allows the markers to occur at the end. Include every admissible cut. Try both orientations for the flanks, 28 starts, two directions around the ring and two marker positions for 224 possibilities per reading. Scoring counts how many positions admit the same two markers, even allowing two body parts to share a spelling. The separate order-free bound counts how many distinct nonempty stems can carry a fixed pair of markers, ignoring order, adjacency and even possible reuse of a label. A bound below four excludes four **distinct** stems in that more permissive test.
+
+In the control the shape of the four pairs is known. The character version uses the extracted expressions. The experimental phonetic version takes the first recorded spelling per character in the dictionary data, discards tone and keeps three unlisted characters as distinct symbols. Those affect only unpaired positions 13, 22 and 26. The printed puzzle renames the signs of the eight paired expressions by order of first appearance before swapping the third pair. The program verifies the possible alignments for all rotations, directions and reversals of writing, then hides each expression in turn at the original orientation. The search knows where there is a blank, but is given neither its role nor the correct orientation. A solution in which the blank is outside all four pairs casts an abstention. Otherwise the three visible pairs determine possible marker substitutions. The program collects all possible completions from all fits and reports whether a unique correct word was recovered. It separately verifies the answer for the artificial puzzle. See [the full output](results/shoulders.txt).

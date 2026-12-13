@@ -1,0 +1,45 @@
+Chinese section numbers, with first station numbered one
+9 10 張 翼 右肩 左肩
+15 16 房 心 右臂 左臂
+18 19 箕 斗 右脅 左脅
+24 25 室 壁 右腿髀 左腿髀
+0392032 右【大】，左【明】
+0392033 左【大】，右【明】
+0389016 猛【大】，牆【明】
+0389017 毘【大】，略【明】
+0389018 卒【大】，六十【明】
+0389019 消【大】，稻【明】
+0389020 亦【大】，不【明】
+unlisted character in position(s) [13, 22, 26]
+characters alternative order scores [4, 3]
+full fits for artificial example False [(False, (7, 1, False), [('左', '右')]), (False, (11, -1, False), [('右', '左')])]
+positions x directions x string orders verified 112 flanks exchanged False
+one blank at a time (type, options including abstention, unique correct) and number [(('paired', 1, True), 8), (('unpaired', 1, False), 20)]
+full fits for artificial example True [(True, (11, -1, False), [('右', '左')])]
+positions x directions x string orders verified 112 flanks exchanged True
+one blank at a time (type, options including abstention, unique correct) and number [(('paired', 1, True), 8), (('unpaired', 1, False), 20)]
+dictionary alternative order scores [4, 3]
+full fits for artificial example False [(False, (7, 1, False), [('ꡒꡡ', 'ꡃꡞꡓ')]), (False, (11, -1, False), [('ꡃꡞꡓ', 'ꡒꡡ')])]
+positions x directions x string orders verified 112 flanks exchanged False
+one blank at a time (type, options including abstention, unique correct) and number [(('paired', 1, True), 8), (('unpaired', 1, False), 20)]
+full fits for artificial example True [(True, (11, -1, False), [('ꡃꡞꡓ', 'ꡒꡡ')])]
+positions x directions x string orders verified 112 flanks exchanged True
+one blank at a time (type, options including abstention, unique correct) and number [(('paired', 1, True), 8), (('unpaired', 1, False), 20)]
+Book illustration. Letters stand for the first 14 individual dictionary signs encountered in the paired expressions.
+9 10 ABCDEF GHDEF
+15 16 ABCIB GHIB
+18 19 ABCJE GHJE
+24 25 ABCKLMNB GHKLMNB
+substitution {'ꡃ': 'A', 'ꡞ': 'B', 'ꡓ': 'C', 'ꡂ': 'D', 'ꡦ': 'E', 'ꡋ': 'F', 'ꡒ': 'G', 'ꡡ': 'H', 'ꡎ': 'I', 'ꡜ': 'J', 'ꡉ': 'K', 'ꡟ': 'L', 'ꡠ': 'M', 'ꡌ': 'N'}
+hidden 19, single prediction ['ABCJE']
+ZL3b-n.txt 8 possible readings
+original (ordinary, flanks exchanged, unordered bound): readings [((1, 1, 2), 8)]
+grouped (ordinary, flanks exchanged, unordered bound): readings [((1, 1, 2), 8)]
+IT2a-n.txt 1 possible readings
+original (ordinary, flanks exchanged, unordered bound): readings [((1, 1, 2), 1)]
+grouped (ordinary, flanks exchanged, unordered bound): readings [((1, 1, 2), 1)]
+RF1b-er.txt 1 possible readings
+original (ordinary, flanks exchanged, unordered bound): readings [((1, 1, 2), 1)]
+grouped (ordinary, flanks exchanged, unordered bound): readings [((1, 1, 2), 1)]
+GC2a-n.txt 1 possible readings
+original (ordinary, flanks exchanged, unordered bound): readings [((1, 1, 2), 1)]
