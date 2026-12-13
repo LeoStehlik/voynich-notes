@@ -1,0 +1,51 @@
+Archived proof verified 1082 appearing once 1033
+Two separate witnesses [('chtl', 3, ['cht', 'chtl', 'htl', 'tl']), ('otan', 2, ['ot', 'ota', 'otan', 'tan'])]
+Each line has number of forms, necessary units, sufficient units for <=2 pieces
+join agreed 6197 1082 1207
+join aligned 4600 886 988
+join identical 3144 690 773
+join repeated 2118 311 334
+split agreed 6146 1050 1166
+split aligned 5014 915 1007
+split identical 3409 710 792
+split repeated 2136 306 335
+intersection agreed 5925 1034 1152
+intersection aligned 4022 792 885
+intersection identical 2805 634 713
+up to 10 EVA letters 6136 1044 1159
+dictionary 9446 853 2140
+source 14319 1415 mapped 14242 1385
+T1299 grouped into pairs, known construction with 566 3773 555 592
+Three pieces, maximum length 14 inventory 483
+Example only olkeedal ('ol', 'kee', 'dal')
+Example only polkeedal ('pol', 'kee', 'dal')
+Example only okeodaly ('ok', 'eod', 'aly')
+Three pieces, maximum length 5 inventory 478
+Example only olkeedal ('ol', 'kee', 'dal')
+Example only polkeedal ('pol', 'kee', 'dal')
+Example only okeodaly ('ok', 'eod', 'aly')
+held out quire codes MS
+train 5494 test 703 pieces 455 pass 657 ambiguous 608
+threshold, pieces, accepted, ambiguous 24 622 682 663
+threshold, pieces, accepted, ambiguous 40 495 675 640
+threshold, pieces, accepted, ambiguous 60 468 671 630
+threshold, pieces, accepted, ambiguous 120 454 663 609
+threshold, pieces, accepted, ambiguous 190 454 667 607
+split options olkeedal [('ol', 'kee', 'dal'), ('olk', 'ee', 'dal'), ('olk', 'eed', 'al'), ('olkee', 'dal'), ('olkee', 'd', 'al'), ('olkee', 'da', 'l')]
+split options doldam [('d', 'ol', 'dam'), ('d', 'old', 'am'), ('do', 'l', 'dam'), ('do', 'ld', 'am'), ('do', 'lda', 'm')]
+0 average 189.645 range 167 213 of novel n 693.66 covered 0.26 originals row 0.9338
+1 average 635.15 range 621 651 of novel n 511.65 covered 0.8719 originals row 0.923
+2 average 656.075 range 647 664 of novel n 342.43 covered 0.9158 originals row 0.9278
+3 average 656.61 range 651 662 of novel n 152.65 covered 0.9391 originals row 0.941
+held out quire codes T
+train 4839 test 1358 pieces 425 pass 1301 ambiguous 1172
+threshold, pieces, accepted, ambiguous 24 566 1327 1262
+threshold, pieces, accepted, ambiguous 40 464 1315 1223
+threshold, pieces, accepted, ambiguous 60 438 1306 1187
+threshold, pieces, accepted, ambiguous 120 431 1306 1179
+threshold, pieces, accepted, ambiguous 190 441 1302 1161
+split options polkeedal [('pol', 'kee', 'dal')]
+0 average 296.885 range 271 326 of novel n 1338.23 covered 0.2078 originals row 0.9582
+1 average 1236.13 range 1216 1257 of novel n 964.42 covered 0.8773 originals row 0.9514
+2 average 1284.76 range 1271 1298 of novel n 735.16 covered 0.9192 originals row 0.9484
+3 average 1297.47 range 1286 1308 of novel n 441.14 covered 0.9304 originals row 0.945
