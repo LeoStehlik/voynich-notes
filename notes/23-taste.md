@@ -13,7 +13,7 @@ It works in **175 of the next 179 entries**. Here are two of the entries in the 
 
 Read down the columns. The names on the left are different. The central sign never changes in these examples. The next two signs agree. Across the book, the first answer after that central sign is so constrained we could put almost every example into just five piles.
 
-Now give us back the dictionary. The subjects are [mica](https://zybb.njucm.edu.cn/yaocai_info.asp?unid=317) and [liquorice root](https://herbaltcm.sn.polyu.edu.hk/tc/herbal/liquorice-root). The mark is 味, *taste*. The next signs tell us that **both were classified as sweet in flavour and neutral in nature**. Our second pair of peas and autumn is a mineral and a root.
+Now give us back the dictionary. The subjects are [mica](https://www.zdic.net/hans/%E4%BA%91%E6%AF%8D) and [liquorice root](https://herbaltcm.sn.polyu.edu.hk/tc/herbal/liquorice-root). The mark is 味, *taste*. The next signs tell us that **both were classified as sweet in flavour and neutral in nature**. Our second pair of peas and autumn is a mineral and a root.
 
 This is the [*Shennong bencao jing*](https://zh.wikisource.org/zh-hans/%E7%A5%9E%E8%BE%B2%E6%9C%AC%E8%8D%89%E7%B6%93). Its introduction actually names the five tastes. We never gave that information to the search. It found a position in the text where one of those five was very likely to occur. Someone who could read the book supplied the meanings. These are historical categories.
 

@@ -12,7 +12,7 @@ I nearly threw these two lines away. They are the only lines classified as centr
 
 **108v.** Four groups again in the ZL reading with doubtful spaces joined. The very last one reads `otedy`. That is the form above [two heads on the same page, 84r](https://collections.library.yale.edu/iiif/2/1006226/1160,190,1030,550/900,/0/default.jpg). It also occurs by a tube on 77r. I know no reason to translate the two endings alike.
 
-These lines were transcribed before us. See the [earlier record for 105r](https://www.ic.unicamp.br/~stolfi/EXPORT/00-EXPORT/Notes/015/pages-html/f105r.html) and the [word records for 108v](https://www.thevoynich.org/resources/tools/substrate/static/folio-f108v.html). Centring, alignment and the number of groups depend partly on editorial judgement. These could be ordinary continuations of a paragraph. The other two lines of these kinds in this gathering, inside pages 105r and 114r, end `ytam` and `alkam`.
+These lines were transcribed before us. See the [word records for 105r](https://www.thevoynich.org/resources/tools/substrate/static/folio-f105r.html) and the [word records for 108v](https://www.thevoynich.org/resources/tools/substrate/static/folio-f108v.html). Centring, alignment and the number of groups depend partly on editorial judgement. These could be ordinary continuations of a paragraph. The other two lines of these kinds in this gathering, inside pages 105r and 114r, end `ytam` and `alkam`.
 
 ## How many other pictures can we bring to the end of a page?
 
