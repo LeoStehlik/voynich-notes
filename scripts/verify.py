@@ -102,6 +102,7 @@ def main():
         ("roles", "roles"),
         ("finder", "finder"),
         ("closings", "closings"),
+        ("transfer", "transfer"),
     ]:
         jobs.append((name, ["--data", "."], text))
     for name in ("handbook", "stanza"):

@@ -1,0 +1,186 @@
+Ordinary, centred and right-aligned lines. Last group in transcription order.
+One ending per panel, chosen uniformly. Columns give the number of hits at the actual close, at previous paragraph ends, expected close total, panels with both possible scores, and exact upper fraction.
+
+ ZL3b-n.txt split doubtful spaces False
+Panels by illustration [('B', 19), ('C', 1), ('H', 87), ('P', 15), ('S', 2), ('T', 6)]
+Last line types [('P0', 118), ('Pc', 9), ('Pr', 3)]
+Elsewhere all panels with alternatives 130 of 130
+  final-y 58/130 other 116/236 mean 60.319 informative 74 upper 0.752013
+    hits f1r.27 f2r.13 f2v.8 f4r.13 f4v.14 f5r.7 f7r.10 f11r.7 f13r.10 f14r.13 f16r.13 f20r.13 f20v.11 f23r.11 f23v.12 f27r.13 f29v.12 f30r.13 f31r.16 f32v.11 f34r.15 f34v.11 f39r.16 f39v.14 f40v.19 f42v.15 f43v.16 f44r.11 f45v.11 f46r.15 f47r.11 f47v.14 f48v.11 f52v.14 f58r.41 f65v.6 f66v.13 f75v.49 f76r.56 f76v.41 f77r.48 f79r.44 f82r.33 f82v.38 f83r.24 f83v.33 f84v.41 f85r1.35 f86v5.39 f88v.26 f89v1.20 f95r2.9 f95v1.13 f99v.43 f100r.27 f101r.10 f102r1.17 f102r2.20
+  initial-ok-ot 16/130 other 26/236 mean 14.728 informative 35 upper 0.387273
+    hits f13r.10 f26r.10 f34v.11 f36r.9 f42v.15 f44r.11 f55v.12 f58r.41 f66v.13 f77v.42 f78v.32 f80r.53 f85r1.35 f89v1.20 f94v.12 f100r.27
+  similar-pair 3/130 other 7/236 mean 3.069 informative 10 upper 0.643947
+    hits f1r.27 f37r.11 f47r.11
+Elsewhere within two panels with alternatives 97 of 130
+  final-y 58/130 other 66/142 mean 57.886 informative 49 upper 0.545136
+  initial-ok-ot 16/130 other 15/142 mean 14.783 informative 22 upper 0.374340
+  similar-pair 3/130 other 2/142 mean 1.583 informative 5 upper 0.178241
+Herbal all panels with alternatives 87 of 87
+  final-y 37/87 other 49/118 mean 37.433 informative 43 upper 0.613673
+  initial-ok-ot 9/87 other 13/118 mean 9.250 informative 19 upper 0.635115
+  similar-pair 2/87 other 4/118 mean 2.250 informative 6 upper 0.731481
+Herbal within two panels with alternatives 61 of 87
+  final-y 37/87 other 30/74 mean 36.333 informative 27 upper 0.472055
+  initial-ok-ot 9/87 other 9/74 mean 9.667 informative 12 upper 0.752267
+  similar-pair 2/87 other 1/74 mean 1.167 informative 3 upper 0.333333
+Small plants and vessels all panels with alternatives 15 of 15
+  final-y 7/15 other 12/28 mean 6.750 informative 10 upper 0.563079
+  initial-ok-ot 2/15 other 5/28 mean 2.417 informative 6 upper 0.777778
+  similar-pair 0/15 other 1/28 mean 0.333 informative 1 upper 1.000000
+Small plants and vessels within two panels with alternatives 11 of 15
+  final-y 7/15 other 7/15 mean 7.000 informative 6 upper 0.656250
+  initial-ok-ot 2/15 other 2/15 mean 2.333 informative 3 upper 0.833333
+  similar-pair 0/15 other 0/15 mean 0.000 informative 0 upper 1.000000
+Pools all panels with alternatives 19 of 19
+  final-y 9/19 other 39/59 mean 11.702 informative 13 upper 0.967231
+  initial-ok-ot 3/19 other 5/59 mean 2.283 informative 8 upper 0.410648
+  similar-pair 0/19 other 1/59 mean 0.125 informative 1 upper 1.000000
+Pools within two panels with alternatives 16 of 19
+  final-y 9/19 other 20/33 mean 10.636 informative 10 upper 0.920668
+  initial-ok-ot 3/19 other 2/33 mean 1.950 informative 5 upper 0.293750
+  similar-pair 0/19 other 0/33 mean 0.000 informative 0 upper 1.000000
+Extra checks
+Explicit P0 at the selected end all panels with alternatives 118 of 118
+  final-y 52/118 other 106/210 mean 55.919 informative 67 upper 0.869129
+  initial-ok-ot 15/118 other 20/210 mean 12.950 informative 31 upper 0.273737
+  similar-pair 3/118 other 6/210 mean 2.958 informative 9 upper 0.617091
+Explicit P0 at the selected end within two panels with alternatives 89 of 118
+  final-y 52/118 other 61/126 mean 54.219 informative 44 upper 0.798516
+  initial-ok-ot 15/118 other 11/126 mean 13.450 informative 19 upper 0.307894
+  similar-pair 3/118 other 1/126 mean 1.417 informative 4 upper 0.125000
+Legible last groups only all panels with alternatives 119 of 121
+  final-y 53/121 other 103/211 mean 54.469 informative 65 upper 0.694012
+  initial-ok-ot 16/121 other 24/211 mean 14.611 informative 32 upper 0.365940
+  similar-pair 3/121 other 6/211 mean 2.736 informative 9 upper 0.553980
+Legible last groups only within two panels with alternatives 90 of 121
+  final-y 53/121 other 59/128 mean 50.719 informative 45 upper 0.292802
+  initial-ok-ot 16/121 other 13/128 mean 14.033 informative 20 upper 0.249500
+  similar-pair 3/121 other 2/128 mean 1.583 informative 5 upper 0.178241
+All remaining types all panels with alternatives 9 of 9
+  final-y 5/9 other 16/31 mean 4.433 informative 8 upper 0.486233
+  initial-ok-ot 2/9 other 3/31 mean 0.778 informative 2 upper 0.148148
+  similar-pair 1/9 other 1/31 mean 0.361 informative 2 upper 0.333333
+All remaining types within two panels with alternatives 9 of 9
+  final-y 5/9 other 9/20 mean 3.917 informative 6 upper 0.314815
+  initial-ok-ot 2/9 other 2/20 mean 0.833 informative 2 upper 0.166667
+  similar-pair 1/9 other 1/20 mean 0.417 informative 2 upper 0.375000
+Hand 3 outside final gathering all panels with alternatives 7 of 7
+  final-y 4/7 other 10/13 mean 5.000 informative 5 upper 0.927083
+  initial-ok-ot 2/7 other 2/13 mean 1.250 informative 3 upper 0.361111
+  similar-pair 0/7 other 0/13 mean 0.000 informative 0 upper 1.000000
+Hand 3 outside final gathering within two panels with alternatives 6 of 7
+  final-y 4/7 other 6/8 mean 4.500 informative 3 upper 0.888889
+  initial-ok-ot 2/7 other 1/8 mean 1.000 informative 2 upper 0.222222
+  similar-pair 0/7 other 0/8 mean 0.000 informative 0 upper 1.000000
+Original group all panels with alternatives 23 of 23
+  final-y 17/23 other 109/260 mean 10.426 informative 23 upper 0.003389
+  initial-ok-ot 9/23 other 38/260 mean 4.014 informative 21 upper 0.008158
+  similar-pair 2/23 other 4/260 mean 0.536 informative 6 upper 0.092061
+Original group within two panels with alternatives 23 of 23
+  final-y 17/23 other 57/130 mean 11.248 informative 23 upper 0.008477
+  initial-ok-ot 9/23 other 19/130 mean 5.605 informative 18 upper 0.055438
+  similar-pair 2/23 other 3/130 mean 0.941 informative 5 upper 0.218119
+
+ ZL3b-n.txt split doubtful spaces True
+Panels by illustration [('B', 19), ('C', 1), ('H', 87), ('P', 15), ('S', 2), ('T', 6)]
+Last line types [('P0', 118), ('Pc', 9), ('Pr', 3)]
+Elsewhere all panels with alternatives 130 of 130
+  final-y 58/130 other 116/236 mean 60.319 informative 74 upper 0.752013
+  initial-ok-ot 14/130 other 22/236 mean 12.783 informative 31 upper 0.387187
+  similar-pair 3/130 other 8/236 mean 3.569 informative 11 upper 0.757866
+Elsewhere within two panels with alternatives 94 of 130
+  final-y 58/130 other 65/136 mean 58.374 informative 44 upper 0.607141
+  initial-ok-ot 14/130 other 13/136 mean 12.236 informative 21 upper 0.282712
+  similar-pair 3/130 other 4/136 mean 2.726 informative 7 upper 0.563244
+
+ IT2a-n.txt split doubtful spaces False
+Panels by illustration [('B', 19), ('C', 2), ('H', 91), ('P', 15), ('S', 2), ('T', 6)]
+Last line types [('P0', 120), ('Pc', 12), ('Pr', 3)]
+Elsewhere all panels with alternatives 135 of 135
+  final-y 62/135 other 122/266 mean 61.852 informative 82 upper 0.532287
+    hits f1r.27 f2r.13 f2v.8 f4r.13 f4v.14 f5r.7 f7r.10 f11r.7 f13r.10 f14r.13 f16r.13 f20r.13 f20v.11 f23r.11 f23v.12 f24r.20 f26v.9 f27r.13 f29v.12 f30r.13 f31r.16 f32v.11 f34r.15 f34v.11 f39r.16 f39v.14 f40v.19 f42v.15 f43v.16 f44r.11 f45v.11 f46r.15 f47r.11 f47v.14 f48v.11 f52v.14 f58r.41 f65v.6 f66v.13 f75v.49 f76r.56 f76v.41 f77r.48 f79r.44 f82r.33 f82v.38 f83r.24 f83v.33 f84v.41 f85r1.35 f86v4.9 f86v5.39 f88v.26 f89v1.20 f94r.9 f95r2.9 f95v1.13 f99v.43 f100r.27 f101r.10 f102r1.17 f102r2.20
+  initial-ok-ot 15/135 other 29/266 mean 14.567 informative 35 upper 0.505085
+    hits f13r.10 f26r.10 f27r.13 f36r.9 f42v.15 f44r.11 f55v.12 f58r.41 f66v.13 f77v.42 f78v.32 f80r.53 f85r1.35 f94v.12 f100r.27
+  similar-pair 1/135 other 9/266 mean 3.058 informative 10 upper 0.978125
+    hits f1r.27
+Elsewhere within two panels with alternatives 98 of 135
+  final-y 62/135 other 67/151 mean 61.390 informative 50 upper 0.487451
+  initial-ok-ot 15/135 other 16/151 mean 14.036 informative 23 upper 0.417841
+  similar-pair 1/135 other 4/151 mean 1.726 informative 5 upper 0.892857
+Herbal all panels with alternatives 91 of 91
+  final-y 40/91 other 54/138 mean 39.167 informative 49 upper 0.459755
+  initial-ok-ot 9/91 other 17/138 mean 10.083 informative 20 upper 0.767326
+  similar-pair 0/91 other 5/138 mean 1.917 informative 5 upper 1.000000
+Herbal within two panels with alternatives 62 of 91
+  final-y 40/91 other 31/83 mean 38.450 informative 29 upper 0.343142
+  initial-ok-ot 9/91 other 10/83 mean 9.833 informative 12 upper 0.781684
+  similar-pair 0/91 other 2/83 mean 0.833 informative 2 upper 1.000000
+Small plants and vessels all panels with alternatives 15 of 15
+  final-y 7/15 other 12/31 mean 6.250 informative 10 upper 0.428819
+  initial-ok-ot 1/15 other 4/31 mean 1.667 informative 5 upper 0.875000
+  similar-pair 0/15 other 1/31 mean 0.333 informative 1 upper 1.000000
+Small plants and vessels within two panels with alternatives 11 of 15
+  final-y 7/15 other 7/16 mean 7.333 informative 5 upper 0.770833
+  initial-ok-ot 1/15 other 3/16 mean 1.667 informative 4 upper 0.888889
+  similar-pair 0/15 other 1/16 mean 0.500 informative 1 upper 1.000000
+Pools all panels with alternatives 19 of 19
+  final-y 9/19 other 40/60 mean 12.052 informative 14 upper 0.977963
+  initial-ok-ot 3/19 other 4/60 mean 1.917 informative 7 upper 0.288484
+  similar-pair 0/19 other 2/60 mean 0.458 informative 2 upper 1.000000
+Pools within two panels with alternatives 16 of 19
+  final-y 9/19 other 18/31 mean 10.500 informative 10 upper 0.903807
+  initial-ok-ot 3/19 other 2/31 mean 1.917 informative 5 upper 0.281250
+  similar-pair 0/19 other 0/31 mean 0.000 informative 0 upper 1.000000
+Extra checks
+Explicit P0 at the selected end all panels with alternatives 120 of 120
+  final-y 53/120 other 108/222 mean 55.919 informative 70 upper 0.803662
+  initial-ok-ot 13/120 other 19/222 mean 11.500 informative 29 upper 0.339250
+  similar-pair 1/120 other 8/222 mean 2.958 informative 9 upper 0.975694
+Explicit P0 at the selected end within two panels with alternatives 90 of 120
+  final-y 53/120 other 60/131 mean 54.583 informative 44 upper 0.740044
+  initial-ok-ot 13/120 other 12/131 mean 11.750 informative 20 upper 0.361767
+  similar-pair 1/120 other 3/131 mean 1.583 informative 4 upper 0.875000
+Legible last groups only all panels with alternatives 135 of 135
+  final-y 62/135 other 122/266 mean 61.852 informative 82 upper 0.532287
+  initial-ok-ot 15/135 other 29/266 mean 14.567 informative 35 upper 0.505085
+  similar-pair 1/135 other 9/266 mean 3.058 informative 10 upper 0.978125
+Legible last groups only within two panels with alternatives 98 of 135
+  final-y 62/135 other 67/151 mean 61.390 informative 50 upper 0.487451
+  initial-ok-ot 15/135 other 16/151 mean 14.036 informative 23 upper 0.417841
+  similar-pair 1/135 other 4/151 mean 1.726 informative 5 upper 0.892857
+All remaining types all panels with alternatives 10 of 10
+  final-y 6/10 other 16/37 mean 4.383 informative 9 upper 0.205567
+  initial-ok-ot 2/10 other 4/37 mean 0.900 informative 3 upper 0.211111
+  similar-pair 1/10 other 1/37 mean 0.350 informative 2 upper 0.325000
+All remaining types within two panels with alternatives 9 of 10
+  final-y 6/10 other 11/21 mean 5.107 informative 6 upper 0.380952
+  initial-ok-ot 2/10 other 1/21 mean 0.619 informative 2 upper 0.095238
+  similar-pair 1/10 other 1/21 mean 0.393 informative 2 upper 0.357143
+Hand 3 outside final gathering all panels with alternatives 8 of 8
+  final-y 5/8 other 10/16 mean 5.250 informative 6 upper 0.739583
+  initial-ok-ot 2/8 other 3/16 mean 1.417 informative 4 upper 0.439815
+  similar-pair 0/8 other 0/16 mean 0.000 informative 0 upper 1.000000
+Hand 3 outside final gathering within two panels with alternatives 6 of 8
+  final-y 5/8 other 7/10 mean 5.333 informative 4 upper 0.814815
+  initial-ok-ot 2/8 other 1/10 mean 1.000 informative 2 upper 0.222222
+  similar-pair 0/8 other 0/10 mean 0.000 informative 0 upper 1.000000
+Original group all panels with alternatives 23 of 23
+  final-y 17/23 other 112/264 mean 10.434 informative 23 upper 0.003559
+  initial-ok-ot 9/23 other 37/264 mean 3.723 informative 19 upper 0.004291
+  similar-pair 2/23 other 5/264 mean 0.631 informative 7 upper 0.124391
+Original group within two panels with alternatives 23 of 23
+  final-y 17/23 other 55/127 mean 11.027 informative 23 upper 0.007306
+  initial-ok-ot 9/23 other 15/127 mean 4.693 informative 16 upper 0.014909
+  similar-pair 2/23 other 3/127 mean 0.691 informative 5 upper 0.139678
+
+ IT2a-n.txt split doubtful spaces True
+Panels by illustration [('B', 19), ('C', 2), ('H', 91), ('P', 15), ('S', 2), ('T', 6)]
+Last line types [('P0', 120), ('Pc', 12), ('Pr', 3)]
+Elsewhere all panels with alternatives 135 of 135
+  final-y 62/135 other 122/266 mean 61.852 informative 82 upper 0.532287
+  initial-ok-ot 15/135 other 29/266 mean 14.567 informative 35 upper 0.505085
+  similar-pair 1/135 other 9/266 mean 3.058 informative 10 upper 0.978125
+Elsewhere within two panels with alternatives 98 of 135
+  final-y 62/135 other 67/151 mean 61.390 informative 50 upper 0.487451
+  initial-ok-ot 15/135 other 16/151 mean 14.036 informative 23 upper 0.417841
+  similar-pair 1/135 other 4/151 mean 1.726 informative 5 upper 0.892857
