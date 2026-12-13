@@ -1,0 +1,469 @@
+Earlier trial placements in sector order [('Capricorn', 'Aquarius', 'Pisces', 'Aries', 'Taurus', 'Gemini', 'Cancer', 'Leo', 'Virgo', 'Libra', 'Scorpio', 'Sagittarius'), ('Aquarius', 'Capricorn', 'Sagittarius', 'Scorpio', 'Libra', 'Virgo', 'Leo', 'Cancer', 'Gemini', 'Taurus', 'Aries', 'Pisces')]
+
+ ZL3b-n.txt join
+Bath panels, pharmaceutical panels with labels 11 15
+Both photographs [(('f77v', 2), 'otol.shedy'), (('f77v', 4), 'otolor'), (('f99v', 2), 'otoldy'), (('f99v', 19), 'otolsar')]
+All L* beginning like the first five [(('f67r2', 62), 'otolor'), (('f71r', 14), 'otoloaram'), (('f77v', 4), 'otolor')]
+Whole book groups beginning like first five 10
+Next caption and Pisces okodar okody
+Light Aries inner [(13, 'otolchdy'), (14, 'otoloaram'), (15, 'oteeol'), (16, 'otolchd'), (17, 'otaldar')]
+Aries within panel, preserve first 0 total and inner slots 15 5 all three inside if redistributed 2/91
+Aries within panel, preserve first 2 total and inner slots 12 5 all three inside if redistributed 1/22
+Aries within panel, preserve first 3 total and inner slots 3 3 all three inside if redistributed 1
+Any four-character opening >=3 in five of these 15 528 3003
+At least five 9 octhys ('f72v1', 3) octhy 5
+At least five 11 otolor ('f71r', 14) otoloaram 5
+Sum best prefix lengths, omit crescent False fixed trials [14, 22] scores and counts [(9, 1), (10, 1), (11, 3), (12, 2), (13, 3), (14, 7), (15, 2), (18, 1), (19, 1), (20, 2), (22, 1)]
+Sum best prefix lengths, omit crescent True fixed trials [12, 17] scores and counts [(7, 1), (8, 2), (9, 3), (10, 2), (11, 2), (12, 5), (16, 2), (17, 2), (18, 1)]
+Fixed missing positions. Trial, omit, skip first n shared characters, observed score / assignments >= observed / total / share
+Scorpio () 0 (14, 3135408, 3628800, '86.40%')
+Scorpio () 2 (3, 2203536, 3628800, '60.72%')
+Scorpio (11,) 0 (12, 283422, 362880, '78.10%')
+Scorpio (11,) 2 (3, 159600, 362880, '43.98%')
+Scorpio (11, 12) 0 (9, 35690, 40320, '88.52%')
+Scorpio (11, 12) 2 (2, 25008, 40320, '62.02%')
+Aries () 0 (22, 166706, 3628800, '4.59%')
+Aries () 2 (6, 452856, 3628800, '12.48%')
+Aries (11,) 0 (17, 72378, 362880, '19.95%')
+Aries (11,) 2 (3, 160032, 362880, '44.10%')
+Aries (11, 12) 0 (13, 16828, 40320, '41.74%')
+Aries (11, 12) 2 (1, 32928, 40320, '81.67%')
+No borrowing across signs. A face votes only for its strongest match, minimum three
+4 3 ['Cancer'] expected in trials ['Aries', 'Scorpio']
+6 4 ['Gemini', 'Pisces', 'Taurus'] expected in trials ['Gemini', 'Virgo']
+7 3 ['Gemini', 'Leo', 'Scorpio'] expected in trials ['Cancer', 'Leo']
+9 5 ['Libra'] expected in trials ['Virgo', 'Gemini']
+10 3 ['Cancer'] expected in trials ['Libra', 'Taurus']
+11 5 ['Aries'] expected in trials ['Scorpio', 'Aries']
+12 4 ['Pisces'] expected in trials ['Sagittarius', 'Pisces']
+Corresponding prefix lengths in both trials, dash for unavailable signs
+['-', '-', 1, 0, 0, 4, 0, 0, 2, 2, 2, 3]
+['-', '-', 1, 2, 0, 2, 3, 2, 1, 2, 5, 4]
+Nonlabel check. Distinct clean groups per body and sign [7, 9, 8, 6, 6, 4, 7, 5, 8, 9, 8, 6] [('Pisces', 77), ('Aries', 99), ('Taurus', 113), ('Gemini', 57), ('Cancer', 88), ('Leo', 65), ('Virgo', 56), ('Libra', 55), ('Scorpio', 49), ('Sagittarius', 56)]
+Crescent paragraph against circles [('Pisces', ['aiin']), ('Aries', ['aiin']), ('Taurus', ['aiin']), ('Gemini', ['aiin']), ('Leo', ['aiin', 'sheody'])]
+Trial Scorpio body to band [(3, 'Pisces', ['am', 'ar']), (4, 'Aries', ['ar']), (5, 'Taurus', ['aiin', 'okeor']), (6, 'Gemini', ['saiin']), (7, 'Cancer', ['alaiin']), (8, 'Leo', ['chol', 'daiin', 'or']), (12, 'Sagittarius', ['dy'])]
+Trial Aries body to band [(3, 'Sagittarius', ['ar']), (4, 'Scorpio', ['ar']), (10, 'Taurus', ['aiin', 'daiin']), (11, 'Aries', ['aiin']), (12, 'Pisces', ['aiin', 'sal', 'todaiin'])]
+Body to band weighted False trial scores and first, last ranks of 24 [('11', (3, 4)), ('8', (8, 13))] top 14
+Body to band weighted True trial scores and first, last ranks of 24 [('21/5', (4, 4)), ('13/5', (14, 14))] top 91/15
+Rule first 4 otol photo pair ['otol'] any repeated prefix on both sides, number of bath/pharma panel pairs 6
+All double matches across bath and pharma [('f77r', 'f89r2', 'otol'), ('f77r', 'f99v', 'otol'), ('f77v', 'f89r2', 'otol'), ('f77v', 'f99v', 'otol'), ('f80r', 'f99r', 'okar'), ('f82v', 'f102v2', 'okol')]
+Locations of target [(('f67r2', 62), 'otolor'), (('f68r1', 25), 'otol'), (('f70v2', 33), 'otolal'), (('f71r', 13), 'otolchdy'), (('f71r', 14), 'otoloaram'), (('f71r', 16), 'otolchd'), (('f72r2', 21), 'otolam'), (('f75v', 37), 'otoly'), (('f77r', 5), 'otol'), (('f77r', 50), 'otolaiino'), (('f77v', 2), 'otol.shedy'), (('f77v', 4), 'otolor'), (('f84r', 11), 'otoly'), (('fRos', 149), 'otol'), (('f89r1', 4), 'otoldy'), (('f89r2', 9), 'otold[:y]'), (('f89r2', 34), 'otolarol'), (('f99r', 14), 'otoldy'), (('f99v', 2), 'otoldy'), (('f99v', 19), 'otolsar'), (('f101v', 3), 'otol')]
+Target twice or more [('f71r', [13, 14, 16]), ('f77r', [5, 50]), ('f77v', [2, 4]), ('f89r2', [9, 34]), ('f99v', [2, 19])]
+Zodiac labels with this prefix [(('f70v2', 33), 'otolal'), (('f71r', 13), 'otolchdy'), (('f71r', 14), 'otoloaram'), (('f71r', 16), 'otolchd'), (('f72r2', 21), 'otolam')]
+Contiguous Lz blocks 29 with >=3 equal openings [('f70v2', 2, 19, [('otal', 6)]), ('f70v1', 2, 10, [('otal', 3)]), ('f71r', 2, 10, [('otal', 3), ('oteo', 4)]), ('f71r', 13, 5, [('otol', 3)]), ('f72r2', 7, 15, [('okal', 5)]), ('f72v3', 2, 18, [('okal', 3)]), ('f72v2', 2, 18, [('cheo', 3), ('okeo', 3)]), ('f72v1', 2, 20, [('oteo', 3)]), ('f73r', 6, 16, [('otee', 3)]), ('f73v', 6, 16, [('okeo', 3)])]
+Five-label blocks [('f70v1', 13, 5, []), ('f71r', 13, 5, [('otol', 3)]), ('f71v', 13, 5, []), ('f72r1', 13, 5, []), ('f72r2', 1, 5, [])]
+Each face / group / hits by sign
+1 qoto []
+2 dchd []
+3 ysal []
+4 ytod []
+5  []
+6 otar [('Gemini', 2), ('Pisces', 3), ('Taurus', 3)]
+7  []
+8 ytch []
+9 octh [('Cancer', 1), ('Libra', 1)]
+10 ytok []
+11 otol [('Aries', 3), ('Gemini', 1), ('Pisces', 1)]
+12 okod [('Pisces', 1)]
+Crescent in all signs [('Aries', 3), ('Gemini', 1), ('Pisces', 1)]
+Omit crescent False two fixed trials [[(6, 'Gemini', 2)], [(11, 'Aries', 3), (12, 'Pisces', 1)]] all 24 by matching sectors [(0, 7), (1, 16), (2, 1)] by matched labels [(0, 7), (1, 9), (2, 2), (3, 5), (4, 1)]
+Omit crescent True two fixed trials [[(6, 'Gemini', 2)], [(12, 'Pisces', 1)]] all 24 by matching sectors [(0, 12), (1, 12)] by matched labels [(0, 12), (1, 6), (2, 2), (3, 4)]
+Rule first 3 oto photo pair ['oto'] any repeated prefix on both sides, number of bath/pharma panel pairs 28
+Crescent in all signs [('Aries', 3), ('Cancer', 1), ('Gemini', 1), ('Pisces', 2)]
+Omit crescent False two fixed trials [[(6, 'Gemini', 6), (12, 'Sagittarius', 1)], [(7, 'Leo', 1), (11, 'Aries', 3), (12, 'Pisces', 1)]] all 24 by matching sectors [(0, 2), (1, 7), (2, 11), (3, 3), (4, 1)] by matched labels [(0, 2), (1, 4), (2, 4), (3, 1), (4, 1), (5, 2), (6, 1), (7, 3), (9, 1), (10, 3), (11, 1), (12, 1)]
+Omit crescent True two fixed trials [[(6, 'Gemini', 6), (12, 'Sagittarius', 1)], [(7, 'Leo', 1), (12, 'Pisces', 1)]] all 24 by matching sectors [(0, 4), (1, 7), (2, 12), (3, 1)] by matched labels [(0, 4), (1, 3), (2, 5), (3, 2), (4, 1), (5, 1), (7, 2), (9, 1), (10, 3), (11, 1), (12, 1)]
+Rule first 5 otolo photo pair [] any repeated prefix on both sides, number of bath/pharma panel pairs 0
+Crescent in all signs [('Aries', 1)]
+Omit crescent False two fixed trials [[], [(11, 'Aries', 1)]] all 24 by matching sectors [(0, 20), (1, 4)] by matched labels [(0, 20), (1, 4)]
+Omit crescent True two fixed trials [[], []] all 24 by matching sectors [(0, 22), (1, 2)] by matched labels [(0, 22), (1, 2)]
+Rule join 4 otol photo pair ['otol'] any repeated prefix on both sides, number of bath/pharma panel pairs 6
+Crescent in all signs [('Aries', 3), ('Gemini', 1), ('Pisces', 1)]
+Omit crescent False two fixed trials [[(6, 'Gemini', 2)], [(11, 'Aries', 3), (12, 'Pisces', 1)]] all 24 by matching sectors [(0, 7), (1, 16), (2, 1)] by matched labels [(0, 7), (1, 9), (2, 2), (3, 5), (4, 1)]
+Omit crescent True two fixed trials [[(6, 'Gemini', 2)], [(12, 'Pisces', 1)]] all 24 by matching sectors [(0, 12), (1, 12)] by matched labels [(0, 12), (1, 6), (2, 2), (3, 4)]
+Rule single 4 otol photo pair [] any repeated prefix on both sides, number of bath/pharma panel pairs 3
+Rule group 4 otol photo pair ['otol'] any repeated prefix on both sides, number of bath/pharma panel pairs 6
+Crescent in all signs [('Aries', 3), ('Gemini', 1), ('Pisces', 1)]
+Omit crescent False two fixed trials [[(6, 'Gemini', 2)], [(11, 'Aries', 3), (12, 'Pisces', 1)]] all 24 by matching sectors [(0, 11), (1, 12), (2, 1)] by matched labels [(0, 11), (1, 5), (2, 2), (3, 5), (4, 1)]
+Omit crescent True two fixed trials [[(6, 'Gemini', 2)], [(12, 'Pisces', 1)]] all 24 by matching sectors [(0, 16), (1, 8)] by matched labels [(0, 16), (1, 2), (2, 2), (3, 4)]
+
+ ZL3b-n.txt split
+Bath panels, pharmaceutical panels with labels 11 15
+Both photographs [(('f77v', 2), 'otol.shedy'), (('f77v', 4), 'otolor'), (('f99v', 2), 'otoldy'), (('f99v', 19), 'otolsar')]
+All L* beginning like the first five [(('f67r2', 62), 'otolor'), (('f71r', 14), 'otoloaram'), (('f77v', 4), 'otolor')]
+Whole book groups beginning like first five 9
+Next caption and Pisces okodar okody
+Light Aries inner [(13, 'otolchdy'), (14, 'otoloaram'), (15, 'oteeol'), (16, 'otolchd'), (17, 'otaldar')]
+Aries within panel, preserve first 0 total and inner slots 15 5 all three inside if redistributed 2/91
+Aries within panel, preserve first 2 total and inner slots 12 5 all three inside if redistributed 1/22
+Aries within panel, preserve first 3 total and inner slots 3 3 all three inside if redistributed 1
+Any four-character opening >=3 in five of these 15 528 3003
+At least five 9 octhys ('f72v1', 3) octhy 5
+At least five 11 otolor ('f71r', 14) otoloaram 5
+Sum best prefix lengths, omit crescent False fixed trials [14, 22] scores and counts [(9, 1), (10, 1), (11, 3), (12, 2), (13, 3), (14, 7), (15, 2), (18, 1), (19, 1), (20, 2), (22, 1)]
+Sum best prefix lengths, omit crescent True fixed trials [12, 17] scores and counts [(7, 1), (8, 2), (9, 3), (10, 2), (11, 2), (12, 5), (16, 2), (17, 2), (18, 1)]
+Nonlabel check. Distinct clean groups per body and sign [7, 9, 8, 6, 7, 4, 7, 5, 8, 9, 8, 7] [('Pisces', 81), ('Aries', 102), ('Taurus', 116), ('Gemini', 63), ('Cancer', 95), ('Leo', 70), ('Virgo', 67), ('Libra', 62), ('Scorpio', 53), ('Sagittarius', 61)]
+Crescent paragraph against circles [('Pisces', ['aiin']), ('Aries', ['aiin']), ('Taurus', ['aiin']), ('Gemini', ['aiin']), ('Cancer', ['aiin']), ('Leo', ['aiin', 'sheody']), ('Virgo', ['aiin']), ('Libra', ['aiin']), ('Scorpio', ['aiin'])]
+Trial Scorpio body to band [(3, 'Pisces', ['am', 'ar']), (4, 'Aries', ['ar']), (5, 'Taurus', ['aiin', 'okeo']), (6, 'Gemini', ['saiin']), (7, 'Cancer', ['air', 'alaiin']), (8, 'Leo', ['chol', 'daiin', 'or']), (10, 'Libra', ['aiin']), (11, 'Scorpio', ['aiin']), (12, 'Sagittarius', ['dy'])]
+Trial Aries body to band [(3, 'Sagittarius', ['ar']), (4, 'Scorpio', ['ar']), (5, 'Libra', ['aiin', 'am', 'r']), (10, 'Taurus', ['aiin', 'daiin']), (11, 'Aries', ['aiin']), (12, 'Pisces', ['aiin', 'dy', 'sal', 'todaiin'])]
+Body to band weighted False trial scores and first, last ranks of 24 [('14', (9, 11)), ('12', (15, 17))] top 16
+Body to band weighted True trial scores and first, last ranks of 24 [('46/15', (13, 13)), ('271/90', (14, 14))] top 657/140
+Rule first 4 otol photo pair ['otol'] any repeated prefix on both sides, number of bath/pharma panel pairs 6
+All double matches across bath and pharma [('f77r', 'f89r2', 'otol'), ('f77r', 'f99v', 'otol'), ('f77v', 'f89r2', 'otol'), ('f77v', 'f99v', 'otol'), ('f80r', 'f99r', 'okar'), ('f82v', 'f102v2', 'okol')]
+Locations of target [(('f67r2', 62), 'otolor'), (('f68r1', 25), 'otol'), (('f70v2', 33), 'otolal'), (('f71r', 13), 'otolchdy'), (('f71r', 14), 'otoloaram'), (('f71r', 16), 'otolchd'), (('f72r2', 21), 'otolam'), (('f75v', 37), 'otoly'), (('f77r', 5), 'otol'), (('f77r', 50), 'otolaiin.o'), (('f77v', 2), 'otol.shedy'), (('f77v', 4), 'otolor'), (('f84r', 11), 'otoly'), (('fRos', 149), 'otol'), (('f89r1', 4), 'otoldy'), (('f89r2', 9), 'otold[:y]'), (('f89r2', 34), 'otolarol'), (('f99r', 14), 'otoldy'), (('f99v', 2), 'otoldy'), (('f99v', 19), 'otolsar'), (('f101v', 3), 'otol')]
+Target twice or more [('f71r', [13, 14, 16]), ('f77r', [5, 50]), ('f77v', [2, 4]), ('f89r2', [9, 34]), ('f99v', [2, 19])]
+Zodiac labels with this prefix [(('f70v2', 33), 'otolal'), (('f71r', 13), 'otolchdy'), (('f71r', 14), 'otoloaram'), (('f71r', 16), 'otolchd'), (('f72r2', 21), 'otolam')]
+Crescent in all signs [('Aries', 3), ('Gemini', 1), ('Pisces', 1)]
+Omit crescent False two fixed trials [[(6, 'Gemini', 2)], [(11, 'Aries', 3), (12, 'Pisces', 1)]] all 24 by matching sectors [(0, 7), (1, 16), (2, 1)] by matched labels [(0, 7), (1, 9), (2, 2), (3, 5), (4, 1)]
+Omit crescent True two fixed trials [[(6, 'Gemini', 2)], [(12, 'Pisces', 1)]] all 24 by matching sectors [(0, 12), (1, 12)] by matched labels [(0, 12), (1, 6), (2, 2), (3, 4)]
+
+ IT2a-n.txt join
+Bath panels, pharmaceutical panels with labels 11 15
+Both photographs [(('f77v', 2), 'otol.shedy'), (('f77v', 4), 'otolor'), (('f99v', 2), 'otoldy'), (('f99v', 19), 'otolsar')]
+All L* beginning like the first five [(('f67r2', 62), 'otolor'), (('f71r', 14), 'otoloaram'), (('f77v', 4), 'otolor')]
+Whole book groups beginning like first five 11
+Next caption and Pisces okadar okody
+Light Aries inner [(13, 'otol.chdy'), (14, 'otoloaram'), (15, 'oteeol'), (16, 'otolchd'), (17, 'otal.dar')]
+Aries within panel, preserve first 0 total and inner slots 15 5 all three inside if redistributed 2/91
+Aries within panel, preserve first 2 total and inner slots 12 5 all three inside if redistributed 1/22
+Aries within panel, preserve first 3 total and inner slots 3 3 all three inside if redistributed 1
+Any four-character opening >=3 in five of these 15 528 3003
+At least five 9 octhys ('f72v1', 3) octhy 5
+At least five 11 otolor ('f71r', 14) otoloaram 5
+Sum best prefix lengths, omit crescent False fixed trials [15, 20] scores and counts [(10, 2), (11, 2), (12, 2), (13, 2), (14, 3), (15, 5), (16, 2), (18, 1), (19, 2), (20, 2), (21, 1)]
+Sum best prefix lengths, omit crescent True fixed trials [11, 15] scores and counts [(8, 2), (9, 1), (10, 3), (11, 2), (12, 4), (13, 2), (15, 3), (16, 1), (17, 1), (18, 1)]
+Fixed missing positions. Trial, omit, skip first n shared characters, observed score / assignments >= observed / total / share
+Scorpio () 0 (15, 3130166, 3628800, '86.26%')
+Scorpio () 2 (5, 1301160, 3628800, '35.86%')
+Scorpio (11,) 0 (11, 339654, 362880, '93.60%')
+Scorpio (11,) 2 (3, 206160, 362880, '56.81%')
+Scorpio (11, 12) 0 (8, 37692, 40320, '93.48%')
+Scorpio (11, 12) 2 (2, 24288, 40320, '60.24%')
+Aries () 0 (20, 774652, 3628800, '21.35%')
+Aries () 2 (4, 2052600, 3628800, '56.56%')
+Aries (11,) 0 (15, 200970, 362880, '55.38%')
+Aries (11,) 2 (1, 362880, 362880, '100.00%')
+Aries (11, 12) 0 (12, 22226, 40320, '55.12%')
+Aries (11, 12) 2 (0, 40320, 40320, '100.00%')
+No borrowing across signs. A face votes only for its strongest match, minimum three
+4 3 ['Cancer'] expected in trials ['Aries', 'Scorpio']
+6 4 ['Gemini', 'Pisces', 'Taurus'] expected in trials ['Gemini', 'Virgo']
+7 3 ['Gemini', 'Scorpio'] expected in trials ['Cancer', 'Leo']
+9 5 ['Libra'] expected in trials ['Virgo', 'Gemini']
+10 3 ['Cancer'] expected in trials ['Libra', 'Taurus']
+11 5 ['Aries'] expected in trials ['Scorpio', 'Aries']
+12 4 ['Libra'] expected in trials ['Sagittarius', 'Pisces']
+Corresponding prefix lengths in both trials, dash for unavailable signs
+['-', '-', 1, 0, 0, 4, 0, 0, 1, 2, 4, 3]
+['-', '-', 1, 2, 0, 2, 2, 2, 1, 2, 5, 3]
+Nonlabel check. Distinct clean groups per body and sign [6, 10, 9, 6, 6, 4, 7, 5, 8, 9, 8, 7] [('Pisces', 84), ('Aries', 106), ('Taurus', 119), ('Gemini', 65), ('Cancer', 96), ('Leo', 72), ('Virgo', 68), ('Libra', 63), ('Scorpio', 56), ('Sagittarius', 63)]
+Crescent paragraph against circles [('Pisces', ['aiin']), ('Aries', ['aiin']), ('Taurus', ['aiin']), ('Gemini', ['aiin']), ('Cancer', ['aiin']), ('Leo', ['aiin', 'sheody']), ('Virgo', ['aiin']), ('Libra', ['aiin'])]
+Trial Scorpio body to band [(3, 'Pisces', ['am', 'ar']), (4, 'Aries', ['ar']), (5, 'Taurus', ['aiin', 'okeor']), (6, 'Gemini', ['saiin']), (8, 'Leo', ['or']), (10, 'Libra', ['aiin']), (12, 'Sagittarius', ['dy'])]
+Trial Aries body to band [(3, 'Sagittarius', ['ar']), (4, 'Scorpio', ['ar']), (5, 'Libra', ['aiin', 'am']), (8, 'Cancer', ['or']), (9, 'Gemini', ['dy']), (10, 'Taurus', ['aiin', 'daiin']), (11, 'Aries', ['aiin']), (12, 'Pisces', ['aiin', 'dy', 'todaiin'])]
+Body to band weighted False trial scores and first, last ranks of 24 [('9', (18, 20)), ('12', (5, 9))] top 13
+Body to band weighted True trial scores and first, last ranks of 24 [('49/20', (16, 16)), ('41/15', (12, 12))] top 67/15
+Rule first 4 otol photo pair ['otol'] any repeated prefix on both sides, number of bath/pharma panel pairs 6
+All double matches across bath and pharma [('f77r', 'f102v2', 'otol'), ('f77r', 'f89r2', 'otol'), ('f77r', 'f99v', 'otol'), ('f77v', 'f102v2', 'otol'), ('f77v', 'f89r2', 'otol'), ('f77v', 'f99v', 'otol')]
+Locations of target [(('f67r2', 62), 'otolor'), (('f68r1', 25), 'otol'), (('f68r2', 7), 'otolchcthy'), (('f70v1', 11), 'otol.ypsharal'), (('f70v1', 14), 'otolaiin'), (('f71r', 13), 'otol.chdy'), (('f71r', 14), 'otoloaram'), (('f71r', 16), 'otolchd'), (('f72r2', 21), 'otolam'), (('f72v3', 10), 'otoly'), (('f72v3', 32), 'otoly.yty'), (('f73r', 1), 'otoly'), (('f75v', 37), 'otoly'), (('f77r', 5), 'otol'), (('f77r', 50), 'otolaiino'), (('f77v', 2), 'otol.shedy'), (('f77v', 4), 'otolor'), (('f82v', 45), 'otoldy'), (('f84r', 11), 'otoly'), (('f89r1', 4), 'otoldy'), (('f89r2', 9), 'otoldy'), (('f89r2', 34), 'otolarol'), (('f99r', 14), 'otoldy'), (('f99v', 2), 'otoldy'), (('f99v', 19), 'otolsar'), (('f102v2', 7), 'otol'), (('f102v2', 24), 'otolky')]
+Target twice or more [('f102v2', [7, 24]), ('f70v1', [11, 14]), ('f71r', [13, 14, 16]), ('f72v3', [10, 32]), ('f77r', [5, 50]), ('f77v', [2, 4]), ('f89r2', [9, 34]), ('f99v', [2, 19])]
+Zodiac labels with this prefix [(('f70v1', 11), 'otol.ypsharal'), (('f70v1', 14), 'otolaiin'), (('f71r', 13), 'otol.chdy'), (('f71r', 14), 'otoloaram'), (('f71r', 16), 'otolchd'), (('f72r2', 21), 'otolam'), (('f72v3', 10), 'otoly'), (('f72v3', 32), 'otoly.yty'), (('f73r', 1), 'otoly')]
+Contiguous Lz blocks 29 with >=3 equal openings [('f70v2', 2, 19, [('otal', 6)]), ('f71r', 2, 10, [('otal', 3), ('oteo', 4)]), ('f71r', 13, 5, [('otol', 3)]), ('f72r2', 7, 15, [('okal', 5)]), ('f72v2', 2, 18, [('okeo', 4)]), ('f72v1', 2, 20, [('oteo', 3)]), ('f73r', 6, 16, [('otee', 3)]), ('f73v', 6, 16, [('okeo', 3)])]
+Five-label blocks [('f70v1', 13, 5, []), ('f71r', 13, 5, [('otol', 3)]), ('f71v', 13, 5, []), ('f72r1', 13, 5, []), ('f72r2', 1, 5, [])]
+Each face / group / hits by sign
+1 qoto []
+2 dcho []
+3 ysal []
+4 ytod []
+5  []
+6 otar [('Gemini', 2), ('Pisces', 2), ('Taurus', 2)]
+7 chod []
+8 ytch []
+9 octh [('Cancer', 1), ('Libra', 1)]
+10 ytok []
+11 otol [('Aries', 5), ('Gemini', 1), ('Leo', 2), ('Scorpio', 1)]
+12 okad [('Libra', 1)]
+Crescent in all signs [('Aries', 5), ('Gemini', 1), ('Leo', 2), ('Scorpio', 1)]
+Omit crescent False two fixed trials [[(6, 'Gemini', 2), (11, 'Scorpio', 1)], [(11, 'Aries', 5)]] all 24 by matching sectors [(0, 9), (1, 10), (2, 5)] by matched labels [(0, 9), (1, 4), (2, 6), (3, 2), (4, 1), (5, 2)]
+Omit crescent True two fixed trials [[(6, 'Gemini', 2)], []] all 24 by matching sectors [(0, 13), (1, 10), (2, 1)] by matched labels [(0, 13), (1, 4), (2, 7)]
+Rule first 3 oto photo pair ['oto'] any repeated prefix on both sides, number of bath/pharma panel pairs 33
+Crescent in all signs [('Aries', 6), ('Cancer', 1), ('Gemini', 1), ('Leo', 2), ('Pisces', 1), ('Scorpio', 1)]
+Omit crescent False two fixed trials [[(6, 'Gemini', 6), (11, 'Scorpio', 1), (12, 'Sagittarius', 1)], [(11, 'Aries', 6), (12, 'Pisces', 4)]] all 24 by matching sectors [(1, 5), (2, 8), (3, 9), (4, 2)] by matched labels [(1, 3), (2, 3), (3, 1), (4, 2), (5, 2), (7, 2), (8, 3), (10, 3), (11, 3), (13, 1), (14, 1)]
+Omit crescent True two fixed trials [[(6, 'Gemini', 6), (12, 'Sagittarius', 1)], [(12, 'Pisces', 4)]] all 24 by matching sectors [(1, 9), (2, 10), (3, 5)] by matched labels [(1, 5), (2, 3), (4, 3), (5, 2), (6, 1), (7, 3), (8, 1), (10, 2), (11, 2), (12, 2)]
+Rule first 5 otolo photo pair [] any repeated prefix on both sides, number of bath/pharma panel pairs 0
+Crescent in all signs [('Aries', 1)]
+Omit crescent False two fixed trials [[], [(11, 'Aries', 1)]] all 24 by matching sectors [(0, 20), (1, 4)] by matched labels [(0, 20), (1, 4)]
+Omit crescent True two fixed trials [[], []] all 24 by matching sectors [(0, 22), (1, 2)] by matched labels [(0, 22), (1, 2)]
+Rule join 4 otol photo pair ['otol'] any repeated prefix on both sides, number of bath/pharma panel pairs 6
+Crescent in all signs [('Aries', 5), ('Gemini', 1), ('Leo', 2), ('Scorpio', 1)]
+Omit crescent False two fixed trials [[(6, 'Gemini', 2), (11, 'Scorpio', 1)], [(11, 'Aries', 5)]] all 24 by matching sectors [(0, 9), (1, 10), (2, 5)] by matched labels [(0, 9), (1, 4), (2, 6), (3, 2), (4, 1), (5, 2)]
+Omit crescent True two fixed trials [[(6, 'Gemini', 2)], []] all 24 by matching sectors [(0, 13), (1, 10), (2, 1)] by matched labels [(0, 13), (1, 4), (2, 7)]
+Rule single 4 otol photo pair [] any repeated prefix on both sides, number of bath/pharma panel pairs 3
+Rule group 4 otol photo pair ['otol'] any repeated prefix on both sides, number of bath/pharma panel pairs 6
+Crescent in all signs [('Aries', 5), ('Gemini', 1), ('Leo', 2), ('Scorpio', 1)]
+Omit crescent False two fixed trials [[(6, 'Gemini', 2), (11, 'Scorpio', 1)], [(11, 'Aries', 5)]] all 24 by matching sectors [(0, 11), (1, 10), (2, 3)] by matched labels [(0, 11), (1, 3), (2, 6), (3, 1), (4, 1), (5, 2)]
+Omit crescent True two fixed trials [[(6, 'Gemini', 2)], []] all 24 by matching sectors [(0, 16), (1, 8)] by matched labels [(0, 16), (1, 2), (2, 6)]
+
+ IT2a-n.txt split
+Bath panels, pharmaceutical panels with labels 11 15
+Both photographs [(('f77v', 2), 'otol.shedy'), (('f77v', 4), 'otolor'), (('f99v', 2), 'otoldy'), (('f99v', 19), 'otolsar')]
+All L* beginning like the first five [(('f67r2', 62), 'otolor'), (('f71r', 14), 'otoloaram'), (('f77v', 4), 'otolor')]
+Whole book groups beginning like first five 11
+Next caption and Pisces okadar okody
+Light Aries inner [(13, 'otol.chdy'), (14, 'otoloaram'), (15, 'oteeol'), (16, 'otolchd'), (17, 'otal.dar')]
+Aries within panel, preserve first 0 total and inner slots 15 5 all three inside if redistributed 2/91
+Aries within panel, preserve first 2 total and inner slots 12 5 all three inside if redistributed 1/22
+Aries within panel, preserve first 3 total and inner slots 3 3 all three inside if redistributed 1
+Any four-character opening >=3 in five of these 15 528 3003
+At least five 9 octhys ('f72v1', 3) octhy 5
+At least five 11 otolor ('f71r', 14) otoloaram 5
+Sum best prefix lengths, omit crescent False fixed trials [15, 20] scores and counts [(10, 2), (11, 2), (12, 2), (13, 2), (14, 3), (15, 5), (16, 2), (18, 1), (19, 2), (20, 2), (21, 1)]
+Sum best prefix lengths, omit crescent True fixed trials [11, 15] scores and counts [(8, 2), (9, 1), (10, 3), (11, 2), (12, 4), (13, 2), (15, 3), (16, 1), (17, 1), (18, 1)]
+Nonlabel check. Distinct clean groups per body and sign [6, 10, 9, 6, 6, 4, 7, 5, 8, 9, 8, 7] [('Pisces', 84), ('Aries', 106), ('Taurus', 119), ('Gemini', 65), ('Cancer', 96), ('Leo', 72), ('Virgo', 68), ('Libra', 63), ('Scorpio', 56), ('Sagittarius', 63)]
+Crescent paragraph against circles [('Pisces', ['aiin']), ('Aries', ['aiin']), ('Taurus', ['aiin']), ('Gemini', ['aiin']), ('Cancer', ['aiin']), ('Leo', ['aiin', 'sheody']), ('Virgo', ['aiin']), ('Libra', ['aiin'])]
+Trial Scorpio body to band [(3, 'Pisces', ['am', 'ar']), (4, 'Aries', ['ar']), (5, 'Taurus', ['aiin', 'okeor']), (6, 'Gemini', ['saiin']), (8, 'Leo', ['or']), (10, 'Libra', ['aiin']), (12, 'Sagittarius', ['dy'])]
+Trial Aries body to band [(3, 'Sagittarius', ['ar']), (4, 'Scorpio', ['ar']), (5, 'Libra', ['aiin', 'am']), (8, 'Cancer', ['or']), (9, 'Gemini', ['dy']), (10, 'Taurus', ['aiin', 'daiin']), (11, 'Aries', ['aiin']), (12, 'Pisces', ['aiin', 'dy', 'todaiin'])]
+Body to band weighted False trial scores and first, last ranks of 24 [('9', (18, 20)), ('12', (5, 9))] top 13
+Body to band weighted True trial scores and first, last ranks of 24 [('49/20', (16, 16)), ('41/15', (12, 12))] top 67/15
+Rule first 4 otol photo pair ['otol'] any repeated prefix on both sides, number of bath/pharma panel pairs 6
+All double matches across bath and pharma [('f77r', 'f102v2', 'otol'), ('f77r', 'f89r2', 'otol'), ('f77r', 'f99v', 'otol'), ('f77v', 'f102v2', 'otol'), ('f77v', 'f89r2', 'otol'), ('f77v', 'f99v', 'otol')]
+Locations of target [(('f67r2', 62), 'otolor'), (('f68r1', 25), 'otol'), (('f68r2', 7), 'otolchcthy'), (('f70v1', 11), 'otol.ypsharal'), (('f70v1', 14), 'otolaiin'), (('f71r', 13), 'otol.chdy'), (('f71r', 14), 'otoloaram'), (('f71r', 16), 'otolchd'), (('f72r2', 21), 'otolam'), (('f72v3', 10), 'otoly'), (('f72v3', 32), 'otoly.yty'), (('f73r', 1), 'otoly'), (('f75v', 37), 'otoly'), (('f77r', 5), 'otol'), (('f77r', 50), 'otolaiino'), (('f77v', 2), 'otol.shedy'), (('f77v', 4), 'otolor'), (('f82v', 45), 'otoldy'), (('f84r', 11), 'otoly'), (('f89r1', 4), 'otoldy'), (('f89r2', 9), 'otoldy'), (('f89r2', 34), 'otolarol'), (('f99r', 14), 'otoldy'), (('f99v', 2), 'otoldy'), (('f99v', 19), 'otolsar'), (('f102v2', 7), 'otol'), (('f102v2', 24), 'otolky')]
+Target twice or more [('f102v2', [7, 24]), ('f70v1', [11, 14]), ('f71r', [13, 14, 16]), ('f72v3', [10, 32]), ('f77r', [5, 50]), ('f77v', [2, 4]), ('f89r2', [9, 34]), ('f99v', [2, 19])]
+Zodiac labels with this prefix [(('f70v1', 11), 'otol.ypsharal'), (('f70v1', 14), 'otolaiin'), (('f71r', 13), 'otol.chdy'), (('f71r', 14), 'otoloaram'), (('f71r', 16), 'otolchd'), (('f72r2', 21), 'otolam'), (('f72v3', 10), 'otoly'), (('f72v3', 32), 'otoly.yty'), (('f73r', 1), 'otoly')]
+Crescent in all signs [('Aries', 5), ('Gemini', 1), ('Leo', 2), ('Scorpio', 1)]
+Omit crescent False two fixed trials [[(6, 'Gemini', 2), (11, 'Scorpio', 1)], [(11, 'Aries', 5)]] all 24 by matching sectors [(0, 9), (1, 10), (2, 5)] by matched labels [(0, 9), (1, 4), (2, 6), (3, 2), (4, 1), (5, 2)]
+Omit crescent True two fixed trials [[(6, 'Gemini', 2)], []] all 24 by matching sectors [(0, 13), (1, 10), (2, 1)] by matched labels [(0, 13), (1, 4), (2, 7)]
+
+ GC2a-n.txt join
+Bath panels, pharmaceutical panels with labels 11 15
+Both photographs [(('f77v', 2), 'okoe.2c89'), (('f77v', 4), 'okoeoy'), (('f99v', 2), 'okoe89'), (('f99v', 19), 'okoesay')]
+All L* beginning like the first five [(('f67r2', 62), 'okoeoy'), (('f71r', 14), 'okoeoayap'), (('f77v', 4), 'okoeoy')]
+Whole book groups beginning like first five 11
+Next caption and Pisces oho7ay oho79
+Light Aries inner [(13, 'okoe189'), (14, 'okoeoayap'), (15, 'okCoe'), (16, 'okoe18'), (17, 'okae.8ay')]
+Aries within panel, preserve first 0 total and inner slots 15 5 all three inside if redistributed 2/91
+Aries within panel, preserve first 2 total and inner slots 11 5 all three inside if redistributed 2/33
+Aries within panel, preserve first 3 total and inner slots 3 3 all three inside if redistributed 1
+Any four-character opening >=3 in five of these 15 363 3003
+At least five 11 okoeoy ('f71r', 14) okoeoayap 5
+Sum best prefix lengths, omit crescent False fixed trials [13, 21] scores and counts [(10, 4), (11, 4), (12, 1), (13, 5), (14, 3), (15, 1), (16, 1), (17, 2), (18, 1), (19, 1), (21, 1)]
+Sum best prefix lengths, omit crescent True fixed trials [11, 16] scores and counts [(7, 2), (8, 1), (9, 4), (10, 1), (11, 5), (12, 2), (14, 2), (15, 2), (16, 1)]
+Fixed missing positions. Trial, omit, skip first n shared characters, observed score / assignments >= observed / total / share
+Scorpio () 0 (13, 3362854, 3628800, '92.67%')
+Scorpio () 2 (2, 2856000, 3628800, '78.70%')
+Scorpio (11,) 0 (11, 305460, 362880, '84.18%')
+Scorpio (11,) 2 (2, 206160, 362880, '56.81%')
+Scorpio (11, 12) 0 (9, 32464, 40320, '80.52%')
+Scorpio (11, 12) 2 (2, 19200, 40320, '47.62%')
+Aries () 0 (21, 103788, 3628800, '2.86%')
+Aries () 2 (5, 550080, 3628800, '15.16%')
+Aries (11,) 0 (16, 53954, 362880, '14.87%')
+Aries (11,) 2 (2, 214800, 362880, '59.19%')
+Aries (11, 12) 0 (12, 16676, 40320, '41.36%')
+Aries (11, 12) 2 (0, 40320, 40320, '100.00%')
+No borrowing across signs. A face votes only for its strongest match, minimum three
+4 3 ['Cancer'] expected in trials ['Aries', 'Scorpio']
+6 4 ['Gemini', 'Pisces', 'Scorpio', 'Taurus'] expected in trials ['Gemini', 'Virgo']
+9 3 ['Libra'] expected in trials ['Virgo', 'Gemini']
+10 3 ['Cancer'] expected in trials ['Libra', 'Taurus']
+11 5 ['Aries'] expected in trials ['Scorpio', 'Aries']
+12 4 ['Pisces'] expected in trials ['Sagittarius', 'Pisces']
+Corresponding prefix lengths in both trials, dash for unavailable signs
+['-', '-', 1, 0, 0, 4, 0, 1, 1, 2, 2, 2]
+['-', '-', 1, 2, 0, 2, 2, 2, 1, 2, 5, 4]
+Nonlabel check. Distinct clean groups per body and sign [7, 8, 9, 5, 6, 4, 7, 6, 7, 7, 7, 8] [('Pisces', 80), ('Aries', 110), ('Taurus', 116), ('Gemini', 61), ('Cancer', 95), ('Leo', 74), ('Virgo', 60), ('Libra', 63), ('Scorpio', 55), ('Sagittarius', 61)]
+Crescent paragraph against circles [('Pisces', ['am']), ('Aries', ['am']), ('Taurus', ['am']), ('Gemini', ['am']), ('Cancer', ['am', 'oyae9']), ('Leo', ['am'])]
+Trial Scorpio body to band [(3, 'Pisces', ['ap', 'ay']), (5, 'Taurus', ['am', 'ohcoy']), (6, 'Gemini', ['sam']), (8, 'Leo', ['2oe'])]
+Trial Aries body to band [(3, 'Sagittarius', ['ay']), (8, 'Cancer', ['2oe']), (10, 'Taurus', ['8am', 'am']), (11, 'Aries', ['am']), (12, 'Pisces', ['89', 'am', 'sae'])]
+Body to band weighted False trial scores and first, last ranks of 24 [('6', (17, 18)), ('8', (7, 10))] top 10
+Body to band weighted True trial scores and first, last ranks of 24 [('34/15', (11, 12)), ('113/60', (13, 13))] top 23/6
+Rule first 4 okoe photo pair ['okoe'] any repeated prefix on both sides, number of bath/pharma panel pairs 4
+All double matches across bath and pharma [('f77r', 'f89r2', 'okoe'), ('f77r', 'f99v', 'okoe'), ('f77v', 'f89r2', 'okoe'), ('f77v', 'f99v', 'okoe')]
+Locations of target [(('f67r2', 62), 'okoeoy'), (('f68r1', 25), 'okoe'), (('f68r2', 7), 'okoe119'), (('f70v2', 33), 'okoeae'), (('f71r', 13), 'okoe189'), (('f71r', 14), 'okoeoayap'), (('f71r', 16), 'okoe18'), (('f72r2', 21), 'okoeap'), (('f72v3', 10), 'okoe9'), (('f75v', 37), 'okoe9'), (('f77r', 5), 'okoe'), (('f77r', 50), 'okoeamo'), (('f77v', 2), 'okoe.2c89'), (('f77v', 4), 'okoeoy'), (('f82v', 45), 'okoe89'), (('f84r', 11), 'okoe9'), (('fRos', 149), 'okoe'), (('f89r1', 4), 'okoe89'), (('f89r2', 9), 'okoe89'), (('f89r2', 10), 'okoe.2oe.89'), (('f89r2', 34), 'okoeayoe'), (('f99v', 2), 'okoe89'), (('f99v', 19), 'okoesay'), (('f100r', 21), 'okoes'), (('f101v', 8), 'okoe9'), (('f102v2', 7), 'okoe')]
+Target twice or more [('f71r', [13, 14, 16]), ('f77r', [5, 50]), ('f77v', [2, 4]), ('f89r2', [9, 10, 34]), ('f99v', [2, 19])]
+Zodiac labels with this prefix [(('f70v2', 33), 'okoeae'), (('f71r', 13), 'okoe189'), (('f71r', 14), 'okoeoayap'), (('f71r', 16), 'okoe18'), (('f72r2', 21), 'okoeap'), (('f72v3', 10), 'okoe9')]
+Contiguous Lz blocks 29 with >=3 equal openings [('f70v2', 2, 19, [('okae', 6)]), ('f71r', 2, 10, [('okco', 4)]), ('f71r', 13, 5, [('okoe', 3)]), ('f72r2', 7, 15, [('ohae', 5)]), ('f72v2', 2, 18, [('ohco', 4)]), ('f72v1', 2, 20, [('okco', 3)])]
+Five-label blocks [('f70v1', 13, 5, []), ('f71r', 13, 5, [('okoe', 3)]), ('f71v', 13, 5, []), ('f72r1', 13, 5, []), ('f72r2', 1, 5, [])]
+Each face / group / hits by sign
+1 4oko []
+2 81o7 []
+3 9sae []
+4 9ko8 []
+5 koe7 []
+6 okay [('Gemini', 2), ('Pisces', 1), ('Scorpio', 1), ('Taurus', 3)]
+7 1o8a []
+8 9k1o []
+9 oK9s []
+10 9koh []
+11 okoe [('Aries', 3), ('Gemini', 1), ('Leo', 1), ('Pisces', 1)]
+12 oho7 [('Pisces', 1)]
+Crescent in all signs [('Aries', 3), ('Gemini', 1), ('Leo', 1), ('Pisces', 1)]
+Omit crescent False two fixed trials [[(6, 'Gemini', 2)], [(11, 'Aries', 3), (12, 'Pisces', 1)]] all 24 by matching sectors [(0, 10), (1, 10), (2, 4)] by matched labels [(0, 10), (1, 6), (2, 4), (3, 2), (4, 2)]
+Omit crescent True two fixed trials [[(6, 'Gemini', 2)], [(12, 'Pisces', 1)]] all 24 by matching sectors [(0, 14), (1, 10)] by matched labels [(0, 14), (1, 6), (2, 2), (3, 2)]
+Rule first 3 oko photo pair ['oko'] any repeated prefix on both sides, number of bath/pharma panel pairs 22
+Crescent in all signs [('Aries', 3), ('Cancer', 1), ('Gemini', 1), ('Leo', 1), ('Pisces', 2)]
+Omit crescent False two fixed trials [[(6, 'Gemini', 6)], [(11, 'Aries', 3), (12, 'Pisces', 1)]] all 24 by matching sectors [(0, 2), (1, 12), (2, 7), (3, 2), (4, 1)] by matched labels [(0, 2), (1, 5), (2, 4), (3, 1), (4, 2), (6, 2), (7, 3), (8, 1), (9, 1), (10, 2), (12, 1)]
+Omit crescent True two fixed trials [[(6, 'Gemini', 6)], [(12, 'Pisces', 1)]] all 24 by matching sectors [(0, 4), (1, 15), (2, 4), (3, 1)] by matched labels [(0, 4), (1, 7), (2, 3), (5, 1), (6, 3), (7, 2), (9, 1), (10, 2), (11, 1)]
+Rule first 5 okoeo photo pair [] any repeated prefix on both sides, number of bath/pharma panel pairs 0
+Crescent in all signs [('Aries', 1)]
+Omit crescent False two fixed trials [[], [(11, 'Aries', 1)]] all 24 by matching sectors [(0, 22), (1, 2)] by matched labels [(0, 22), (1, 2)]
+Omit crescent True two fixed trials [[], []] all 24 by matching sectors [(0, 24)] by matched labels [(0, 24)]
+Rule join 4 okoe photo pair ['okoe'] any repeated prefix on both sides, number of bath/pharma panel pairs 4
+Crescent in all signs [('Aries', 3), ('Gemini', 1), ('Leo', 1), ('Pisces', 1)]
+Omit crescent False two fixed trials [[(6, 'Gemini', 2)], [(11, 'Aries', 3), (12, 'Pisces', 1)]] all 24 by matching sectors [(0, 10), (1, 10), (2, 4)] by matched labels [(0, 10), (1, 6), (2, 4), (3, 2), (4, 2)]
+Omit crescent True two fixed trials [[(6, 'Gemini', 2)], [(12, 'Pisces', 1)]] all 24 by matching sectors [(0, 14), (1, 10)] by matched labels [(0, 14), (1, 6), (2, 2), (3, 2)]
+Rule single 4 okoe photo pair [] any repeated prefix on both sides, number of bath/pharma panel pairs 2
+
+ GC2a-n.txt split
+Bath panels, pharmaceutical panels with labels 11 15
+Both photographs [(('f77v', 2), 'okoe.2c89'), (('f77v', 4), 'okoeoy'), (('f99v', 2), 'okoe89'), (('f99v', 19), 'okoes.ay')]
+All L* beginning like the first five [(('f67r2', 62), 'okoeoy'), (('f71r', 14), 'okoeoayap'), (('f77v', 4), 'okoeoy')]
+Whole book groups beginning like first five 9
+Next caption and Pisces oho7ay oho79
+Light Aries inner [(13, 'okoe189'), (14, 'okoeoayap'), (15, 'okCoe'), (16, 'okoe18'), (17, 'okae.8ay')]
+Aries within panel, preserve first 0 total and inner slots 15 5 all three inside if redistributed 2/91
+Aries within panel, preserve first 2 total and inner slots 11 5 all three inside if redistributed 2/33
+Aries within panel, preserve first 3 total and inner slots 3 3 all three inside if redistributed 1
+Any four-character opening >=3 in five of these 15 363 3003
+At least five 11 okoeoy ('f71r', 14) okoeoayap 5
+Sum best prefix lengths, omit crescent False fixed trials [13, 21] scores and counts [(10, 4), (11, 4), (12, 1), (13, 5), (14, 3), (15, 1), (16, 1), (17, 2), (18, 1), (19, 1), (21, 1)]
+Sum best prefix lengths, omit crescent True fixed trials [11, 16] scores and counts [(7, 2), (8, 1), (9, 4), (10, 1), (11, 5), (12, 2), (14, 2), (15, 2), (16, 1)]
+Nonlabel check. Distinct clean groups per body and sign [7, 8, 9, 5, 6, 4, 7, 6, 7, 7, 7, 8] [('Pisces', 83), ('Aries', 109), ('Taurus', 118), ('Gemini', 67), ('Cancer', 101), ('Leo', 77), ('Virgo', 67), ('Libra', 66), ('Scorpio', 59), ('Sagittarius', 67)]
+Crescent paragraph against circles [('Pisces', ['am']), ('Aries', ['am']), ('Taurus', ['am']), ('Gemini', ['am']), ('Cancer', ['am', 'oyae9']), ('Leo', ['am']), ('Virgo', ['am']), ('Libra', ['am']), ('Scorpio', ['am'])]
+Trial Scorpio body to band [(3, 'Pisces', ['ap', 'ay']), (5, 'Taurus', ['am', 'ohcoy']), (6, 'Gemini', ['sam']), (8, 'Leo', ['2oe', 'ohoe']), (10, 'Libra', ['am']), (11, 'Scorpio', ['am']), (12, 'Sagittarius', ['89'])]
+Trial Aries body to band [(3, 'Sagittarius', ['ay']), (5, 'Libra', ['am']), (8, 'Cancer', ['2oe']), (10, 'Taurus', ['8am', 'am']), (11, 'Aries', ['am']), (12, 'Pisces', ['89', 'am', 'sae'])]
+Body to band weighted False trial scores and first, last ranks of 24 [('10', (8, 11)), ('9', (12, 15))] top 13
+Body to band weighted True trial scores and first, last ranks of 24 [('31/10', (5, 5)), ('71/45', (17, 17))] top 2281/630
+Rule first 4 okoe photo pair ['okoe'] any repeated prefix on both sides, number of bath/pharma panel pairs 4
+All double matches across bath and pharma [('f77r', 'f89r2', 'okoe'), ('f77r', 'f99v', 'okoe'), ('f77v', 'f89r2', 'okoe'), ('f77v', 'f99v', 'okoe')]
+Locations of target [(('f67r2', 62), 'okoeoy'), (('f68r1', 25), 'okoe'), (('f68r2', 7), 'okoe119'), (('f70v2', 33), 'okoeae'), (('f71r', 13), 'okoe189'), (('f71r', 14), 'okoeoayap'), (('f71r', 16), 'okoe18'), (('f72r2', 21), 'okoeap'), (('f72v3', 10), 'okoe9'), (('f75v', 37), 'okoe9'), (('f77r', 5), 'okoe'), (('f77r', 50), 'okoe.am.o'), (('f77v', 2), 'okoe.2c89'), (('f77v', 4), 'okoeoy'), (('f82v', 45), 'okoe89'), (('f84r', 11), 'okoe9'), (('fRos', 149), 'okoe'), (('f89r1', 4), 'okoe89'), (('f89r2', 9), 'okoe89'), (('f89r2', 10), 'okoe.2oe.89'), (('f89r2', 34), 'okoeayoe'), (('f99v', 2), 'okoe89'), (('f99v', 19), 'okoes.ay'), (('f100r', 21), 'okoes'), (('f101v', 8), 'okoe9'), (('f102v2', 7), 'okoe')]
+Target twice or more [('f71r', [13, 14, 16]), ('f77r', [5, 50]), ('f77v', [2, 4]), ('f89r2', [9, 10, 34]), ('f99v', [2, 19])]
+Zodiac labels with this prefix [(('f70v2', 33), 'okoeae'), (('f71r', 13), 'okoe189'), (('f71r', 14), 'okoeoayap'), (('f71r', 16), 'okoe18'), (('f72r2', 21), 'okoeap'), (('f72v3', 10), 'okoe9')]
+Crescent in all signs [('Aries', 3), ('Gemini', 1), ('Leo', 1), ('Pisces', 1)]
+Omit crescent False two fixed trials [[(6, 'Gemini', 2)], [(11, 'Aries', 3), (12, 'Pisces', 1)]] all 24 by matching sectors [(0, 10), (1, 10), (2, 4)] by matched labels [(0, 10), (1, 6), (2, 4), (3, 2), (4, 2)]
+Omit crescent True two fixed trials [[(6, 'Gemini', 2)], [(12, 'Pisces', 1)]] all 24 by matching sectors [(0, 14), (1, 10)] by matched labels [(0, 14), (1, 6), (2, 2), (3, 2)]
+
+ RF1b-er.txt join
+Bath panels, pharmaceutical panels with labels 11 15
+Both photographs [(('f77v', 2), 'otol.shedy'), (('f77v', 4), 'otolor'), (('f99v', 2), 'otoldy'), (('f99v', 19), 'otolsar')]
+All L* beginning like the first five [(('f67r2', 62), 'otolor'), (('f71r', 14), 'otoloaram'), (('f77v', 4), 'otolor')]
+Whole book groups beginning like first five 10
+Next caption and Pisces okodar okody
+Light Aries inner [(13, 'otolchdy'), (14, 'otoloaram'), (15, 'oteeol'), (16, 'otolchd'), (17, 'otaldar')]
+Aries within panel, preserve first 0 total and inner slots 15 5 all three inside if redistributed 2/91
+Aries within panel, preserve first 2 total and inner slots 12 5 all three inside if redistributed 1/22
+Aries within panel, preserve first 3 total and inner slots 3 3 all three inside if redistributed 1
+Any four-character opening >=3 in five of these 15 528 3003
+At least five 9 octhys ('f72v1', 3) octhy 5
+At least five 11 otolor ('f71r', 14) otoloaram 5
+Sum best prefix lengths, omit crescent False fixed trials [14, 22] scores and counts [(10, 2), (11, 2), (12, 3), (13, 2), (14, 4), (15, 3), (16, 3), (19, 2), (20, 1), (21, 1), (22, 1)]
+Sum best prefix lengths, omit crescent True fixed trials [12, 17] scores and counts [(8, 2), (9, 3), (10, 1), (11, 3), (12, 3), (13, 3), (16, 1), (17, 4)]
+Fixed missing positions. Trial, omit, skip first n shared characters, observed score / assignments >= observed / total / share
+Scorpio () 0 (14, 3326624, 3628800, '91.67%')
+Scorpio () 2 (2, 3036336, 3628800, '83.67%')
+Scorpio (11,) 0 (12, 304040, 362880, '83.79%')
+Scorpio (11,) 2 (2, 237264, 362880, '65.38%')
+Scorpio (11, 12) 0 (10, 34038, 40320, '84.42%')
+Scorpio (11, 12) 2 (2, 24000, 40320, '59.52%')
+Aries () 0 (22, 224298, 3628800, '6.18%')
+Aries () 2 (6, 525768, 3628800, '14.49%')
+Aries (11,) 0 (17, 84614, 362880, '23.32%')
+Aries (11,) 2 (3, 160824, 362880, '44.32%')
+Aries (11, 12) 0 (13, 19778, 40320, '49.05%')
+Aries (11, 12) 2 (1, 31392, 40320, '77.86%')
+No borrowing across signs. A face votes only for its strongest match, minimum three
+4 3 ['Cancer'] expected in trials ['Aries', 'Scorpio']
+6 4 ['Gemini', 'Pisces', 'Scorpio', 'Taurus'] expected in trials ['Gemini', 'Virgo']
+7 3 ['Leo', 'Scorpio'] expected in trials ['Cancer', 'Leo']
+9 5 ['Libra'] expected in trials ['Virgo', 'Gemini']
+10 3 ['Cancer'] expected in trials ['Libra', 'Taurus']
+11 5 ['Aries'] expected in trials ['Scorpio', 'Aries']
+12 4 ['Pisces'] expected in trials ['Sagittarius', 'Pisces']
+Corresponding prefix lengths in both trials, dash for unavailable signs
+['-', '-', 1, 0, 0, 4, 0, 1, 2, 2, 2, 2]
+['-', '-', 1, 2, 0, 2, 3, 2, 1, 2, 5, 4]
+Nonlabel check. Distinct clean groups per body and sign [7, 9, 8, 6, 6, 4, 7, 6, 8, 8, 7, 8] [('Pisces', 83), ('Aries', 109), ('Taurus', 117), ('Gemini', 67), ('Cancer', 96), ('Leo', 75), ('Virgo', 61), ('Libra', 63), ('Scorpio', 56), ('Sagittarius', 60)]
+Crescent paragraph against circles [('Pisces', ['aiin']), ('Aries', ['aiin']), ('Taurus', ['aiin']), ('Gemini', ['aiin']), ('Cancer', ['aiin', 'oraly']), ('Leo', ['aiin', 'sheody'])]
+Trial Scorpio body to band [(3, 'Pisces', ['am', 'ar']), (4, 'Aries', ['ar']), (5, 'Taurus', ['aiin', 'okeor']), (6, 'Gemini', ['saiin']), (8, 'Leo', ['chol', 'daiin']), (12, 'Sagittarius', ['dy'])]
+Trial Aries body to band [(3, 'Sagittarius', ['ar']), (4, 'Scorpio', ['ar']), (10, 'Taurus', ['aiin', 'daiin']), (11, 'Aries', ['aiin']), (12, 'Pisces', ['aiin', 'dy', 'sal', 'todaiin'])]
+Body to band weighted False trial scores and first, last ranks of 24 [('9', (12, 16)), ('9', (12, 16))] top 13
+Body to band weighted True trial scores and first, last ranks of 24 [('27/10', (9, 9)), ('157/60', (10, 10))] top 73/15
+Rule first 4 otol photo pair ['otol'] any repeated prefix on both sides, number of bath/pharma panel pairs 4
+All double matches across bath and pharma [('f77r', 'f89r2', 'otol'), ('f77r', 'f99v', 'otol'), ('f77v', 'f89r2', 'otol'), ('f77v', 'f99v', 'otol')]
+Locations of target [(('f67r2', 62), 'otolor'), (('f68r1', 25), 'otol'), (('f70v2', 33), 'otolal'), (('f71r', 13), 'otolchdy'), (('f71r', 14), 'otoloaram'), (('f71r', 16), 'otolchd'), (('f72r2', 21), 'otolam'), (('f72v3', 10), 'otoly'), (('f75v', 37), 'otoly'), (('f77r', 5), 'otol'), (('f77r', 50), 'otolaiino'), (('f77v', 2), 'otol.shedy'), (('f77v', 4), 'otolor'), (('f82v', 45), 'otoldy'), (('f84r', 11), 'otoly'), (('fRos', 149), 'otol'), (('f89r1', 4), 'otoldy'), (('f89r2', 9), 'otoldy'), (('f89r2', 10), 'otol.shol.dy'), (('f89r2', 34), 'otolarol'), (('f99v', 2), 'otoldy'), (('f99v', 19), 'otolsar'), (('f100r', 21), 'otols'), (('f101v', 8), 'otoly'), (('f102v2', 7), 'otol')]
+Target twice or more [('f71r', [13, 14, 16]), ('f77r', [5, 50]), ('f77v', [2, 4]), ('f89r2', [9, 10, 34]), ('f99v', [2, 19])]
+Zodiac labels with this prefix [(('f70v2', 33), 'otolal'), (('f71r', 13), 'otolchdy'), (('f71r', 14), 'otoloaram'), (('f71r', 16), 'otolchd'), (('f72r2', 21), 'otolam'), (('f72v3', 10), 'otoly')]
+Contiguous Lz blocks 29 with >=3 equal openings [('f70v2', 2, 19, [('otal', 6)]), ('f70v1', 2, 10, [('otal', 3)]), ('f71r', 2, 10, [('otal', 3), ('oteo', 4)]), ('f71r', 13, 5, [('otol', 3)]), ('f72r2', 7, 15, [('okal', 5)]), ('f72v2', 2, 18, [('cheo', 3), ('okeo', 4)]), ('f72v1', 2, 20, [('oteo', 3)]), ('f73r', 6, 16, [('otee', 3)])]
+Five-label blocks [('f70v1', 13, 5, []), ('f71r', 13, 5, [('otol', 3)]), ('f71v', 13, 5, []), ('f72r1', 13, 5, []), ('f72r2', 1, 5, [])]
+Each face / group / hits by sign
+1 qoto []
+2 dcho []
+3 ysal []
+4 ytod []
+5 told []
+6 otar [('Gemini', 2), ('Pisces', 2), ('Scorpio', 1), ('Taurus', 3)]
+7 chod []
+8 ytch []
+9 octh [('Cancer', 1), ('Libra', 1)]
+10 ytok []
+11 otol [('Aries', 3), ('Gemini', 1), ('Leo', 1), ('Pisces', 1)]
+12 okod [('Pisces', 1)]
+Crescent in all signs [('Aries', 3), ('Gemini', 1), ('Leo', 1), ('Pisces', 1)]
+Omit crescent False two fixed trials [[(6, 'Gemini', 2)], [(11, 'Aries', 3), (12, 'Pisces', 1)]] all 24 by matching sectors [(0, 7), (1, 12), (2, 5)] by matched labels [(0, 7), (1, 7), (2, 5), (3, 3), (4, 2)]
+Omit crescent True two fixed trials [[(6, 'Gemini', 2)], [(12, 'Pisces', 1)]] all 24 by matching sectors [(0, 10), (1, 14)] by matched labels [(0, 10), (1, 8), (2, 4), (3, 2)]
+Rule first 3 oto photo pair ['oto'] any repeated prefix on both sides, number of bath/pharma panel pairs 27
+Crescent in all signs [('Aries', 3), ('Cancer', 1), ('Gemini', 1), ('Leo', 1), ('Pisces', 2)]
+Omit crescent False two fixed trials [[(6, 'Gemini', 6)], [(7, 'Leo', 1), (11, 'Aries', 3), (12, 'Pisces', 1)]] all 24 by matching sectors [(0, 2), (1, 8), (2, 9), (3, 4), (4, 1)] by matched labels [(0, 2), (1, 3), (2, 5), (3, 2), (5, 2), (6, 2), (7, 1), (8, 1), (9, 2), (10, 3), (12, 1)]
+Omit crescent True two fixed trials [[(6, 'Gemini', 6)], [(7, 'Leo', 1), (12, 'Pisces', 1)]] all 24 by matching sectors [(0, 3), (1, 11), (2, 9), (3, 1)] by matched labels [(0, 3), (1, 6), (2, 3), (3, 2), (5, 1), (6, 3), (9, 2), (10, 3), (11, 1)]
+Rule first 5 otolo photo pair [] any repeated prefix on both sides, number of bath/pharma panel pairs 0
+Crescent in all signs [('Aries', 1)]
+Omit crescent False two fixed trials [[], [(11, 'Aries', 1)]] all 24 by matching sectors [(0, 20), (1, 4)] by matched labels [(0, 20), (1, 4)]
+Omit crescent True two fixed trials [[], []] all 24 by matching sectors [(0, 22), (1, 2)] by matched labels [(0, 22), (1, 2)]
+Rule join 4 otol photo pair ['otol'] any repeated prefix on both sides, number of bath/pharma panel pairs 4
+Crescent in all signs [('Aries', 3), ('Gemini', 1), ('Leo', 1), ('Pisces', 1)]
+Omit crescent False two fixed trials [[(6, 'Gemini', 2)], [(11, 'Aries', 3), (12, 'Pisces', 1)]] all 24 by matching sectors [(0, 7), (1, 12), (2, 5)] by matched labels [(0, 7), (1, 7), (2, 5), (3, 3), (4, 2)]
+Omit crescent True two fixed trials [[(6, 'Gemini', 2)], [(12, 'Pisces', 1)]] all 24 by matching sectors [(0, 10), (1, 14)] by matched labels [(0, 10), (1, 8), (2, 4), (3, 2)]
+Rule single 4 otol photo pair [] any repeated prefix on both sides, number of bath/pharma panel pairs 2
+Rule group 4 otol photo pair ['otol'] any repeated prefix on both sides, number of bath/pharma panel pairs 4
+Crescent in all signs [('Aries', 3), ('Gemini', 1), ('Leo', 1), ('Pisces', 1)]
+Omit crescent False two fixed trials [[(6, 'Gemini', 2)], [(11, 'Aries', 3), (12, 'Pisces', 1)]] all 24 by matching sectors [(0, 10), (1, 10), (2, 4)] by matched labels [(0, 10), (1, 5), (2, 4), (3, 3), (4, 2)]
+Omit crescent True two fixed trials [[(6, 'Gemini', 2)], [(12, 'Pisces', 1)]] all 24 by matching sectors [(0, 14), (1, 10)] by matched labels [(0, 14), (1, 4), (2, 4), (3, 2)]
+
+ RF1b-er.txt split
+Bath panels, pharmaceutical panels with labels 11 15
+Both photographs [(('f77v', 2), 'otol.shedy'), (('f77v', 4), 'otolor'), (('f99v', 2), 'otoldy'), (('f99v', 19), 'otolsar')]
+All L* beginning like the first five [(('f67r2', 62), 'otolor'), (('f71r', 14), 'otoloaram'), (('f77v', 4), 'otolor')]
+Whole book groups beginning like first five 10
+Next caption and Pisces okodar okody
+Light Aries inner [(13, 'otolchdy'), (14, 'otoloaram'), (15, 'oteeol'), (16, 'otolchd'), (17, 'otal.dar')]
+Aries within panel, preserve first 0 total and inner slots 15 5 all three inside if redistributed 2/91
+Aries within panel, preserve first 2 total and inner slots 12 5 all three inside if redistributed 1/22
+Aries within panel, preserve first 3 total and inner slots 3 3 all three inside if redistributed 1
+Any four-character opening >=3 in five of these 15 528 3003
+At least five 9 octhys ('f72v1', 3) octhy 5
+At least five 11 otolor ('f71r', 14) otoloaram 5
+Sum best prefix lengths, omit crescent False fixed trials [14, 22] scores and counts [(10, 2), (11, 2), (12, 3), (13, 2), (14, 4), (15, 3), (16, 3), (19, 2), (20, 1), (21, 1), (22, 1)]
+Sum best prefix lengths, omit crescent True fixed trials [12, 17] scores and counts [(8, 2), (9, 3), (10, 1), (11, 3), (12, 3), (13, 3), (16, 1), (17, 4)]
+Nonlabel check. Distinct clean groups per body and sign [7, 10, 8, 6, 6, 4, 7, 6, 8, 9, 8, 8] [('Pisces', 84), ('Aries', 109), ('Taurus', 117), ('Gemini', 67), ('Cancer', 98), ('Leo', 79), ('Virgo', 63), ('Libra', 64), ('Scorpio', 56), ('Sagittarius', 60)]
+Crescent paragraph against circles [('Pisces', ['aiin']), ('Aries', ['aiin']), ('Taurus', ['aiin']), ('Gemini', ['aiin']), ('Cancer', ['aiin']), ('Leo', ['aiin', 'sheody'])]
+Trial Scorpio body to band [(3, 'Pisces', ['am', 'ar']), (4, 'Aries', ['ar']), (5, 'Taurus', ['aiin', 'okeor']), (6, 'Gemini', ['saiin']), (8, 'Leo', ['chol', 'daiin', 'or']), (12, 'Sagittarius', ['dy'])]
+Trial Aries body to band [(3, 'Sagittarius', ['ar']), (4, 'Scorpio', ['ar']), (10, 'Taurus', ['aiin', 'daiin']), (11, 'Aries', ['aiin']), (12, 'Pisces', ['aiin', 'dy', 'sal', 'todaiin'])]
+Body to band weighted False trial scores and first, last ranks of 24 [('10', (13, 14)), ('9', (15, 19))] top 14
+Body to band weighted True trial scores and first, last ranks of 24 [('63/20', (8, 8)), ('77/30', (14, 14))] top 74/15
+Rule first 4 otol photo pair ['otol'] any repeated prefix on both sides, number of bath/pharma panel pairs 4
+All double matches across bath and pharma [('f77r', 'f89r2', 'otol'), ('f77r', 'f99v', 'otol'), ('f77v', 'f89r2', 'otol'), ('f77v', 'f99v', 'otol')]
+Locations of target [(('f67r2', 62), 'otolor'), (('f68r1', 25), 'otol'), (('f70v2', 33), 'otolal'), (('f71r', 13), 'otolchdy'), (('f71r', 14), 'otoloaram'), (('f71r', 16), 'otolchd'), (('f72r2', 21), 'otolam'), (('f72v3', 10), 'otoly'), (('f75v', 37), 'otoly'), (('f77r', 5), 'otol'), (('f77r', 50), 'otolaiino'), (('f77v', 2), 'otol.shedy'), (('f77v', 4), 'otolor'), (('f82v', 45), 'otoldy'), (('f84r', 11), 'otoly'), (('fRos', 149), 'otol'), (('f89r1', 4), 'otoldy'), (('f89r2', 9), 'otoldy'), (('f89r2', 10), 'otol.shol.dy'), (('f89r2', 34), 'otolarol'), (('f99v', 2), 'otoldy'), (('f99v', 19), 'otolsar'), (('f100r', 21), 'otols'), (('f101v', 8), 'otoly'), (('f102v2', 7), 'otol')]
+Target twice or more [('f71r', [13, 14, 16]), ('f77r', [5, 50]), ('f77v', [2, 4]), ('f89r2', [9, 10, 34]), ('f99v', [2, 19])]
+Zodiac labels with this prefix [(('f70v2', 33), 'otolal'), (('f71r', 13), 'otolchdy'), (('f71r', 14), 'otoloaram'), (('f71r', 16), 'otolchd'), (('f72r2', 21), 'otolam'), (('f72v3', 10), 'otoly')]
+Crescent in all signs [('Aries', 3), ('Gemini', 1), ('Leo', 1), ('Pisces', 1)]
+Omit crescent False two fixed trials [[(6, 'Gemini', 2)], [(11, 'Aries', 3), (12, 'Pisces', 1)]] all 24 by matching sectors [(0, 7), (1, 12), (2, 5)] by matched labels [(0, 7), (1, 7), (2, 5), (3, 3), (4, 2)]
+Omit crescent True two fixed trials [[(6, 'Gemini', 2)], [(12, 'Pisces', 1)]] all 24 by matching sectors [(0, 10), (1, 14)] by matched labels [(0, 10), (1, 8), (2, 4), (3, 2)]
+
+Across four readings and two treatments of doubtful spaces
+Union of positions with five-initial match [('f67r2', 62), ('f71r', 14), ('f77v', 4)]
+Intersection of positions with five-initial match [('f67r2', 62), ('f71r', 14), ('f77v', 4)]
+Same locations with target opening [('f67r2', 62), ('f68r1', 25), ('f71r', 13), ('f71r', 14), ('f71r', 16), ('f72r2', 21), ('f75v', 37), ('f77r', 5), ('f77r', 50), ('f77v', 2), ('f77v', 4), ('f84r', 11), ('f89r1', 4), ('f89r2', 9), ('f89r2', 34), ('f99v', 2), ('f99v', 19)]
+Repeated on the same panel using stable locations [('f71r', 3), ('f77r', 2), ('f77v', 2), ('f89r2', 2), ('f99v', 2)]
+All stable bath/pharma double panel matches, any opening [('f77r', 'f89r2'), ('f77r', 'f99v'), ('f77v', 'f89r2'), ('f77v', 'f99v')]
+Same individual position matches in repeated groups [(('f77r', 5), ('f89r2', 9)), (('f77r', 5), ('f89r2', 34)), (('f77r', 5), ('f99v', 2)), (('f77r', 5), ('f99v', 19)), (('f77r', 50), ('f89r2', 9)), (('f77r', 50), ('f89r2', 34)), (('f77r', 50), ('f99v', 2)), (('f77r', 50), ('f99v', 19)), (('f77v', 2), ('f89r2', 9)), (('f77v', 2), ('f89r2', 34)), (('f77v', 2), ('f99v', 2)), (('f77v', 2), ('f99v', 19)), (('f77v', 4), ('f89r2', 9)), (('f77v', 4), ('f89r2', 34)), (('f77v', 4), ('f99v', 2)), (('f77v', 4), ('f99v', 19))]
+Stable sector and sign matches [(6, 'Gemini'), (6, 'Pisces'), (6, 'Taurus'), (11, 'Aries'), (11, 'Gemini')]
+Of these, in trial for Scorpio [(6, 'Gemini')]
+Of these, in trial for Aries [(11, 'Aries')]

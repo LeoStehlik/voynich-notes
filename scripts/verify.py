@@ -63,6 +63,11 @@ def main():
         action="store_true",
         help="also retrieve the Yale scan and run the ink test",
     )
+    parser.add_argument(
+        "--with-moons",
+        action="store_true",
+        help="also measure both bundled JPEGs using NumPy and Pillow",
+    )
     opts = parser.parse_args()
     if opts.data and opts.with_ink:
         parser.error(
@@ -88,13 +93,18 @@ def main():
         ("paragraphs", "paragraphs"),
         ("spokes", "spokes"),
         ("shoulders", "shoulders"),
+        ("crescent", "crescent"),
+        ("star_pairs", "star-pairs"),
+        ("trail", "trail"),
     ]:
         jobs.append((name, ["--data", "."], text))
     if opts.image or opts.with_ink:
         jobs.append(
             ("ink", ["--image", str(opts.image.resolve())] if opts.image else [], "ink")
         )
-    assert {out for _, _, out in jobs} | {"ink"} == {
+    if opts.with_moons:
+        jobs.append(("moon_colour", [], "moon-colour"))
+    assert {out for _, _, out in jobs} | {"ink", "moon-colour"} == {
         p.stem for p in RESULTS.glob("*.txt")
     }
     env = dict(os.environ, PYTHONHASHSEED="0", PYTHONIOENCODING="utf-8")

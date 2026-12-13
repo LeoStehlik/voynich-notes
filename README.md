@@ -2,9 +2,17 @@
 
 What could a reader have looked up in [Yale, Beinecke MS 408](https://collections.library.yale.edu/catalog/2002046)? These are exploratory tests. No word here has an established translation. Lowercase labels in the notes represent marks in a modern transcription. No pronunciation has been assigned to them. Uppercase codes in the puzzle are invented for a separate experiment.
 
-**[Download the complete research notebook (ZIP, 12.4 MB)](https://github.com/LeoStehlik/voynich-notes/releases/download/v1.0.0/Voynich-research-notebook.zip)** · [Read the 28-page illustrated guide](notes/Voynich-If-the-book-could-speak.pdf) · [Release notes and checksum](https://github.com/LeoStehlik/voynich-notes/releases/tag/v1.0.0)
+**[Download the complete research notebook (ZIP)](https://github.com/LeoStehlik/voynich-notes/releases/download/v1.1.0/Voynich-research-notebook.zip)** · [The little red moon, 14 pages](notes/Voynich-The-little-red-moon.pdf) · [Original illustrated guide, 28 pages](notes/Voynich-If-the-book-could-speak.pdf) · [Release notes and checksums](https://github.com/LeoStehlik/voynich-notes/releases/tag/v1.1.0)
 
-The ZIP includes all 13 chapters, the guide, the scripts and the saved results. The guide predates this public release. The [Wrenlore copy](https://kb.cuveebits.com/s/general/p/8IkGX32WrY) may require sign-in.
+The ZIP includes all 17 chapters, both illustrated guides, 22 Python files, two data tables, two comparison photographs and 20 saved reports. You can read it offline. Repeating the calculations requires the source files described below. The [first edition](https://github.com/LeoStehlik/voynich-notes/releases/tag/v1.0.0) is preserved. Its original guide predates the public release. The [Wrenlore copy](https://kb.cuveebits.com/s/general/p/8IkGX32WrY) may require sign-in.
+
+## The little red moon
+
+Cover the ends of the inscription under [this red crescent](https://collections.library.yale.edu/iiif/2/1006194/3005,1495,540,540/full/130/default.jpg) two characters at a time. One pair of characters can be removed in the middle as well. Each of the three results is a whole label on [this one field of stars](https://collections.library.yale.edu/iiif/2/1006196/170,180,2540,3380/1280,/0/default.jpg). Try it on pages 7 and 8 of the [illustrated supplement](notes/Voynich-The-little-red-moon.pdf). A fourth star explains why the pattern is easier to produce than it seems.
+
+Follow the first five characters instead. Just three captions start that way in all four files, one at the crescent, one [under the right branch](https://collections.library.yale.edu/iiif/2/1006213/1720,216,391,252/full/0/default.jpg) and one [inside Aries](https://collections.library.yale.edu/iiif/2/1006202/1360,1000,800,860/full/292/default.jpg). Aries was one of two candidates from a different test. See [the comparison with every placement](notes/17-trail.md#score-the-entire-wheel) and what happens if the strongest two faces are covered.
+
+## If the Voynich could speak
 
 Start with page 3 for a prediction you can check with a finger. Turn to pages 8 to 11 to try the jar count. Page 17 traces a date from the life of a Japanese monk. On pages 18 to 20 see how a change between editions can reveal a missing word and try restoring it. Pages 21 to 24 test the astronomical wheels and a tempting key to the zodiac. Page 28 brings together two channels that disappear into the binding. For bookmarks and clickable sources, open the PDF in a reader.
 
@@ -25,16 +33,20 @@ One finding is especially easy to inspect. Compare [the front of folio 100](http
 11. [Hide the jars and keep the writing](notes/11-openings.md) tests whether the writing can locate those divisions when the illustrations are hidden.
 12. [The words move with the spokes](notes/12-spokes.md) asks how a scribe fits writing into a wheel with unequal spokes.
 13. [Which shoulder did the visitor touch?](notes/13-shoulders.md) compares a Ming variant with an 1897 print and tests whether one could restore a missing word in a known 28-part list.
+14. [Cover the little red moon](notes/14-crescent.md) traces two captions to opposite sides of leaf 77. Then it hides the labels and tries the search with the surrounding writing.
+15. [Which way does a crescent face?](notes/15-colour.md) compares twelve small portraits with a known diagram of the Moon’s phases.
+16. [Three stars spell a question](notes/16-stars.md) reconstructs the longer label from three shorter ones and counts how easily the trick can work.
+17. [Back to the two photographs, by way of Aries](notes/17-trail.md) finds a candidate match on the ram’s inner circle, then tests all 24 orientations and a disputed letter.
 
 ## Verify the saved runs
 
-From the repository root, `python3 -B scripts/verify.py` runs all 15 text and coordinate studies and compares each complete report with the saved copy. Use `python3 -B scripts/verify.py --with-ink` for all 16 reports if Pillow and NumPy are installed. This check also includes the optional measurement of the ink on folio 69v. Python 3.9 or later is required. The reports were checked on Python 3.9 and 3.10. Different interpreters and JPEG decoders can change formatting or individual pixel counts. A difference is reported for investigation.
+From the repository root, `python3 -B scripts/verify.py` runs all 18 text and coordinate studies and compares each complete report with the saved copy. Use `python3 -B scripts/verify.py --with-ink --with-moons` for all 20 reports with Pillow and NumPy installed. This adds the ink measurement on folio 69v and the comparison of the two lunar diagrams. Python 3.9 or later is required. The text checks ran on Python 3.9, 3.10 and 3.12. All 20 ran on 3.10 and 3.12. Different interpreters and JPEG decoders can change formatting or individual pixel counts. A difference is reported for investigation.
 
-The verifier fetches the seven source files into a temporary directory, checks them against SHA-256 digests and removes the temporary copies on exit. To work offline, prepare a directory containing **ZL3b-n.txt**, **IT2a-n.txt**, **RF1b-er.txt**, **RF1b-e.txt**, **GC2a-n.txt**, **T21n1299.xml** and **data.tsv**. The first five are public [IVTFF data files](https://www.voynich.nu/transcr.html). For the two versioned sources see [the exact addresses](scripts/data408.py). Use `python3 -B scripts/verify.py --data DIRECTORY` or add `--image FILE` with the [unaltered Yale crop](https://collections.library.yale.edu/iiif/2/1006199/1010,830,1800,1800/full/0/default.jpg). No network is used in this mode. The calculation checks only the stated models. It cannot verify the historical interpretations or the manual identifications in the scans.
+The verifier fetches the seven source files into a temporary directory, checks them against SHA-256 digests and removes the temporary copies on exit. To work offline, prepare a directory containing **ZL3b-n.txt**, **IT2a-n.txt**, **RF1b-er.txt**, **RF1b-e.txt**, **GC2a-n.txt**, **T21n1299.xml** and **data.tsv**. The first five are public [IVTFF data files](https://www.voynich.nu/transcr.html). For the two versioned sources see [the exact addresses](scripts/data408.py). Use `python3 -B scripts/verify.py --data DIRECTORY` or add `--image FILE --with-moons` with the [unaltered Yale crop](https://collections.library.yale.edu/iiif/2/1006199/1010,830,1800,1800/full/0/default.jpg). No network is used in this mode. The calculation checks only the stated models. It cannot verify the historical interpretations or the manual identifications in the scans.
 
 ## Repeat the checks
 
-Python 3.9 or later and its standard library are enough for the following checks. The optional pixel check below uses Pillow and NumPy. From the repository root run
+Python 3.9 or later and its standard library are enough for the following checks. The two optional pixel checks below use Pillow and NumPy. From the repository root run
 
 ```sh
 python3 scripts/voynich_check.py
@@ -52,6 +64,9 @@ python3 scripts/containers.py
 python3 scripts/paragraphs.py
 python3 scripts/spokes.py
 python3 scripts/shoulders.py
+python3 scripts/crescent.py
+python3 scripts/star_pairs.py
+python3 scripts/trail.py
 ```
 
 These scripts read [public transcriptions](https://www.voynich.nu/transcr.html) over HTTPS. They also take local inputs as described in each file. A disagreement between transcriptions describes uncertainty about the same marks on one manuscript. Several readings of one book share much of their evidence.
@@ -119,3 +134,9 @@ The optional [ink check](scripts/ink.py) requires Pillow and NumPy. Run `python3
 Number the first prompt as 1. The target pairs start at positions 9, 15, 18 and 24. For a common nonempty string X, two forms must read A+X and B+X, with A and B distinct nonempty strings. A and B are fixed across pairs, with X free to vary. Trying the same test on reversed strings allows the markers to occur at the end. Include every admissible cut. Try both orientations for the flanks, 28 starts, two directions around the ring and two marker positions for 224 possibilities per reading. Scoring counts how many positions admit the same two markers, even allowing two body parts to share a spelling. The separate order-free bound counts how many distinct nonempty stems can carry a fixed pair of markers, ignoring order, adjacency and even possible reuse of a label. A bound below four excludes four **distinct** stems in that more permissive test.
 
 In the control the shape of the four pairs is known. The character version uses the extracted expressions. The experimental phonetic version takes the first recorded spelling per character in the dictionary data, discards tone and keeps three unlisted characters as distinct symbols. Those affect only unpaired positions 13, 22 and 26. The printed puzzle renames the signs of the eight paired expressions by order of first appearance before swapping the third pair. The program verifies the possible alignments for all rotations, directions and reversals of writing, then hides each expression in turn at the original orientation. The search knows where there is a blank, but is given neither its role nor the correct orientation. A solution in which the blank is outside all four pairs casts an abstention. Otherwise the three visible pairs determine possible marker substitutions. The program collects all possible completions from all fits and reports whether a unique correct word was recovered. It separately verifies the answer for the artificial puzzle. See [the full output](results/shoulders.txt).
+
+## Repeating the red moon studies
+
+Use `python3 -B scripts/moon_colour.py` for the two bundled images or add `--fetch` to retrieve them from the institutions. See [image credits and coordinates](notes/15-colour.md#images-and-repeatable-measurements). For each of the other three programs use `--data DIRECTORY` for offline operation. See [the lookup](results/crescent.txt), [colour measurements](results/moon-colour.txt), [the star search](results/star-pairs.txt) and [the two photographs and zodiac](results/trail.txt). Each report includes the comparisons that weaken the proposed connection.
+
+This release keeps the earlier reports byte for byte. It makes the previous order of floating point additions explicit in `reference_book.py` so that the last decimal places agree across Python versions.

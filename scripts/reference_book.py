@@ -258,6 +258,12 @@ def starts(d, m):
                 for b, q in local.items():
                     new[a + b] += p * q
             adj = new
+        # Keep the original left-to-right additions on all Python versions.
+        # The floating point algorithm of sum() changed in Python 3.12.
+        tail = 0.0
+        for outcome, mass in adj.items():
+            if outcome >= obs:
+                tail += mass
         print(
             width,
             "obs",
@@ -267,7 +273,7 @@ def starts(d, m):
             "movable",
             free,
             "as good",
-            sum(p for a, p in adj.items() if a >= obs),
+            tail,
         )
     return labs
 

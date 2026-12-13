@@ -1,0 +1,240 @@
+
+ ZL3b-n.txt join
+All labels / eligible / distinct types / panels / panels with >=3 different four-character labels 1029 831 654 52 16
+Panel census, all cuts 4 of which 2+2+2 1
+f68r1 ('ot', 'ol', 'or') ('otol', 'otor', 'olor') => otolor token count 2 label positions [('f67r2', 62), ('f77v', 4)]
+f73v ('yke', 'ee', 'eody') ('ykeee', 'ykeeody', 'eeeody') => ykeeeeody token count 0 label positions []
+fRos ('op', 'chd', 'ain') ('opchd', 'opain', 'chdain') => opchdain token count 2 label positions [('fRos', 120)]
+fRos ('opch', 'd', 'dy') ('opchd', 'opchdy', 'ddy') => opchddy token count 0 label positions []
+All types occurring exactly twice, both clean labels on different panels [('oeeodaiin', [('f72r3', 10), ('f72v2', 3)]), ('okolo', [('f80r', 4), ('f99r', 12)]), ('olkeedal', [('f57v', 8), ('f77v', 3)]), ('otaraldy', [('f72r1', 8), ('f72r2', 7)]), ('otolor', [('f67r2', 62), ('f77v', 4)]), ('otoram', [('f88r', 24), ('f88v', 11)])]
+Nested shared forms, shorter length >=3, longer frequency [('I1', 'M3', 'otol', 'otolor', 2), ('K1', 'L1', 'otal', 'otaly', 19), ('K1', 'M3', 'okal', 'okaldy', 13), ('K1', 'S1', 'otal', 'otaly', 19), ('L1', 'S1', 'otal', 'otaly', 19)]
+Scope / all cuts / fixed / fixed with a matching full label anywhere
+sheet 9 1 1 [('I1', 'otolor')]
+illustration 33 4 2 [('A', 'otolor'), ('P', 'orarol')]
+all labels together 223 17 5 [('book', 'okaral'), ('book', 'oparal'), ('book', 'orarol'), ('book', 'otolor'), ('book', 'otoram')]
+unbroken components 9 1 1 [('f68r1', 'otolor')]
+join all groups per label 4 1 1 [('f68r1', 'otolor')]
+paragraphs by panel 2728 125 32 [('f103v', 'otaram'), ('f104r', 'okalam'), ('f105r', 'okaral'), ('f106v', 'otaral'), ('f107r', 'otaram'), ('f108r', 'okalam'), ('f108r', 'otalam'), ('f108r', 'otolal'), ('f108v', 'okaral'), ('f112r', 'okaral'), ('f112r', 'otaral'), ('f113r', 'otalar'), ('f113r', 'otaral'), ('f113v', 'okaral'), ('f113v', 'okolar'), ('f113v', 'otaral'), ('f113v', 'otolal'), ('f114v', 'otaral'), ('f116r', 'cholar'), ('f19v', 'ytchol')]
+Fixed after grouping common EVA sequences [('f68r1', ('ot', 'ol', 'or'))]
+Reconstruction from the panel alone [('ot', 'ol', 'or')]
+Pair / panel record / whole-book tokens / standalone labels [('otol', [25], 74, [('f68r1', 25), ('f77r', 5), ('fRos', 149), ('f101v', 3)]), ('otor', [26], 39, [('f68r1', 26)]), ('olor', [20], 28, [('f68r1', 20)])]
+Other orderings [('otolor', 2), ('otorol', 0), ('olotor', 0), ('olorot', 0), ('orotol', 0), ('orolot', 0)]
+Deleting one of three two-character groups, all o?o?o? label types
+otodol [('f68v3', 15)] [('otod', 1, 0), ('otol', 74, 4), ('odol', 2, 0)] panels with all three []
+otokol [('f88v', 5)] [('otok', 0, 0), ('otol', 74, 4), ('okol', 69, 5)] panels with all three []
+otolor [('f67r2', 62), ('f77v', 4)] [('otol', 74, 4), ('otor', 39, 1), ('olor', 28, 1)] panels with all three ['f68r1']
+Target after removing spaces within records [('f67r2', 62), ('f77v', 4)]
+Shuffle within all pooled triples 17 expected panel-triple counts: any / attested label / rare pair / target 0.20472 0.04056 0.01070 0.00840
+Shuffle within role pooled triples 17 expected panel-triple counts: any / attested label / rare pair / target 0.47480 0.41587 0.40000 0.40000
+Shuffle within initial half pooled triples 17 expected panel-triple counts: any / attested label / rare pair / target 0.03936 0.03030 0.03030 0.03030
+Shuffle within role and initial half pooled triples 17 expected panel-triple counts: any / attested label / rare pair / target 1.00000 1.00000 1.00000 1.00000
+Overlapping runs of 29 paragraph groups [('any', 74), ('any among four unique', 1), ('eligible', 20736), ('four unique', 3558), ('target', 0), ('target among four unique', 0), ('total', 26816)]
+Placement among all four-character labels
+n 94 counts [4, 1, 1] panel sizes >=3 [3, 4, 4, 4, 4, 4, 4, 4, 4, 5, 6, 6, 6, 6, 6, 11] 20527873/2442650301 (0.8404%)
+Placement among four-character labels fitting o?o?
+n 21 counts [4, 1, 1] panel sizes >=3 [3, 3] 4/665 (0.6015%)
+Placement among four-character sky Ls only
+n 5 counts [1, 1, 1] panel sizes >=3 [4] 2/5 (40.0000%)
+All four-character labels in sky Ls [(('f68r1', 19), 'otys'), (('f68r1', 20), 'olor'), (('f68r1', 25), 'otol'), (('f68r1', 26), 'otor'), (('f68r3', 13), 'okos')]
+Four-character input ['otys', 'olor', 'otol', 'otor']
+End assignments {'trials': 24, 'any': 12, 'target': 12, 'distinct': 12, 'distinct target': 12}
+Missing combinations with fourth ending, both directions [('olys', 0), ('orys', 0), ('ysol', 0), ('ysor', 0)]
+
+ ZL3b-n.txt split
+All labels / eligible / distinct types / panels / panels with >=3 different four-character labels 1029 798 623 52 16
+Panel census, all cuts 3 of which 2+2+2 1
+f68r1 ('ot', 'ol', 'or') ('otol', 'otor', 'olor') => otolor token count 2 label positions [('f67r2', 62), ('f77v', 4)]
+f73v ('yke', 'ee', 'eody') ('ykeee', 'ykeeody', 'eeeody') => ykeeeeody token count 0 label positions []
+fRos ('op', 'chd', 'ain') ('opchd', 'opain', 'chdain') => opchdain token count 2 label positions [('fRos', 120)]
+All types occurring exactly twice, both clean labels on different panels [('oeeodaiin', [('f72r3', 10), ('f72v2', 3)]), ('okolo', [('f80r', 4), ('f99r', 12)]), ('olkeedal', [('f57v', 8), ('f77v', 3)]), ('otaldar', [('f70v2', 11), ('f71r', 17)]), ('otaraldy', [('f72r1', 8), ('f72r2', 7)]), ('otolor', [('f67r2', 62), ('f77v', 4)])]
+Nested shared forms, shorter length >=3, longer frequency [('I1', 'M3', 'otol', 'otolor', 2), ('K1', 'L1', 'otal', 'otaly', 21), ('K1', 'M3', 'okal', 'okaldy', 10), ('K1', 'S1', 'otal', 'otaly', 21), ('L1', 'S1', 'otal', 'otaly', 21)]
+Reconstruction from the panel alone [('ot', 'ol', 'or')]
+Pair / panel record / whole-book tokens / standalone labels [('otol', [25], 82, [('f68r1', 25), ('f77r', 5), ('fRos', 149), ('f101v', 3)]), ('otor', [26], 40, [('f68r1', 26)]), ('olor', [20], 29, [('f68r1', 20)])]
+Other orderings [('otolor', 2), ('otorol', 0), ('olotor', 0), ('olorot', 0), ('orotol', 0), ('orolot', 0)]
+Deleting one of three two-character groups, all o?o?o? label types
+otodol [('f68v3', 15)] [('otod', 2, 0), ('otol', 82, 4), ('odol', 2, 0)] panels with all three []
+otokol [('f88v', 5)] [('otok', 0, 0), ('otol', 82, 4), ('okol', 77, 5)] panels with all three []
+otolor [('f67r2', 62), ('f77v', 4)] [('otol', 82, 4), ('otor', 40, 1), ('olor', 29, 1)] panels with all three ['f68r1']
+Target after removing spaces within records [('f67r2', 62), ('f77v', 4)]
+
+ IT2a-n.txt join
+All labels / eligible / distinct types / panels / panels with >=3 different four-character labels 883 733 588 50 16
+Panel census, all cuts 1 of which 2+2+2 1
+f68r1 ('ot', 'ol', 'or') ('otol', 'otor', 'olor') => otolor token count 2 label positions [('f67r2', 62), ('f77v', 4)]
+All types occurring exactly twice, both clean labels on different panels [('okolo', [('f80r', 4), ('f99r', 12)]), ('oran', [('f67r2', 71), ('f102v2', 25)]), ('otaraldy', [('f72r1', 8), ('f72r2', 7)]), ('otolor', [('f67r2', 62), ('f77v', 4)])]
+Nested shared forms, shorter length >=3, longer frequency [('I1', 'M3', 'otol', 'otolor', 2), ('K1', 'L1', 'otal', 'otaly', 19), ('K1', 'S1', 'otal', 'otaly', 19), ('L1', 'S1', 'otal', 'otaly', 19), ('M3', 'S1', 'otol', 'otoldy', 11)]
+Scope / all cuts / fixed / fixed with a matching full label anywhere
+sheet 5 1 1 [('I1', 'otolor')]
+illustration 28 4 1 [('A', 'otolor')]
+all labels together 155 17 3 [('book', 'otolor'), ('book', 'otoram'), ('book', 'otorar')]
+unbroken components 5 1 1 [('f68r1', 'otolor')]
+join all groups per label 1 1 1 [('f68r1', 'otolor')]
+paragraphs by panel 3537 169 40 [('f103v', 'otaram'), ('f104r', 'okalam'), ('f104r', 'otalam'), ('f104v', 'otoram'), ('f104v', 'otorar'), ('f105r', 'okaral'), ('f107r', 'otalam'), ('f107r', 'otaram'), ('f107r', 'otorar'), ('f108r', 'okalam'), ('f108r', 'otalam'), ('f108v', 'okaral'), ('f108v', 'otaral'), ('f112r', 'okaral'), ('f112r', 'otaral'), ('f113r', 'otalar'), ('f113r', 'otaral'), ('f113v', 'okolar'), ('f114v', 'otaral'), ('f116r', 'cholar')]
+Fixed after grouping common EVA sequences [('f68r1', ('ot', 'ol', 'or'))]
+Reconstruction from the panel alone [('ot', 'ol', 'or')]
+Pair / panel record / whole-book tokens / standalone labels [('otol', [25], 86, [('f68r1', 25), ('f77r', 5), ('f102v2', 7)]), ('otor', [26], 46, [('f68r1', 26)]), ('olor', [20], 31, [('f68r1', 20)])]
+Other orderings [('otolor', 2), ('otorol', 0), ('olotor', 0), ('olorot', 0), ('orotol', 0), ('orolot', 0)]
+Deleting one of three two-character groups, all o?o?o? label types
+otodol [('f68v3', 15)] [('otod', 1, 0), ('otol', 86, 3), ('odol', 2, 0)] panels with all three []
+otokol [('f88v', 5)] [('otok', 0, 0), ('otol', 86, 3), ('okol', 82, 4)] panels with all three []
+otolor [('f67r2', 62), ('f77v', 4)] [('otol', 86, 3), ('otor', 46, 1), ('olor', 31, 1)] panels with all three ['f68r1']
+Target after removing spaces within records [('f67r2', 62), ('f77v', 4)]
+Shuffle within all pooled triples 17 expected panel-triple counts: any / attested label / rare pair / target 0.08520 0.00718 0.00425 0.00425
+Shuffle within role pooled triples 17 expected panel-triple counts: any / attested label / rare pair / target 0.45207 0.40000 0.40000 0.40000
+Shuffle within initial half pooled triples 17 expected panel-triple counts: any / attested label / rare pair / target 0.01499 0.01499 0.01499 0.01499
+Shuffle within role and initial half pooled triples 17 expected panel-triple counts: any / attested label / rare pair / target 1.00000 1.00000 1.00000 1.00000
+Overlapping runs of 29 paragraph groups [('any', 156), ('any among four unique', 2), ('eligible', 24058), ('four unique', 3364), ('target', 0), ('target among four unique', 0), ('total', 28723)]
+Placement among all four-character labels
+n 87 counts [3, 1, 1] panel sizes >=3 [3, 3, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 6, 6, 6, 7] 261769/61583095 (0.4251%)
+Placement among four-character labels fitting o?o?
+n 18 counts [3, 1, 1] panel sizes >=3 [3] 1/272 (0.3676%)
+Placement among four-character sky Ls only
+n 5 counts [1, 1, 1] panel sizes >=3 [4] 2/5 (40.0000%)
+All four-character labels in sky Ls [(('f68r1', 19), 'otys'), (('f68r1', 20), 'olor'), (('f68r1', 25), 'otol'), (('f68r1', 26), 'otor'), (('f68r3', 13), 'okos')]
+Four-character input ['otys', 'olor', 'otol', 'otor']
+End assignments {'trials': 24, 'any': 12, 'target': 12, 'distinct': 12, 'distinct target': 12}
+Missing combinations with fourth ending, both directions [('olys', 0), ('orys', 0), ('ysol', 0), ('ysor', 0)]
+
+ IT2a-n.txt split
+All labels / eligible / distinct types / panels / panels with >=3 different four-character labels 883 733 588 50 16
+Panel census, all cuts 1 of which 2+2+2 1
+f68r1 ('ot', 'ol', 'or') ('otol', 'otor', 'olor') => otolor token count 2 label positions [('f67r2', 62), ('f77v', 4)]
+All types occurring exactly twice, both clean labels on different panels [('okolo', [('f80r', 4), ('f99r', 12)]), ('oran', [('f67r2', 71), ('f102v2', 25)]), ('otaraldy', [('f72r1', 8), ('f72r2', 7)]), ('otolor', [('f67r2', 62), ('f77v', 4)])]
+Nested shared forms, shorter length >=3, longer frequency [('I1', 'M3', 'otol', 'otolor', 2), ('K1', 'L1', 'otal', 'otaly', 19), ('K1', 'S1', 'otal', 'otaly', 19), ('L1', 'S1', 'otal', 'otaly', 19), ('M3', 'S1', 'otol', 'otoldy', 11)]
+Reconstruction from the panel alone [('ot', 'ol', 'or')]
+Pair / panel record / whole-book tokens / standalone labels [('otol', [25], 86, [('f68r1', 25), ('f77r', 5), ('f102v2', 7)]), ('otor', [26], 46, [('f68r1', 26)]), ('olor', [20], 31, [('f68r1', 20)])]
+Other orderings [('otolor', 2), ('otorol', 0), ('olotor', 0), ('olorot', 0), ('orotol', 0), ('orolot', 0)]
+Deleting one of three two-character groups, all o?o?o? label types
+otodol [('f68v3', 15)] [('otod', 1, 0), ('otol', 86, 3), ('odol', 2, 0)] panels with all three []
+otokol [('f88v', 5)] [('otok', 0, 0), ('otol', 86, 3), ('okol', 82, 4)] panels with all three []
+otolor [('f67r2', 62), ('f77v', 4)] [('otol', 86, 3), ('otor', 46, 1), ('olor', 31, 1)] panels with all three ['f68r1']
+Target after removing spaces within records [('f67r2', 62), ('f77v', 4)]
+
+ GC2a-n.txt join
+All labels / eligible / distinct types / panels / panels with >=3 different four-character labels 1011 839 694 51 20
+Panel census, all cuts 2 of which 2+2+2 1
+f68r1 ('ok', 'oe', 'oy') ('okoe', 'okoy', 'oeoy') => okoeoy token count 2 label positions [('f67r2', 62), ('f77v', 4)]
+fRos ('o', '8a', 'yae') ('o8a', 'oyae', '8ayae') => o8ayae token count 0 label positions []
+All types occurring exactly twice, both clean labels on different panels [('8ayoe', [('f75v', 21), ('f82r', 35)]), ('oh979', [('f72v1', 24), ('fRos', 55)]), ('ohoe29', [('f70v1', 9), ('f84r', 10)]), ('okayae89', [('f72r1', 8), ('f72r2', 7)]), ('okoeoy', [('f67r2', 62), ('f77v', 4)]), ('okoyap', [('f88r', 24), ('f88v', 11)]), ('osay9', [('f72r3', 23), ('f99v', 20)])]
+Nested shared forms, shorter length >=3, longer frequency [('I1', 'M3', 'okoe', 'okoeoy', 2), ('K1', 'L1', 'okae', 'okae9', 22), ('K1', 'N1', 'oh9', 'oh979', 2), ('K1', 'S1', 'okae', 'okae9', 22), ('L1', 'S1', 'okae', 'okae9', 22), ('M3', 'S1', 'okoe', 'okoe89', 11)]
+Scope / all cuts / fixed / fixed with a matching full label anywhere
+sheet 3 1 1 [('I1', 'okoeoy')]
+illustration 21 3 2 [('A', 'okoeoy'), ('P', 'oyayoe')]
+all labels together 177 30 3 [('book', 'okoeoy'), ('book', 'okoyap'), ('book', 'oyayoe')]
+unbroken components 10 1 1 [('f68r1', 'okoeoy')]
+join all groups per label 2 1 1 [('f68r1', 'okoeoy')]
+paragraphs by panel 2613 227 39 [('f103v', 'okayap'), ('f104v', 'okoyap'), ('f106v', 'okosam'), ('f107r', '1coyoe'), ('f107r', 'okaeap'), ('f107r', 'okayap'), ('f108r', 'okaeam'), ('f108r', 'okaeap'), ('f108r', 'okoeae'), ('f108v', 'ohayae'), ('f112r', 'ohayae'), ('f112r', 'ohayam'), ('f112v', 'okaeam'), ('f113r', 'ohayam'), ('f113r', 'okaeay'), ('f113v', 'ohayae'), ('f113v', 'ohoe19'), ('f113v', 'ohoeay'), ('f113v', 'okoeae'), ('f115v', 'ok18ae')]
+Reconstruction from the panel alone [('ok', 'oe', 'oy')]
+Pair / panel record / whole-book tokens / standalone labels [('okoe', [25], 78, [('f68r1', 25), ('f77r', 5), ('fRos', 149), ('f102v2', 7)]), ('okoy', [26], 34, [('f68r1', 26)]), ('oeoy', [20], 24, [('f68r1', 20)])]
+Other orderings [('okoeoy', 2), ('okoyoe', 0), ('oeokoy', 0), ('oeoyok', 0), ('oyokoe', 0), ('oyoeok', 0)]
+Deleting one of three two-character groups, all o?o?o? label types
+ojoJoy [('f68r2', 26)] [('ojoJ', 0, 0), ('ojoy', 5, 1), ('oJoy', 0, 0)] panels with all three []
+oko3oe [('f68r2', 27)] [('oko3', 0, 0), ('okoe', 78, 4), ('o3oe', 0, 0)] panels with all three []
+okoeoy [('f67r2', 62), ('f77v', 4)] [('okoe', 78, 4), ('okoy', 34, 1), ('oeoy', 24, 1)] panels with all three ['f68r1']
+okohoe [('f88v', 5)] [('okoh', 0, 0), ('okoe', 78, 4), ('ohoe', 70, 3)] panels with all three []
+Target after removing spaces within records [('f67r2', 62), ('f77v', 4)]
+Shuffle within all pooled triples 30 expected panel-triple counts: any / attested label / rare pair / target 0.19701 0.01411 0.01156 0.00902
+Shuffle within role pooled triples 30 expected panel-triple counts: any / attested label / rare pair / target 0.41885 0.17062 0.15659 0.15659
+Shuffle within initial half pooled triples 30 expected panel-triple counts: any / attested label / rare pair / target 0.12062 0.01444 0.01444 0.01444
+Shuffle within role and initial half pooled triples 30 expected panel-triple counts: any / attested label / rare pair / target 1.25000 1.00000 1.00000 1.00000
+Overlapping runs of 29 paragraph groups [('any', 236), ('any among four unique', 0), ('eligible', 27781), ('four unique', 2044), ('target', 0), ('target among four unique', 0), ('total', 28663)]
+Placement among all four-character labels
+n 144 counts [4, 1, 1] panel sizes >=3 [3, 3, 3, 3, 4, 4, 5, 5, 5, 5, 5, 6, 6, 7, 7, 8, 8, 8, 9, 18] 13705813/1519549668 (0.9020%)
+Placement among four-character labels fitting o?o?
+n 18 counts [4, 1, 1] panel sizes >=3 [3] 1/204 (0.4902%)
+Placement among four-character sky Ls only
+n 14 counts [1, 1, 1] panel sizes >=3 [3, 8] 57/364 (15.6593%)
+All four-character labels in sky Ls [(('f67r2', 60), 'oK9s'), (('f68r1', 12), '1oU9'), (('f68r1', 13), 'oKc9'), (('f68r1', 17), 'GoK9'), (('f68r1', 19), 'ok9s'), (('f68r1', 20), 'oeoy'), (('f68r1', 25), 'okoe'), (('f68r1', 26), 'okoy'), (('f68r1', 27), 'omay'), (('f68r2', 9), 'o8am'), (('f68r2', 11), '28ay'), (('f68r2', 12), '81oe'), (('f68r3', 13), 'ohos'), (('f68r3', 18), 'oK98')]
+Four-character input ['1oU9', 'oKc9', 'GoK9', 'ok9s', 'oeoy', 'okoe', 'okoy', 'omay']
+End assignments {'trials': 40320, 'any': 1440, 'target': 1440, 'distinct': 36000, 'distinct target': 1440}
+Same four records as in the EVA files
+Four-character input ['ok9s', 'oeoy', 'okoe', 'okoy']
+End assignments {'trials': 24, 'any': 12, 'target': 12, 'distinct': 12, 'distinct target': 12}
+Missing combinations with fourth ending, both directions [('oe9s', 0), ('oy9s', 0), ('9soe', 0), ('9soy', 0)]
+
+ GC2a-n.txt split
+All labels / eligible / distinct types / panels / panels with >=3 different four-character labels 1011 805 663 51 20
+Panel census, all cuts 2 of which 2+2+2 1
+f68r1 ('ok', 'oe', 'oy') ('okoe', 'okoy', 'oeoy') => okoeoy token count 2 label positions [('f67r2', 62), ('f77v', 4)]
+fRos ('o', '8a', 'yae') ('o8a', 'oyae', '8ayae') => o8ayae token count 0 label positions []
+All types occurring exactly twice, both clean labels on different panels [('8ayoe', [('f75v', 21), ('f82r', 35)]), ('oh979', [('f72v1', 24), ('fRos', 55)]), ('ohoe29', [('f70v1', 9), ('f84r', 10)]), ('okaeap', [('f70v2', 25), ('f99r', 13)]), ('okoeoy', [('f67r2', 62), ('f77v', 4)]), ('okoyap', [('f88r', 24), ('f88v', 11)]), ('osay9', [('f72r3', 23), ('f99v', 20)])]
+Nested shared forms, shorter length >=3, longer frequency [('I1', 'M3', 'okoe', 'okoeoy', 2), ('K1', 'L1', 'okae', 'okae9', 22), ('K1', 'N1', 'oh9', 'oh979', 2), ('K1', 'S1', 'okae', 'okae9', 22), ('L1', 'S1', 'okae', 'okae9', 22), ('M3', 'S1', 'okoe', 'okoe89', 11)]
+Reconstruction from the panel alone [('ok', 'oe', 'oy')]
+Pair / panel record / whole-book tokens / standalone labels [('okoe', [25], 85, [('f68r1', 25), ('f77r', 5), ('fRos', 149), ('f102v2', 7)]), ('okoy', [26], 35, [('f68r1', 26)]), ('oeoy', [20], 23, [('f68r1', 20)])]
+Other orderings [('okoeoy', 2), ('okoyoe', 0), ('oeokoy', 0), ('oeoyok', 0), ('oyokoe', 0), ('oyoeok', 0)]
+Deleting one of three two-character groups, all o?o?o? label types
+ojoJoy [('f68r2', 26)] [('ojoJ', 0, 0), ('ojoy', 5, 1), ('oJoy', 0, 0)] panels with all three []
+oko3oe [('f68r2', 27)] [('oko3', 0, 0), ('okoe', 85, 4), ('o3oe', 0, 0)] panels with all three []
+okoeoy [('f67r2', 62), ('f77v', 4)] [('okoe', 85, 4), ('okoy', 35, 1), ('oeoy', 23, 1)] panels with all three ['f68r1']
+okohoe [('f88v', 5)] [('okoh', 0, 0), ('okoe', 85, 4), ('ohoe', 73, 3)] panels with all three []
+Target after removing spaces within records [('f67r2', 62), ('f77v', 4)]
+
+ RF1b-er.txt join
+All labels / eligible / distinct types / panels / panels with >=3 different four-character labels 1029 905 714 53 16
+Panel census, all cuts 4 of which 2+2+2 1
+f68r1 ('ot', 'ol', 'or') ('otol', 'otor', 'olor') => otolor token count 2 label positions [('f67r2', 62), ('f77v', 4)]
+f73v ('yke', 'ee', 'eody') ('ykeee', 'ykeeody', 'eeeody') => ykeeeeody token count 0 label positions []
+fRos ('o', 'da', 'ral') ('oda', 'oral', 'daral') => odaral token count 0 label positions []
+fRos ('opch', 'd', 'dy') ('opchd', 'opchdy', 'ddy') => opchddy token count 0 label positions []
+All types occurring exactly twice, both clean labels on different panels [('oeeodaiin', [('f72r3', 10), ('f72v2', 3)]), ('osary', [('f72r3', 23), ('f99v', 20)]), ('otaldar', [('f70v2', 11), ('f71r', 17)]), ('otaraldy', [('f72r1', 8), ('f72r2', 7)]), ('otolor', [('f67r2', 62), ('f77v', 4)]), ('otoram', [('f88r', 24), ('f88v', 11)])]
+Nested shared forms, shorter length >=3, longer frequency [('I1', 'M3', 'otol', 'otolor', 2), ('K1', 'L1', 'otal', 'otaly', 22), ('K1', 'N1', 'oky', 'okydy', 3), ('K1', 'S1', 'otal', 'otaly', 22), ('L1', 'S1', 'otal', 'otaly', 22), ('M3', 'S1', 'otol', 'otoldy', 11), ('N1', 'S1', 'okar', 'okary', 10), ('S1', 'S2', 'otal', 'otaldy', 9)]
+Scope / all cuts / fixed / fixed with a matching full label anywhere
+sheet 8 1 1 [('I1', 'otolor')]
+illustration 37 3 2 [('A', 'otolor'), ('P', 'orarol')]
+all labels together 238 22 5 [('book', 'okaral'), ('book', 'oparal'), ('book', 'orarol'), ('book', 'otolor'), ('book', 'otoram')]
+unbroken components 12 1 1 [('f68r1', 'otolor')]
+join all groups per label 4 1 1 [('f68r1', 'otolor')]
+paragraphs by panel 3341 166 44 [('f103v', 'otaram'), ('f104r', 'okalam'), ('f104v', 'otoram'), ('f105r', 'okaral'), ('f106v', 'okaral'), ('f106v', 'otaral'), ('f107r', 'otalam'), ('f107r', 'otaram'), ('f108r', 'okalam'), ('f108r', 'otalam'), ('f108r', 'otolal'), ('f108v', 'okaral'), ('f108v', 'otaral'), ('f112r', 'okaral'), ('f112r', 'otaral'), ('f113r', 'otalar'), ('f113r', 'otaral'), ('f113v', 'okaral'), ('f113v', 'okolar'), ('f113v', 'otaral')]
+Fixed after grouping common EVA sequences [('f68r1', ('ot', 'ol', 'or'))]
+Reconstruction from the panel alone [('ot', 'ol', 'or')]
+Pair / panel record / whole-book tokens / standalone labels [('otol', [25], 80, [('f68r1', 25), ('f77r', 5), ('fRos', 149), ('f102v2', 7)]), ('otor', [26], 32, [('f68r1', 26)]), ('olor', [20], 25, [('f68r1', 20)])]
+Other orderings [('otolor', 2), ('otorol', 0), ('olotor', 0), ('olorot', 0), ('orotol', 0), ('orolot', 0)]
+Deleting one of three two-character groups, all o?o?o? label types
+otokol [('f88v', 5)] [('otok', 0, 0), ('otol', 80, 4), ('okol', 71, 3)] panels with all three []
+otolor [('f67r2', 62), ('f77v', 4)] [('otol', 80, 4), ('otor', 32, 1), ('olor', 25, 1)] panels with all three ['f68r1']
+Target after removing spaces within records [('f67r2', 62), ('f77v', 4)]
+Shuffle within all pooled triples 22 expected panel-triple counts: any / attested label / rare pair / target 0.24566 0.07259 0.01447 0.01129
+Shuffle within role pooled triples 22 expected panel-triple counts: any / attested label / rare pair / target 0.63312 0.41770 0.40000 0.40000
+Shuffle within initial half pooled triples 22 expected panel-triple counts: any / attested label / rare pair / target 0.14690 0.02428 0.02428 0.02214
+Shuffle within role and initial half pooled triples 22 expected panel-triple counts: any / attested label / rare pair / target 1.16667 1.00000 1.00000 1.00000
+Overlapping runs of 29 paragraph groups [('any', 164), ('any among four unique', 7), ('eligible', 23438), ('four unique', 3541), ('target', 0), ('target among four unique', 0), ('total', 28271)]
+Placement among all four-character labels
+n 95 counts [4, 1, 1] panel sizes >=3 [3, 3, 4, 4, 4, 4, 4, 4, 4, 5, 6, 6, 6, 6, 7, 13] 1401139/124158255 (1.1285%)
+Placement among four-character labels fitting o?o?
+n 17 counts [4, 1, 1] panel sizes >=3 [3] 1/170 (0.5882%)
+Placement among four-character sky Ls only
+n 5 counts [1, 1, 1] panel sizes >=3 [4] 2/5 (40.0000%)
+All four-character labels in sky Ls [(('f68r1', 19), 'otys'), (('f68r1', 20), 'olor'), (('f68r1', 25), 'otol'), (('f68r1', 26), 'otor'), (('f68r3', 13), 'okos')]
+Four-character input ['otys', 'olor', 'otol', 'otor']
+End assignments {'trials': 24, 'any': 12, 'target': 12, 'distinct': 12, 'distinct target': 12}
+Missing combinations with fourth ending, both directions [('olys', 0), ('orys', 0), ('ysol', 0), ('ysor', 0)]
+
+ RF1b-er.txt split
+All labels / eligible / distinct types / panels / panels with >=3 different four-character labels 1029 888 699 53 16
+Panel census, all cuts 4 of which 2+2+2 1
+f68r1 ('ot', 'ol', 'or') ('otol', 'otor', 'olor') => otolor token count 2 label positions [('f67r2', 62), ('f77v', 4)]
+f73v ('yke', 'ee', 'eody') ('ykeee', 'ykeeody', 'eeeody') => ykeeeeody token count 0 label positions []
+fRos ('o', 'da', 'ral') ('oda', 'oral', 'daral') => odaral token count 0 label positions []
+fRos ('opch', 'd', 'dy') ('opchd', 'opchdy', 'ddy') => opchddy token count 0 label positions []
+All types occurring exactly twice, both clean labels on different panels [('oeeodaiin', [('f72r3', 10), ('f72v2', 3)]), ('osary', [('f72r3', 23), ('f99v', 20)]), ('otaraldy', [('f72r1', 8), ('f72r2', 7)]), ('otolor', [('f67r2', 62), ('f77v', 4)]), ('otoram', [('f88r', 24), ('f88v', 11)])]
+Nested shared forms, shorter length >=3, longer frequency [('I1', 'M3', 'otol', 'otolor', 2), ('K1', 'L1', 'otal', 'otaly', 22), ('K1', 'N1', 'oky', 'okydy', 3), ('K1', 'S1', 'otal', 'otaly', 22), ('L1', 'S1', 'otal', 'otaly', 22), ('M3', 'S1', 'otol', 'otoldy', 11), ('N1', 'S1', 'okar', 'okary', 10), ('S1', 'S2', 'otal', 'otaldy', 9)]
+Reconstruction from the panel alone [('ot', 'ol', 'or')]
+Pair / panel record / whole-book tokens / standalone labels [('otol', [25], 82, [('f68r1', 25), ('f77r', 5), ('fRos', 149), ('f102v2', 7)]), ('otor', [26], 34, [('f68r1', 26)]), ('olor', [20], 25, [('f68r1', 20)])]
+Other orderings [('otolor', 2), ('otorol', 0), ('olotor', 0), ('olorot', 0), ('orotol', 0), ('orolot', 0)]
+Deleting one of three two-character groups, all o?o?o? label types
+otokol [('f88v', 5)] [('otok', 0, 0), ('otol', 82, 4), ('okol', 72, 3)] panels with all three []
+otolor [('f67r2', 62), ('f77v', 4)] [('otol', 82, 4), ('otor', 34, 1), ('olor', 25, 1)] panels with all three ['f68r1']
+Target after removing spaces within records [('f67r2', 62), ('f77v', 4)]
+
+Four files, both spacing conventions
+Positions with one clean group every time 629
+Common rare label pairs by position [(('f67r2', 62), ('f77v', 4))]
+Target after dropping spaces, union of positions [('f67r2', 62), ('f77v', 4)]
+ZL3b-n.txt join common-position fixed [('f68r1', ('ot', 'ol', 'or'))]
+ZL3b-n.txt split common-position fixed [('f68r1', ('ot', 'ol', 'or'))]
+IT2a-n.txt join common-position fixed [('f68r1', ('ot', 'ol', 'or'))]
+IT2a-n.txt split common-position fixed [('f68r1', ('ot', 'ol', 'or'))]
+GC2a-n.txt join common-position fixed [('f68r1', ('ok', 'oe', 'oy'))]
+GC2a-n.txt split common-position fixed [('f68r1', ('ok', 'oe', 'oy'))]
+RF1b-er.txt join common-position fixed [('f68r1', ('ot', 'ol', 'or'))]
+RF1b-er.txt split common-position fixed [('f68r1', ('ot', 'ol', 'or'))]

@@ -1,0 +1,495 @@
+
+ ZL3b-n.txt join
+Records in bathing section 116 (46, 8, 45, 7, 10)
+Sky caption / bath caption / full form / occurrences as an unambiguous exact group
+f67r2.22 L0 f82r.36 Ln okal 135
+f67r2.62 Ls f77v.4 Lt otolor 2
+f68r1.23 Ls f77r.49 Ln otchdy 32
+f68r1.25 Ls f77r.5 Lt otol 74
+f68r1.28 Ls f82v.45 Lt okoldy 9
+Face captions only [(62, 'f77v.4 Lt', 'otolor')]
+Allow one transcription-character insertion, deletion or substitution for single-group labels 10 102 [('otolor', 'otolor')]
+Ls 76 bath slots 4 (0, 0, 4, 0, 0) two-token forms ['otolor'] nested [('otol', 'otolor')]
+All astronomical labels 116 bath slots 5 (0, 0, 5, 0, 0) two-token forms ['otolor'] nested [('otol', 'otolor')]
+Entire quire 9 124 bath slots 5 (0, 0, 5, 0, 0) two-token forms ['otolor'] nested [('otol', 'otolor')]
+Zodiac Lz 299 bath slots 15 (7, 0, 6, 0, 2) two-token forms [] nested [('okal', 'okaldy'), ('okal', 'okaly'), ('okol', 'okolshy')]
+Fragments Lf 194 bath slots 10 (2, 1, 4, 0, 3) two-token forms ['okolo'] nested [('okol', 'okolo')]
+All non-bath labels 913 bath slots 40 (17, 2, 15, 1, 5) two-token forms ['olkeedal', 'otolor', 'okolo'] nested [('okal', 'okaldy'), ('okal', 'okaly'), ('okar', 'okary'), ('okol', 'okoldy'), ('okol', 'okolo'), ('okol', 'okolshy'), ('otol', 'otolor')]
+Controls for Ls
+All 4 on 77/82 if fixed in advance 29799/1432049 (2.0809%)
+All on any one of the five 62499/1432049 (4.3643%)
+Fixed anchor Slots 13244/246905 (5.3640%) [('*', 3, 44, 115)]
+Fixed anchor Category 11/135 (8.1481%) [('Lt', 2, 23, 46), ('Ln', 1, 21, 63)]
+Fixed anchor First two 65/588 (11.0544%) [('ot', 2, 11, 22), ('ok', 1, 13, 28)]
+Fixed anchor Category and first two 15/154 (9.7403%) [(('Lt', 'ot'), 1, 8, 14), (('Ln', 'ot'), 1, 3, 8), (('Lt', 'ok'), 1, 5, 11)]
+Fixed anchor Length 2/25 (8.0000%) [(4, 1, 4, 14), (6, 2, 14, 26)]
+Fixed anchor Length and first two 1/2 (50.0000%) [((4, 'ot'), 1, 1, 1), ((6, 'ot'), 1, 4, 4), ((6, 'ok'), 1, 4, 8)]
+Clean single groups 67 102 4 (0, 0, 4, 0, 0)
+Include pieces of labels, minimum 1 6 (1, 0, 5, 0, 0) ['o', 'okoldy', 'otchdy', 'otol', 'otolor']
+Include pieces of labels, minimum 3 5 (0, 0, 5, 0, 0) ['okoldy', 'otchdy', 'otol', 'otolor']
+Controls for All astronomical labels
+All 5 on 77/82 if fixed in advance 174537/22912784 (0.7617%)
+All on any one of the five 185203/11456392 (1.6166%)
+Fixed anchor Slots 19393/987620 (1.9636%) [('*', 4, 44, 115)]
+Fixed anchor Category 22/837 (2.6284%) [('Lt', 2, 23, 46), ('Ln', 2, 21, 63)]
+Fixed anchor First two 65/1323 (4.9131%) [('ot', 2, 11, 22), ('ok', 2, 13, 28)]
+Fixed anchor Category and first two 60/1309 (4.5837%) [(('Lt', 'ot'), 1, 8, 14), (('Ln', 'ot'), 1, 3, 8), (('Ln', 'ok'), 1, 8, 17), (('Lt', 'ok'), 1, 5, 11)]
+Fixed anchor Length 6/325 (1.8462%) [(4, 2, 4, 14), (6, 2, 14, 26)]
+Fixed anchor Length and first two 3/10 (30.0000%) [((4, 'ot'), 1, 1, 1), ((6, 'ot'), 1, 4, 4), ((4, 'ok'), 1, 3, 5), ((6, 'ok'), 1, 4, 8)]
+Clean single groups 89 102 5 (0, 0, 5, 0, 0)
+Include pieces of labels, minimum 1 13 (3, 0, 9, 0, 1) ['o', 'okain', 'okal', 'okar', 'okol', 'okoldy', 'otchdy', 'otol', 'otolor', 's']
+Include pieces of labels, minimum 3 10 (0, 0, 9, 0, 1) ['okain', 'okal', 'okar', 'okol', 'okoldy', 'otchdy', 'otol', 'otolor']
+Additional quire 9 edges [('f67v2.1 La', 'f77r.49 Ln', 'otchdy')]
+Bath labels with initial short form [('f75v.37 Ln', 'otoly'), ('f77r.5 Lt', 'otol'), ('f77r.50 Lt', 'otolaiino'), ('f77v.2 Lt', 'otol.shedy'), ('f77v.4 Lt', 'otolor'), ('f84r.11 Ln', 'otoly')]
+Contrasting readings [('f68r1.23 Ls', 'otchdy'), ('f77r.49 Ln', 'otchdy'), ('f82r.37 Ln', 'okaldy'), ('f82v.45 Lt', 'okoldy')]
+Sector 11 paragraph ['ofydy sheody aiin', 'ycheody es odaiiin', 'yekees oraly']
+Counts of query groups by page containing them [('aiin', 12), ('es', 0), ('odaiiin', 0), ('ofydy', 0), ('oraly', 0), ('sheody', 0), ('ycheody', 0), ('yekees', 0)]
+Complete matches by page [('f75v', ['aiin']), ('f76r', ['aiin']), ('f76v', ['aiin']), ('f78r', ['aiin']), ('f79r', ['aiin']), ('f79v', ['aiin']), ('f80v', ['aiin']), ('f81v', ['aiin']), ('f82r', ['aiin']), ('f83r', ['aiin']), ('f84r', ['aiin']), ('f84v', ['aiin'])]
+page target hits [] pairs []
+words forward ranks (13, 20) of 20 reverse ranks (11, 12) of 12 max 1 4
+Forward scores [0, 1, 1, 1, 0, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1] reverse scores [1, 4, 2, 1, 0, 2, 1, 2, 2, 1, 0, 2]
+reciprocal_df forward ranks (13, 20) of 20 reverse ranks (11, 12) of 12 max 1/12 1
+pairs forward ranks (1, 20) of 20 reverse ranks (1, 12) of 12 max 0 0
+leaf target hits [] pairs []
+words forward ranks (10, 10) of 10 reverse ranks (11, 12) of 12 max 1 4
+Forward scores [1, 1, 0, 1, 1, 1, 1, 1, 1, 1] reverse scores [3, 4, 3, 2, 0, 2, 1, 3, 3, 1, 0, 2]
+reciprocal_df forward ranks (10, 10) of 10 reverse ranks (11, 12) of 12 max 1/9 10/9
+pairs forward ranks (1, 10) of 10 reverse ranks (1, 12) of 12 max 0 0
+sheet target hits ['aiin'] pairs []
+words forward ranks (1, 5) of 5 reverse ranks (10, 12) of 12 max 1 4
+Forward scores [1, 1, 1, 1, 1] reverse scores [3, 4, 3, 2, 1, 2, 1, 4, 3, 2, 1, 4]
+reciprocal_df forward ranks (1, 5) of 5 reverse ranks (11, 12) of 12 max 1/5 6/5
+pairs forward ranks (1, 5) of 5 reverse ranks (1, 12) of 12 max 0 0
+Remaining four labels over or under pipes ['okain', 'olkeedal', 'otol', 'shedy', 'ykal']
+Which small paragraphs contain one of their groups []
+Any exact word pair of target sector anywhere on the twenty pages []
+Sector 11 predictions ['Scorpio', 'Aries']
+Zodiac complete all []
+Two fixed readings [0, 0] all placements, score and multiplicity [(0, 24)]
+Zodiac final four transcription characters all [(2, 'dchdar', 'Scorpio'), (3, 'ysaldal', 'Pisces'), (4, 'ytodal', 'Aries'), (4, 'ytodal', 'Taurus'), (4, 'ytodal', 'Gemini'), (4, 'ytodal', 'Leo'), (4, 'ytodal', 'Virgo'), (4, 'ytodal', 'Libra'), (4, 'ytodal', 'Scorpio'), (5, 'toldaiin', 'Aries'), (5, 'toldaiin', 'Taurus'), (5, 'toldaiin', 'Gemini'), (5, 'toldaiin', 'Cancer'), (5, 'toldaiin', 'Leo'), (5, 'toldaiin', 'Virgo'), (5, 'toldaiin', 'Libra'), (5, 'toldaiin', 'Scorpio'), (5, 'toldaiin', 'Sagittarius'), (5, 'toldaiin', 'Pisces'), (6, 'otardy', 'Virgo'), (10, 'ytokar', 'Taurus'), (11, 'otolor', 'Taurus'), (12, 'okodar', 'Aries'), (12, 'okodar', 'Taurus'), (12, 'okodar', 'Cancer'), (12, 'okodar', 'Virgo')]
+Two fixed readings [3, 4] all placements, score and multiplicity [(0, 1), (1, 5), (2, 9), (3, 7), (4, 2)]
+
+ ZL3b-n.txt split
+Records in bathing section 116 (46, 8, 45, 7, 10)
+Sky caption / bath caption / full form / occurrences as an unambiguous exact group
+f67r2.22 L0 f82r.36 Ln okal 155
+f67r2.62 Ls f77v.4 Lt otolor 2
+f68r1.23 Ls f77r.49 Ln otchdy 32
+f68r1.25 Ls f77r.5 Lt otol 82
+f68r1.28 Ls f82v.45 Lt okoldy 8
+Face captions only [(62, 'f77v.4 Lt', 'otolor')]
+Allow one transcription-character insertion, deletion or substitution for single-group labels 8 100 [('otolor', 'otolor')]
+Ls 76 bath slots 4 (0, 0, 4, 0, 0) two-token forms ['otolor'] nested [('otol', 'otolor')]
+All astronomical labels 116 bath slots 5 (0, 0, 5, 0, 0) two-token forms ['otolor'] nested [('otol', 'otolor')]
+Entire quire 9 124 bath slots 5 (0, 0, 5, 0, 0) two-token forms ['otolor'] nested [('otol', 'otolor')]
+Zodiac Lz 299 bath slots 15 (7, 0, 6, 0, 2) two-token forms [] nested [('okal', 'okaldy'), ('okal', 'okaly'), ('okol', 'okolshy')]
+Fragments Lf 194 bath slots 10 (2, 1, 4, 0, 3) two-token forms ['okolo'] nested [('okol', 'okolo')]
+All non-bath labels 913 bath slots 40 (17, 2, 15, 1, 5) two-token forms ['olkeedal', 'otolor', 'okolo'] nested [('okal', 'okaldy'), ('okal', 'okaly'), ('okar', 'okary'), ('okol', 'okoldy'), ('okol', 'okolo'), ('okol', 'okolshy'), ('otol', 'otolor')]
+Controls for Ls
+Clean single groups 64 100 4 (0, 0, 4, 0, 0)
+Include pieces of labels, minimum 1 10 (3, 0, 7, 0, 0) ['dal', 'o', 'okoldy', 'otchdy', 'otol', 'otolor', 'y']
+Include pieces of labels, minimum 3 7 (2, 0, 5, 0, 0) ['dal', 'okoldy', 'otchdy', 'otol', 'otolor']
+Controls for All astronomical labels
+Clean single groups 85 100 5 (0, 0, 5, 0, 0)
+Include pieces of labels, minimum 1 17 (5, 0, 10, 1, 1) ['dal', 'dar', 'o', 'okain', 'okal', 'okar', 'okol', 'okoldy', 'otchdy', 'otol', 'otolor', 's', 'y']
+Include pieces of labels, minimum 3 13 (2, 0, 9, 1, 1) ['dal', 'dar', 'okain', 'okal', 'okar', 'okol', 'okoldy', 'otchdy', 'otol', 'otolor']
+Additional quire 9 edges [('f67v2.1 La', 'f77r.49 Ln', 'otchdy')]
+Bath labels with initial short form [('f75v.37 Ln', 'otoly'), ('f77r.5 Lt', 'otol'), ('f77r.50 Lt', 'otolaiin.o'), ('f77v.2 Lt', 'otol.shedy'), ('f77v.4 Lt', 'otolor'), ('f84r.11 Ln', 'otoly')]
+Contrasting readings [('f68r1.23 Ls', 'otchdy'), ('f77r.49 Ln', 'otchdy'), ('f82r.37 Ln', 'okaldy'), ('f82v.45 Lt', 'okoldy')]
+Sector 11 paragraph ['ofydy sheody aiin', 'ycheody es odaiiin', 'yekees oraly']
+Counts of query groups by page containing them [('aiin', 15), ('es', 0), ('odaiiin', 0), ('ofydy', 0), ('oraly', 0), ('sheody', 0), ('ycheody', 0), ('yekees', 0)]
+Complete matches by page [('f75v', ['aiin']), ('f76r', ['aiin']), ('f76v', ['aiin']), ('f77r', ['aiin']), ('f78r', ['aiin']), ('f78v', ['aiin']), ('f79r', ['aiin']), ('f79v', ['aiin']), ('f80r', ['aiin']), ('f80v', ['aiin']), ('f81v', ['aiin']), ('f82r', ['aiin']), ('f83r', ['aiin']), ('f84r', ['aiin']), ('f84v', ['aiin'])]
+page target hits [] pairs []
+words forward ranks (16, 20) of 20 reverse ranks (11, 12) of 12 max 1 4
+Forward scores [0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 1, 0, 1, 1] reverse scores [1, 4, 2, 1, 0, 2, 1, 3, 2, 1, 0, 2]
+reciprocal_df forward ranks (16, 20) of 20 reverse ranks (11, 12) of 12 max 1/15 1
+pairs forward ranks (1, 20) of 20 reverse ranks (1, 12) of 12 max 0 0
+leaf target hits ['aiin'] pairs []
+words forward ranks (1, 10) of 10 reverse ranks (11, 12) of 12 max 1 4
+Forward scores [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] reverse scores [3, 4, 3, 2, 2, 2, 1, 4, 3, 2, 1, 3]
+reciprocal_df forward ranks (1, 10) of 10 reverse ranks (12, 12) of 12 max 1/10 10/9
+pairs forward ranks (1, 10) of 10 reverse ranks (2, 12) of 12 max 0 1
+sheet target hits ['aiin'] pairs []
+words forward ranks (1, 5) of 5 reverse ranks (11, 12) of 12 max 1 4
+Forward scores [1, 1, 1, 1, 1] reverse scores [3, 4, 3, 2, 2, 2, 1, 4, 3, 2, 1, 4]
+reciprocal_df forward ranks (1, 5) of 5 reverse ranks (12, 12) of 12 max 1/5 6/5
+pairs forward ranks (1, 5) of 5 reverse ranks (2, 12) of 12 max 0 1
+Remaining four labels over or under pipes ['kal', 'okain', 'olkeedal', 'otol', 'shedy', 'y']
+Which small paragraphs contain one of their groups [(2, ['y'])]
+Any exact word pair of target sector anywhere on the twenty pages []
+Sector 11 predictions ['Scorpio', 'Aries']
+Zodiac complete all []
+Two fixed readings [0, 0] all placements, score and multiplicity [(0, 24)]
+Zodiac final four transcription characters all [(2, 'dchdar', 'Libra'), (2, 'dchdar', 'Scorpio'), (3, 'ysaldal', 'Pisces'), (4, 'ytodal', 'Aries'), (4, 'ytodal', 'Taurus'), (4, 'ytodal', 'Gemini'), (4, 'ytodal', 'Leo'), (4, 'ytodal', 'Virgo'), (4, 'ytodal', 'Libra'), (4, 'ytodal', 'Scorpio'), (5, 'toldaiin', 'Aries'), (5, 'toldaiin', 'Taurus'), (5, 'toldaiin', 'Gemini'), (5, 'toldaiin', 'Cancer'), (5, 'toldaiin', 'Leo'), (5, 'toldaiin', 'Virgo'), (5, 'toldaiin', 'Libra'), (5, 'toldaiin', 'Scorpio'), (5, 'toldaiin', 'Sagittarius'), (5, 'toldaiin', 'Pisces'), (6, 'otardy', 'Virgo'), (10, 'ytokar', 'Taurus'), (10, 'ytokar', 'Cancer'), (11, 'otolor', 'Taurus'), (12, 'okodar', 'Aries'), (12, 'okodar', 'Taurus'), (12, 'okodar', 'Cancer'), (12, 'okodar', 'Virgo')]
+Two fixed readings [3, 4] all placements, score and multiplicity [(1, 6), (2, 6), (3, 10), (4, 2)]
+
+ IT2a-n.txt join
+Records in bathing section 116 (46, 8, 45, 7, 10)
+Sky caption / bath caption / full form / occurrences as an unambiguous exact group
+f67r2.22 L0 f82r.36 Ln okal 138
+f67r2.62 Ls f77v.4 Lt otolor 2
+f68r1.25 Ls f77r.5 Lt otol 86
+f68r1.28 Ls f82r.37 Ln okoldy 8
+Face captions only [(62, 'f77v.4 Lt', 'otolor')]
+Allow one transcription-character insertion, deletion or substitution for single-group labels 11 103 [('otolor', 'otolor')]
+Ls 76 bath slots 3 (0, 0, 3, 0, 0) two-token forms ['otolor'] nested [('otol', 'otolor')]
+All astronomical labels 116 bath slots 4 (0, 0, 4, 0, 0) two-token forms ['otolor'] nested [('otol', 'otolor')]
+Entire quire 9 122 bath slots 4 (0, 0, 4, 0, 0) two-token forms ['otolor'] nested [('otol', 'otolor')]
+Zodiac Lz 299 bath slots 15 (9, 1, 4, 0, 1) two-token forms [] nested [('okal', 'okaly'), ('okol', 'okolshy')]
+Fragments Lf 195 bath slots 9 (2, 1, 4, 0, 2) two-token forms ['okolo'] nested [('okol', 'okolo'), ('otol', 'otoldy')]
+All non-bath labels 767 bath slots 32 (17, 1, 10, 0, 4) two-token forms ['otolor', 'okolo'] nested [('okal', 'okaly'), ('okol', 'okoldy'), ('okol', 'okolo'), ('okol', 'okolshy'), ('otol', 'otoldy'), ('otol', 'otolor'), ('otol', 'otoly')]
+Controls for Ls
+All 3 on 77/82 if fixed in advance 1419/25346 (5.5985%)
+All on any one of the five 29581/253460 (11.6709%)
+Fixed anchor Slots 946/6555 (14.4317%) [('*', 2, 44, 115)]
+Fixed anchor Category 1/6 (16.6667%) [('Lt', 1, 23, 46), ('Ln', 1, 21, 63)]
+Fixed anchor First two 3/13 (23.0769%) [('ot', 1, 12, 24), ('ok', 1, 12, 26)]
+Fixed anchor Category and first two 3/10 (30.0000%) [(('Lt', 'ot'), 1, 9, 15), (('Ln', 'ok'), 1, 8, 16)]
+Fixed anchor Length 4/27 (14.8148%) [(4, 1, 4, 15), (6, 1, 15, 27)]
+Fixed anchor Length and first two 1/4 (25.0000%) [((4, 'ot'), 1, 1, 2), ((6, 'ok'), 1, 4, 8)]
+Clean single groups 70 103 3 (0, 0, 3, 0, 0)
+Include pieces of labels, minimum 1 9 (4, 0, 5, 0, 0) ['daiin', 'dal', 'o', 'okoldy', 'otol', 'otolor']
+Include pieces of labels, minimum 3 8 (3, 0, 5, 0, 0) ['daiin', 'dal', 'okoldy', 'otol', 'otolor']
+Controls for All astronomical labels
+All 4 on 77/82 if fixed in advance 29799/1432049 (2.0809%)
+All on any one of the five 62499/1432049 (4.3643%)
+Fixed anchor Slots 13244/246905 (5.3640%) [('*', 3, 44, 115)]
+Fixed anchor Category 5/93 (5.3763%) [('Lt', 1, 23, 46), ('Ln', 2, 21, 63)]
+Fixed anchor First two 33/325 (10.1538%) [('ot', 1, 12, 24), ('ok', 2, 12, 26)]
+Fixed anchor Category and first two 7/50 (14.0000%) [(('Lt', 'ot'), 1, 9, 15), (('Ln', 'ok'), 2, 8, 16)]
+Fixed anchor Length 2/63 (3.1746%) [(4, 2, 4, 15), (6, 1, 15, 27)]
+Fixed anchor Length and first two 3/16 (18.7500%) [((4, 'ot'), 1, 1, 2), ((4, 'ok'), 1, 3, 4), ((6, 'ok'), 1, 4, 8)]
+Clean single groups 93 103 4 (0, 0, 4, 0, 0)
+Include pieces of labels, minimum 1 16 (6, 0, 9, 0, 1) ['daiin', 'dal', 'o', 'okain', 'okal', 'okar', 'okoldy', 'otol', 'otolor', 's']
+Include pieces of labels, minimum 3 13 (3, 0, 9, 0, 1) ['daiin', 'dal', 'okain', 'okal', 'okar', 'okoldy', 'otol', 'otolor']
+Additional quire 9 edges []
+Bath labels with initial short form [('f75v.37 Ln', 'otoly'), ('f77r.5 Lt', 'otol'), ('f77r.50 Lt', 'otolaiino'), ('f77v.2 Lt', 'otol.shedy'), ('f77v.4 Lt', 'otolor'), ('f82v.45 Lt', 'otoldy'), ('f84r.11 Ln', 'otoly')]
+Contrasting readings [('f68r1.23 Ls', 'otcsdo'), ('f77r.49 Ln', 'otchdy'), ('f82r.37 Ln', 'okoldy'), ('f82v.45 Lt', 'otoldy')]
+Sector 11 paragraph ['ofydy sheody aiin', 'ycheody es odaiiin', 'yekees oraly']
+Counts of query groups by page containing them [('aiin', 15), ('es', 0), ('odaiiin', 0), ('ofydy', 0), ('oraly', 0), ('sheody', 0), ('ycheody', 0), ('yekees', 0)]
+Complete matches by page [('f75v', ['aiin']), ('f76r', ['aiin']), ('f76v', ['aiin']), ('f78r', ['aiin']), ('f78v', ['aiin']), ('f79r', ['aiin']), ('f79v', ['aiin']), ('f80r', ['aiin']), ('f80v', ['aiin']), ('f81r', ['aiin']), ('f81v', ['aiin']), ('f82r', ['aiin']), ('f83r', ['aiin']), ('f84r', ['aiin']), ('f84v', ['aiin'])]
+page target hits [] pairs []
+words forward ranks (16, 20) of 20 reverse ranks (11, 12) of 12 max 1 3
+Forward scores [0, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 0, 1, 1] reverse scores [1, 3, 3, 1, 0, 2, 1, 3, 3, 1, 0, 1]
+reciprocal_df forward ranks (16, 20) of 20 reverse ranks (11, 12) of 12 max 1/15 1
+pairs forward ranks (1, 20) of 20 reverse ranks (1, 12) of 12 max 0 0
+leaf target hits [] pairs []
+words forward ranks (10, 10) of 10 reverse ranks (11, 12) of 12 max 1 4
+Forward scores [1, 1, 0, 1, 1, 1, 1, 1, 1, 1] reverse scores [1, 3, 4, 2, 0, 2, 1, 4, 4, 1, 0, 2]
+reciprocal_df forward ranks (10, 10) of 10 reverse ranks (11, 12) of 12 max 1/9 10/9
+pairs forward ranks (1, 10) of 10 reverse ranks (1, 12) of 12 max 0 0
+sheet target hits ['aiin'] pairs []
+words forward ranks (1, 5) of 5 reverse ranks (10, 12) of 12 max 1 4
+Forward scores [1, 1, 1, 1, 1] reverse scores [2, 3, 4, 2, 1, 2, 1, 4, 4, 2, 1, 4]
+reciprocal_df forward ranks (1, 5) of 5 reverse ranks (11, 12) of 12 max 1/5 6/5
+pairs forward ranks (1, 5) of 5 reverse ranks (1, 12) of 12 max 0 0
+Remaining four labels over or under pipes ['okain', 'olkeedal', 'orchedal', 'otol', 'shedy', 'ykal']
+Which small paragraphs contain one of their groups []
+Any exact word pair of target sector anywhere on the twenty pages []
+Sector 11 predictions ['Scorpio', 'Aries']
+Zodiac complete all []
+Two fixed readings [0, 0] all placements, score and multiplicity [(0, 24)]
+Zodiac final four transcription characters all [(1, 'qotoear', 'Leo'), (2, 'dchodar', 'Aries'), (2, 'dchodar', 'Taurus'), (2, 'dchodar', 'Cancer'), (2, 'dchodar', 'Virgo'), (3, 'ysaldal', 'Pisces'), (4, 'ytodal', 'Aries'), (4, 'ytodal', 'Gemini'), (4, 'ytodal', 'Leo'), (4, 'ytodal', 'Virgo'), (4, 'ytodal', 'Libra'), (4, 'ytodal', 'Scorpio'), (5, 'toldaiin', 'Aries'), (5, 'toldaiin', 'Taurus'), (5, 'toldaiin', 'Gemini'), (5, 'toldaiin', 'Cancer'), (5, 'toldaiin', 'Leo'), (5, 'toldaiin', 'Virgo'), (5, 'toldaiin', 'Libra'), (5, 'toldaiin', 'Scorpio'), (5, 'toldaiin', 'Sagittarius'), (5, 'toldaiin', 'Pisces'), (10, 'ytokar', 'Taurus'), (10, 'ytokar', 'Gemini'), (10, 'ytokar', 'Cancer'), (10, 'ytokar', 'Libra'), (11, 'otolor', 'Taurus')]
+Two fixed readings [4, 3] all placements, score and multiplicity [(1, 6), (2, 9), (3, 7), (4, 1), (5, 1)]
+
+ IT2a-n.txt split
+Records in bathing section 116 (46, 8, 45, 7, 10)
+Sky caption / bath caption / full form / occurrences as an unambiguous exact group
+f67r2.22 L0 f82r.36 Ln okal 138
+f67r2.62 Ls f77v.4 Lt otolor 2
+f68r1.25 Ls f77r.5 Lt otol 86
+f68r1.28 Ls f82r.37 Ln okoldy 8
+Face captions only [(62, 'f77v.4 Lt', 'otolor')]
+Allow one transcription-character insertion, deletion or substitution for single-group labels 11 103 [('otolor', 'otolor')]
+Ls 76 bath slots 3 (0, 0, 3, 0, 0) two-token forms ['otolor'] nested [('otol', 'otolor')]
+All astronomical labels 116 bath slots 4 (0, 0, 4, 0, 0) two-token forms ['otolor'] nested [('otol', 'otolor')]
+Entire quire 9 122 bath slots 4 (0, 0, 4, 0, 0) two-token forms ['otolor'] nested [('otol', 'otolor')]
+Zodiac Lz 299 bath slots 15 (9, 1, 4, 0, 1) two-token forms [] nested [('okal', 'okaly'), ('okol', 'okolshy')]
+Fragments Lf 195 bath slots 9 (2, 1, 4, 0, 2) two-token forms ['okolo'] nested [('okol', 'okolo'), ('otol', 'otoldy')]
+All non-bath labels 767 bath slots 32 (17, 1, 10, 0, 4) two-token forms ['otolor', 'okolo'] nested [('okal', 'okaly'), ('okol', 'okoldy'), ('okol', 'okolo'), ('okol', 'okolshy'), ('otol', 'otoldy'), ('otol', 'otolor'), ('otol', 'otoly')]
+Controls for Ls
+Clean single groups 70 103 3 (0, 0, 3, 0, 0)
+Include pieces of labels, minimum 1 9 (4, 0, 5, 0, 0) ['daiin', 'dal', 'o', 'okoldy', 'otol', 'otolor']
+Include pieces of labels, minimum 3 8 (3, 0, 5, 0, 0) ['daiin', 'dal', 'okoldy', 'otol', 'otolor']
+Controls for All astronomical labels
+Clean single groups 93 103 4 (0, 0, 4, 0, 0)
+Include pieces of labels, minimum 1 16 (6, 0, 9, 0, 1) ['daiin', 'dal', 'o', 'okain', 'okal', 'okar', 'okoldy', 'otol', 'otolor', 's']
+Include pieces of labels, minimum 3 13 (3, 0, 9, 0, 1) ['daiin', 'dal', 'okain', 'okal', 'okar', 'okoldy', 'otol', 'otolor']
+Additional quire 9 edges []
+Bath labels with initial short form [('f75v.37 Ln', 'otoly'), ('f77r.5 Lt', 'otol'), ('f77r.50 Lt', 'otolaiino'), ('f77v.2 Lt', 'otol.shedy'), ('f77v.4 Lt', 'otolor'), ('f82v.45 Lt', 'otoldy'), ('f84r.11 Ln', 'otoly')]
+Contrasting readings [('f68r1.23 Ls', 'otcsdo'), ('f77r.49 Ln', 'otchdy'), ('f82r.37 Ln', 'okoldy'), ('f82v.45 Lt', 'otoldy')]
+Sector 11 paragraph ['ofydy sheody aiin', 'ycheody es odaiiin', 'yekees oraly']
+Counts of query groups by page containing them [('aiin', 15), ('es', 0), ('odaiiin', 0), ('ofydy', 0), ('oraly', 0), ('sheody', 0), ('ycheody', 0), ('yekees', 0)]
+Complete matches by page [('f75v', ['aiin']), ('f76r', ['aiin']), ('f76v', ['aiin']), ('f78r', ['aiin']), ('f78v', ['aiin']), ('f79r', ['aiin']), ('f79v', ['aiin']), ('f80r', ['aiin']), ('f80v', ['aiin']), ('f81r', ['aiin']), ('f81v', ['aiin']), ('f82r', ['aiin']), ('f83r', ['aiin']), ('f84r', ['aiin']), ('f84v', ['aiin'])]
+page target hits [] pairs []
+words forward ranks (16, 20) of 20 reverse ranks (11, 12) of 12 max 1 3
+Forward scores [0, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 0, 1, 1] reverse scores [1, 3, 3, 1, 0, 2, 1, 3, 3, 1, 0, 1]
+reciprocal_df forward ranks (16, 20) of 20 reverse ranks (11, 12) of 12 max 1/15 1
+pairs forward ranks (1, 20) of 20 reverse ranks (1, 12) of 12 max 0 0
+leaf target hits [] pairs []
+words forward ranks (10, 10) of 10 reverse ranks (11, 12) of 12 max 1 4
+Forward scores [1, 1, 0, 1, 1, 1, 1, 1, 1, 1] reverse scores [1, 3, 4, 2, 0, 2, 1, 4, 4, 1, 0, 2]
+reciprocal_df forward ranks (10, 10) of 10 reverse ranks (11, 12) of 12 max 1/9 10/9
+pairs forward ranks (1, 10) of 10 reverse ranks (1, 12) of 12 max 0 0
+sheet target hits ['aiin'] pairs []
+words forward ranks (1, 5) of 5 reverse ranks (10, 12) of 12 max 1 4
+Forward scores [1, 1, 1, 1, 1] reverse scores [2, 3, 4, 2, 1, 2, 1, 4, 4, 2, 1, 4]
+reciprocal_df forward ranks (1, 5) of 5 reverse ranks (11, 12) of 12 max 1/5 6/5
+pairs forward ranks (1, 5) of 5 reverse ranks (1, 12) of 12 max 0 0
+Remaining four labels over or under pipes ['okain', 'olkeedal', 'orchedal', 'otol', 'shedy', 'ykal']
+Which small paragraphs contain one of their groups []
+Any exact word pair of target sector anywhere on the twenty pages []
+Sector 11 predictions ['Scorpio', 'Aries']
+Zodiac complete all []
+Two fixed readings [0, 0] all placements, score and multiplicity [(0, 24)]
+Zodiac final four transcription characters all [(1, 'qotoear', 'Leo'), (2, 'dchodar', 'Aries'), (2, 'dchodar', 'Taurus'), (2, 'dchodar', 'Cancer'), (2, 'dchodar', 'Virgo'), (3, 'ysaldal', 'Pisces'), (4, 'ytodal', 'Aries'), (4, 'ytodal', 'Gemini'), (4, 'ytodal', 'Leo'), (4, 'ytodal', 'Virgo'), (4, 'ytodal', 'Libra'), (4, 'ytodal', 'Scorpio'), (5, 'toldaiin', 'Aries'), (5, 'toldaiin', 'Taurus'), (5, 'toldaiin', 'Gemini'), (5, 'toldaiin', 'Cancer'), (5, 'toldaiin', 'Leo'), (5, 'toldaiin', 'Virgo'), (5, 'toldaiin', 'Libra'), (5, 'toldaiin', 'Scorpio'), (5, 'toldaiin', 'Sagittarius'), (5, 'toldaiin', 'Pisces'), (10, 'ytokar', 'Taurus'), (10, 'ytokar', 'Gemini'), (10, 'ytokar', 'Cancer'), (10, 'ytokar', 'Libra'), (11, 'otolor', 'Taurus')]
+Two fixed readings [4, 3] all placements, score and multiplicity [(1, 6), (2, 9), (3, 7), (4, 1), (5, 1)]
+
+ GC2a-n.txt join
+Records in bathing section 116 (46, 8, 45, 7, 10)
+Sky caption / bath caption / full form / occurrences as an unambiguous exact group
+f67r2.22 L0 f82r.36 Ln ohae 149
+f67r2.62 Ls f77v.4 Lt okoeoy 2
+f68r1.25 Ls f77r.5 Lt okoe 78
+f68r1.28 Ls f82r.37 Ln ohoe89 6
+Face captions only [(62, 'f77v.4 Lt', 'okoeoy')]
+Allow one transcription-character insertion, deletion or substitution for single-group labels 11 102 [('okoeoy', 'okoeoy')]
+Ls 76 bath slots 3 (0, 0, 3, 0, 0) two-token forms ['okoeoy'] nested [('okoe', 'okoeoy')]
+All astronomical labels 115 bath slots 4 (0, 0, 4, 0, 0) two-token forms ['okoeoy'] nested [('okoe', 'okoeoy')]
+Entire quire 9 122 bath slots 5 (0, 0, 5, 0, 0) two-token forms ['okoeoy'] nested [('okoe', 'okoeoy')]
+Zodiac Lz 299 bath slots 9 (6, 1, 1, 0, 1) two-token forms ['ohoe29'] nested [('ohae', 'ohae9')]
+Fragments Lf 195 bath slots 9 (3, 1, 4, 0, 1) two-token forms [] nested [('okoe', 'okoe89'), ('okoe', 'okoe9')]
+All non-bath labels 895 bath slots 31 (15, 1, 12, 0, 3) two-token forms ['okoeoy', 'ohoe29'] nested [('ohae', 'ohae9'), ('ohoe', 'ohoe29'), ('ohoe', 'ohoe89'), ('okoe', 'okoe89'), ('okoe', 'okoe9'), ('okoe', 'okoeoy')]
+Controls for Ls
+All 3 on 77/82 if fixed in advance 1419/25346 (5.5985%)
+All on any one of the five 29581/253460 (11.6709%)
+Fixed anchor Slots 946/6555 (14.4317%) [('*', 2, 44, 115)]
+Fixed anchor Category 1/6 (16.6667%) [('Lt', 1, 23, 46), ('Ln', 1, 21, 63)]
+Fixed anchor First two 72/275 (26.1818%) [('ok', 1, 12, 22), ('oh', 1, 12, 25)]
+Fixed anchor Category and first two 12/35 (34.2857%) [(('Lt', 'ok'), 1, 9, 14), (('Ln', 'oh'), 1, 8, 15)]
+Fixed anchor Length 112/437 (25.6293%) [(4, 1, 7, 19), (6, 1, 16, 23)]
+Fixed anchor Length and first two 5/16 (31.2500%) [((4, 'ok'), 1, 1, 2), ((6, 'oh'), 1, 5, 8)]
+Clean single groups 73 102 3 (0, 0, 3, 0, 0)
+Include pieces of labels, minimum 1 4 (0, 0, 4, 0, 0) ['ohoe89', 'okoe', 'okoeoy']
+Include pieces of labels, minimum 3 4 (0, 0, 4, 0, 0) ['ohoe89', 'okoe', 'okoeoy']
+Controls for All astronomical labels
+All 4 on 77/82 if fixed in advance 29799/1432049 (2.0809%)
+All on any one of the five 62499/1432049 (4.3643%)
+Fixed anchor Slots 13244/246905 (5.3640%) [('*', 3, 44, 115)]
+Fixed anchor Category 5/93 (5.3763%) [('Lt', 1, 23, 46), ('Ln', 2, 21, 63)]
+Fixed anchor First two 3/25 (12.0000%) [('ok', 1, 12, 22), ('oh', 2, 12, 25)]
+Fixed anchor Category and first two 6/35 (17.1429%) [(('Lt', 'ok'), 1, 9, 14), (('Ln', 'oh'), 2, 8, 15)]
+Fixed anchor Length 112/1311 (8.5431%) [(4, 2, 7, 19), (6, 1, 16, 23)]
+Fixed anchor Length and first two 5/28 (17.8571%) [((4, 'ok'), 1, 1, 2), ((4, 'oh'), 1, 4, 7), ((6, 'oh'), 1, 5, 8)]
+Clean single groups 96 102 4 (0, 0, 4, 0, 0)
+Include pieces of labels, minimum 1 9 (2, 0, 7, 0, 0) ['ohae', 'ohan', 'ohoe89', 'okoe', 'okoeoy', 's']
+Include pieces of labels, minimum 3 7 (0, 0, 7, 0, 0) ['ohae', 'ohan', 'ohoe89', 'okoe', 'okoeoy']
+Additional quire 9 edges [('f67v2.1 La', 'f77r.49 Ln', 'ok189')]
+Bath labels with initial short form [('f75v.37 Ln', 'okoe9'), ('f77r.5 Lt', 'okoe'), ('f77r.50 Lt', 'okoeamo'), ('f77v.2 Lt', 'okoe.2c89'), ('f77v.4 Lt', 'okoeoy'), ('f82v.45 Lt', 'okoe89'), ('f84r.11 Ln', 'okoe9')]
+Contrasting readings [('f68r1.23 Ls', 'ok18o'), ('f77r.49 Ln', 'ok189'), ('f82r.37 Ln', 'ohoe89'), ('f82v.45 Lt', 'okoe89')]
+Sector 11 paragraph ['ou989 2co89 am', '91co79cs o8aM', '9chccs oyae9']
+Counts of query groups by page containing them [('2co89', 1), ('91co79cs', 0), ('9chccs', 0), ('am', 18), ('o8aM', 0), ('ou989', 0), ('oyae9', 0)]
+Complete matches by page [('f75r', ['2co89']), ('f75v', ['am']), ('f76r', ['am']), ('f76v', ['am']), ('f77r', ['am']), ('f77v', ['am']), ('f78r', ['am']), ('f78v', ['am']), ('f79r', ['am']), ('f79v', ['am']), ('f80r', ['am']), ('f80v', ['am']), ('f81r', ['am']), ('f81v', ['am']), ('f82r', ['am']), ('f82v', ['am']), ('f83r', ['am']), ('f84r', ['am']), ('f84v', ['am'])]
+page target hits ['am'] pairs []
+words forward ranks (1, 19) of 20 reverse ranks (8, 10) of 12 max 1 3
+Forward scores [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1] reverse scores [0, 2, 2, 0, 1, 2, 1, 3, 3, 2, 1, 3]
+reciprocal_df forward ranks (2, 19) of 20 reverse ranks (9, 10) of 12 max 1 1
+pairs forward ranks (1, 20) of 20 reverse ranks (1, 12) of 12 max 0 0
+leaf target hits ['am'] pairs []
+words forward ranks (2, 10) of 10 reverse ranks (9, 12) of 12 max 2 4
+Forward scores [2, 1, 1, 1, 1, 1, 1, 1, 1, 1] reverse scores [2, 3, 3, 1, 1, 2, 1, 4, 3, 2, 1, 3]
+reciprocal_df forward ranks (2, 10) of 10 reverse ranks (11, 12) of 12 max 11/10 1
+pairs forward ranks (1, 10) of 10 reverse ranks (1, 12) of 12 max 0 0
+sheet target hits ['am'] pairs []
+words forward ranks (2, 5) of 5 reverse ranks (9, 12) of 12 max 2 4
+Forward scores [2, 1, 1, 1, 1] reverse scores [2, 3, 4, 1, 1, 2, 1, 4, 3, 2, 1, 3]
+reciprocal_df forward ranks (2, 5) of 5 reverse ranks (11, 12) of 12 max 6/5 1
+pairs forward ranks (1, 5) of 5 reverse ranks (1, 12) of 12 max 0 0
+Remaining four labels over or under pipes ['2c89', '9hAe', 'Ay1c7ae', 'oehC7ae', 'ohan', 'okoe']
+Which small paragraphs contain one of their groups []
+Any exact word pair of target sector anywhere on the twenty pages []
+Sector 11 predictions ['Scorpio', 'Aries']
+Zodiac complete all []
+Two fixed readings [0, 0] all placements, score and multiplicity [(0, 24)]
+Zodiac final four transcription characters all [(2, '81o7ay', 'Aries'), (2, '81o7ay', 'Taurus'), (3, '9sae8ae', 'Pisces'), (4, '9ko8ae', 'Aries'), (4, '9ko8ae', 'Taurus'), (4, '9ko8ae', 'Leo'), (4, '9ko8ae', 'Virgo'), (4, '9ko8ae', 'Libra'), (10, '9kohay', 'Taurus'), (10, '9kohay', 'Gemini'), (10, '9kohay', 'Libra'), (11, 'okoeoy', 'Taurus'), (12, 'oho7ay', 'Aries'), (12, 'oho7ay', 'Taurus')]
+Two fixed readings [3, 1] all placements, score and multiplicity [(0, 5), (1, 12), (2, 5), (3, 2)]
+
+ GC2a-n.txt split
+Records in bathing section 116 (46, 8, 45, 7, 10)
+Sky caption / bath caption / full form / occurrences as an unambiguous exact group
+f67r2.22 L0 f82r.36 Ln ohae 156
+f67r2.62 Ls f77v.4 Lt okoeoy 2
+f68r1.25 Ls f77r.5 Lt okoe 85
+f68r1.28 Ls f82r.37 Ln ohoe89 5
+Face captions only [(62, 'f77v.4 Lt', 'okoeoy')]
+Allow one transcription-character insertion, deletion or substitution for single-group labels 11 99 [('okoeoy', 'okoeoy')]
+Ls 76 bath slots 3 (0, 0, 3, 0, 0) two-token forms ['okoeoy'] nested [('okoe', 'okoeoy')]
+All astronomical labels 115 bath slots 4 (0, 0, 4, 0, 0) two-token forms ['okoeoy'] nested [('okoe', 'okoeoy')]
+Entire quire 9 122 bath slots 5 (0, 0, 5, 0, 0) two-token forms ['okoeoy'] nested [('okoe', 'okoeoy')]
+Zodiac Lz 299 bath slots 9 (6, 1, 1, 0, 1) two-token forms ['ohoe29'] nested [('ohae', 'ohae9')]
+Fragments Lf 195 bath slots 9 (3, 1, 4, 0, 1) two-token forms [] nested [('okoe', 'okoe89'), ('okoe', 'okoe9')]
+All non-bath labels 895 bath slots 31 (15, 1, 12, 0, 3) two-token forms ['okoeoy', 'ohoe29'] nested [('ohae', 'ohae9'), ('ohoe', 'ohoe29'), ('ohoe', 'ohoe89'), ('okoe', 'okoe89'), ('okoe', 'okoe9'), ('okoe', 'okoeoy')]
+Controls for Ls
+Clean single groups 70 99 3 (0, 0, 3, 0, 0)
+Include pieces of labels, minimum 1 7 (1, 0, 6, 0, 0) ['8am', 'ohoe89', 'okoe', 'okoeoy', 'oy']
+Include pieces of labels, minimum 3 6 (0, 0, 6, 0, 0) ['8am', 'ohoe89', 'okoe', 'okoeoy']
+Controls for All astronomical labels
+Clean single groups 93 99 4 (0, 0, 4, 0, 0)
+Include pieces of labels, minimum 1 12 (3, 0, 9, 0, 0) ['8am', 'ohae', 'ohan', 'ohoe89', 'okoe', 'okoeoy', 'oy', 's']
+Include pieces of labels, minimum 3 9 (0, 0, 9, 0, 0) ['8am', 'ohae', 'ohan', 'ohoe89', 'okoe', 'okoeoy']
+Additional quire 9 edges [('f67v2.1 La', 'f77r.49 Ln', 'ok189')]
+Bath labels with initial short form [('f75v.37 Ln', 'okoe9'), ('f77r.5 Lt', 'okoe'), ('f77r.50 Lt', 'okoe.am.o'), ('f77v.2 Lt', 'okoe.2c89'), ('f77v.4 Lt', 'okoeoy'), ('f82v.45 Lt', 'okoe89'), ('f84r.11 Ln', 'okoe9')]
+Contrasting readings [('f68r1.23 Ls', 'ok18o'), ('f77r.49 Ln', 'ok189'), ('f82r.37 Ln', 'ohoe89'), ('f82v.45 Lt', 'okoe89')]
+Sector 11 paragraph ['ou989 2co89 am', '91co79cs o8aM', '9chccs oyae9']
+Counts of query groups by page containing them [('2co89', 1), ('91co79cs', 0), ('9chccs', 0), ('am', 18), ('o8aM', 0), ('ou989', 0), ('oyae9', 0)]
+Complete matches by page [('f75r', ['2co89']), ('f75v', ['am']), ('f76r', ['am']), ('f76v', ['am']), ('f77r', ['am']), ('f77v', ['am']), ('f78r', ['am']), ('f78v', ['am']), ('f79r', ['am']), ('f79v', ['am']), ('f80r', ['am']), ('f80v', ['am']), ('f81r', ['am']), ('f81v', ['am']), ('f82r', ['am']), ('f82v', ['am']), ('f83r', ['am']), ('f84r', ['am']), ('f84v', ['am'])]
+page target hits ['am'] pairs []
+words forward ranks (1, 19) of 20 reverse ranks (9, 11) of 12 max 1 3
+Forward scores [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1] reverse scores [2, 2, 3, 0, 1, 2, 1, 3, 3, 2, 1, 3]
+reciprocal_df forward ranks (2, 19) of 20 reverse ranks (10, 11) of 12 max 1 1
+pairs forward ranks (1, 20) of 20 reverse ranks (2, 12) of 12 max 0 1
+leaf target hits ['am'] pairs []
+words forward ranks (2, 10) of 10 reverse ranks (9, 12) of 12 max 2 4
+Forward scores [2, 1, 1, 1, 1, 1, 1, 1, 1, 1] reverse scores [2, 3, 3, 1, 1, 2, 1, 4, 3, 2, 1, 3]
+reciprocal_df forward ranks (2, 10) of 10 reverse ranks (11, 12) of 12 max 11/10 1
+pairs forward ranks (1, 10) of 10 reverse ranks (2, 12) of 12 max 0 1
+sheet target hits ['am'] pairs []
+words forward ranks (2, 5) of 5 reverse ranks (9, 12) of 12 max 2 4
+Forward scores [2, 1, 1, 1, 1] reverse scores [2, 3, 4, 1, 1, 2, 1, 4, 3, 2, 1, 3]
+reciprocal_df forward ranks (2, 5) of 5 reverse ranks (11, 12) of 12 max 6/5 1
+pairs forward ranks (1, 5) of 5 reverse ranks (2, 12) of 12 max 0 1
+Remaining four labels over or under pipes ['2c89', '9hAe', 'Ay1c7ae', 'oehC7ae', 'ohan', 'okoe']
+Which small paragraphs contain one of their groups []
+Any exact word pair of target sector anywhere on the twenty pages []
+Sector 11 predictions ['Scorpio', 'Aries']
+Zodiac complete all []
+Two fixed readings [0, 0] all placements, score and multiplicity [(0, 24)]
+Zodiac final four transcription characters all [(2, '81o7ay', 'Aries'), (2, '81o7ay', 'Taurus'), (3, '9sae8ae', 'Pisces'), (4, '9ko8ae', 'Aries'), (4, '9ko8ae', 'Taurus'), (4, '9ko8ae', 'Leo'), (4, '9ko8ae', 'Virgo'), (4, '9ko8ae', 'Libra'), (10, '9kohay', 'Taurus'), (10, '9kohay', 'Gemini'), (10, '9kohay', 'Cancer'), (10, '9kohay', 'Libra'), (11, 'okoeoy', 'Taurus'), (12, 'oho7ay', 'Aries'), (12, 'oho7ay', 'Taurus')]
+Two fixed readings [3, 1] all placements, score and multiplicity [(0, 4), (1, 12), (2, 6), (3, 2)]
+
+ RF1b-er.txt join
+Records in bathing section 116 (46, 8, 45, 7, 10)
+Sky caption / bath caption / full form / occurrences as an unambiguous exact group
+f67r2.22 L0 f82r.36 Ln okal 146
+f67r2.62 Ls f77v.4 Lt otolor 2
+f68r1.25 Ls f77r.5 Lt otol 80
+f68r1.28 Ls f82r.37 Ln okoldy 8
+Face captions only [(62, 'f77v.4 Lt', 'otolor')]
+Allow one transcription-character insertion, deletion or substitution for single-group labels 12 109 [('otolor', 'otolor')]
+Ls 76 bath slots 3 (0, 0, 3, 0, 0) two-token forms ['otolor'] nested [('otol', 'otolor')]
+All astronomical labels 116 bath slots 4 (0, 0, 4, 0, 0) two-token forms ['otolor'] nested [('otol', 'otolor')]
+Entire quire 9 124 bath slots 5 (0, 0, 5, 0, 0) two-token forms ['otolor'] nested [('otol', 'otolor')]
+Zodiac Lz 299 bath slots 17 (9, 1, 6, 0, 1) two-token forms [] nested [('okal', 'okaly')]
+Fragments Lf 194 bath slots 12 (4, 1, 6, 0, 1) two-token forms [] nested [('otol', 'otoldy'), ('otol', 'otoly')]
+All non-bath labels 913 bath slots 40 (19, 1, 16, 1, 3) two-token forms ['otolor'] nested [('okal', 'okalo'), ('okal', 'okaly'), ('okol', 'okoldy'), ('okol', 'okolshy'), ('otol', 'otoldy'), ('otol', 'otolor'), ('otol', 'otoly')]
+Controls for Ls
+All 3 on 77/82 if fixed in advance 1419/25346 (5.5985%)
+All on any one of the five 29581/253460 (11.6709%)
+Fixed anchor Slots 946/6555 (14.4317%) [('*', 2, 44, 115)]
+Fixed anchor Category 1/6 (16.6667%) [('Lt', 1, 23, 46), ('Ln', 1, 21, 63)]
+Fixed anchor First two 72/275 (26.1818%) [('ot', 1, 12, 22), ('ok', 1, 12, 25)]
+Fixed anchor Category and first two 12/35 (34.2857%) [(('Lt', 'ot'), 1, 9, 14), (('Ln', 'ok'), 1, 8, 15)]
+Fixed anchor Length 16/91 (17.5824%) [(4, 1, 4, 13), (6, 1, 16, 28)]
+Fixed anchor Length and first two 4/7 (57.1429%) [((4, 'ot'), 1, 1, 1), ((6, 'ok'), 1, 4, 7)]
+Clean single groups 74 109 3 (0, 0, 3, 0, 0)
+Include pieces of labels, minimum 1 4 (0, 0, 4, 0, 0) ['okoldy', 'otol', 'otolor']
+Include pieces of labels, minimum 3 4 (0, 0, 4, 0, 0) ['okoldy', 'otol', 'otolor']
+Controls for All astronomical labels
+All 4 on 77/82 if fixed in advance 29799/1432049 (2.0809%)
+All on any one of the five 62499/1432049 (4.3643%)
+Fixed anchor Slots 13244/246905 (5.3640%) [('*', 3, 44, 115)]
+Fixed anchor Category 5/93 (5.3763%) [('Lt', 1, 23, 46), ('Ln', 2, 21, 63)]
+Fixed anchor First two 3/25 (12.0000%) [('ot', 1, 12, 22), ('ok', 2, 12, 25)]
+Fixed anchor Category and first two 6/35 (17.1429%) [(('Lt', 'ot'), 1, 9, 14), (('Ln', 'ok'), 2, 8, 15)]
+Fixed anchor Length 4/91 (4.3956%) [(4, 2, 4, 13), (6, 1, 16, 28)]
+Fixed anchor Length and first two 4/7 (57.1429%) [((4, 'ot'), 1, 1, 1), ((4, 'ok'), 1, 3, 3), ((6, 'ok'), 1, 4, 7)]
+Clean single groups 98 109 4 (0, 0, 4, 0, 0)
+Include pieces of labels, minimum 1 10 (2, 0, 8, 0, 0) ['okain', 'okal', 'okar', 'okoldy', 'otol', 'otolor', 's']
+Include pieces of labels, minimum 3 8 (0, 0, 8, 0, 0) ['okain', 'okal', 'okar', 'okoldy', 'otol', 'otolor']
+Additional quire 9 edges [('f67v2.1 La', 'f77r.49 Ln', 'otchdy')]
+Bath labels with initial short form [('f75v.37 Ln', 'otoly'), ('f77r.5 Lt', 'otol'), ('f77r.50 Lt', 'otolaiino'), ('f77v.2 Lt', 'otol.shedy'), ('f77v.4 Lt', 'otolor'), ('f82v.45 Lt', 'otoldy'), ('f84r.11 Ln', 'otoly')]
+Contrasting readings [('f68r1.23 Ls', 'otchdo'), ('f77r.49 Ln', 'otchdy'), ('f82r.37 Ln', 'okoldy'), ('f82v.45 Lt', 'otoldy')]
+Sector 11 paragraph ['ofydy sheody aiin', 'ycheodyes odaiiin', 'yekees oraly']
+Counts of query groups by page containing them [('aiin', 15), ('odaiiin', 0), ('ofydy', 0), ('oraly', 0), ('sheody', 0), ('ycheodyes', 0), ('yekees', 0)]
+Complete matches by page [('f75v', ['aiin']), ('f76r', ['aiin']), ('f76v', ['aiin']), ('f77r', ['aiin']), ('f78r', ['aiin']), ('f78v', ['aiin']), ('f79r', ['aiin']), ('f79v', ['aiin']), ('f80r', ['aiin']), ('f80v', ['aiin']), ('f81v', ['aiin']), ('f82r', ['aiin']), ('f83r', ['aiin']), ('f84r', ['aiin']), ('f84v', ['aiin'])]
+page target hits [] pairs []
+words forward ranks (16, 20) of 20 reverse ranks (11, 12) of 12 max 1 3
+Forward scores [0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 1, 0, 1, 1] reverse scores [1, 3, 2, 1, 0, 2, 1, 3, 2, 1, 0, 2]
+reciprocal_df forward ranks (16, 20) of 20 reverse ranks (11, 12) of 12 max 1/15 1
+pairs forward ranks (1, 20) of 20 reverse ranks (1, 12) of 12 max 0 0
+leaf target hits ['aiin'] pairs []
+words forward ranks (1, 10) of 10 reverse ranks (10, 12) of 12 max 1 4
+Forward scores [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] reverse scores [3, 3, 3, 2, 1, 2, 1, 4, 3, 2, 1, 3]
+reciprocal_df forward ranks (1, 10) of 10 reverse ranks (11, 12) of 12 max 1/10 11/10
+pairs forward ranks (1, 10) of 10 reverse ranks (1, 12) of 12 max 0 0
+sheet target hits ['aiin'] pairs []
+words forward ranks (1, 5) of 5 reverse ranks (10, 12) of 12 max 1 4
+Forward scores [1, 1, 1, 1, 1] reverse scores [3, 3, 3, 2, 1, 2, 1, 4, 3, 2, 1, 4]
+reciprocal_df forward ranks (1, 5) of 5 reverse ranks (11, 12) of 12 max 1/5 6/5
+pairs forward ranks (1, 5) of 5 reverse ranks (1, 12) of 12 max 0 0
+Remaining four labels over or under pipes ['archedal', 'okain', 'olkeedal', 'otol', 'shedy', 'ykal']
+Which small paragraphs contain one of their groups []
+Any exact word pair of target sector anywhere on the twenty pages []
+Sector 11 predictions ['Scorpio', 'Aries']
+Zodiac complete all []
+Two fixed readings [0, 0] all placements, score and multiplicity [(0, 24)]
+Zodiac final four transcription characters all [(2, 'dchodar', 'Aries'), (2, 'dchodar', 'Taurus'), (2, 'dchodar', 'Cancer'), (2, 'dchodar', 'Virgo'), (3, 'ysaldal', 'Pisces'), (4, 'ytodal', 'Aries'), (4, 'ytodal', 'Taurus'), (4, 'ytodal', 'Gemini'), (4, 'ytodal', 'Leo'), (4, 'ytodal', 'Virgo'), (4, 'ytodal', 'Libra'), (4, 'ytodal', 'Scorpio'), (5, 'toldaiin', 'Aries'), (5, 'toldaiin', 'Taurus'), (5, 'toldaiin', 'Gemini'), (5, 'toldaiin', 'Cancer'), (5, 'toldaiin', 'Leo'), (5, 'toldaiin', 'Virgo'), (5, 'toldaiin', 'Libra'), (5, 'toldaiin', 'Scorpio'), (5, 'toldaiin', 'Sagittarius'), (5, 'toldaiin', 'Pisces'), (6, 'otardy', 'Virgo'), (10, 'ytokar', 'Taurus'), (10, 'ytokar', 'Cancer'), (10, 'ytokar', 'Libra'), (11, 'otolor', 'Taurus'), (12, 'okodar', 'Aries'), (12, 'okodar', 'Taurus'), (12, 'okodar', 'Cancer'), (12, 'okodar', 'Virgo')]
+Two fixed readings [4, 4] all placements, score and multiplicity [(0, 1), (1, 2), (2, 9), (3, 7), (4, 4), (5, 1)]
+
+ RF1b-er.txt split
+Records in bathing section 116 (46, 8, 45, 7, 10)
+Sky caption / bath caption / full form / occurrences as an unambiguous exact group
+f67r2.22 L0 f82r.36 Ln okal 152
+f67r2.62 Ls f77v.4 Lt otolor 2
+f68r1.25 Ls f77r.5 Lt otol 82
+f68r1.28 Ls f82r.37 Ln okoldy 8
+Face captions only [(62, 'f77v.4 Lt', 'otolor')]
+Allow one transcription-character insertion, deletion or substitution for single-group labels 10 106 [('otolor', 'otolor')]
+Ls 76 bath slots 3 (0, 0, 3, 0, 0) two-token forms ['otolor'] nested [('otol', 'otolor')]
+All astronomical labels 116 bath slots 4 (0, 0, 4, 0, 0) two-token forms ['otolor'] nested [('otol', 'otolor')]
+Entire quire 9 124 bath slots 5 (0, 0, 5, 0, 0) two-token forms ['otolor'] nested [('otol', 'otolor')]
+Zodiac Lz 299 bath slots 17 (9, 1, 6, 0, 1) two-token forms [] nested [('okal', 'okaly')]
+Fragments Lf 194 bath slots 12 (4, 1, 6, 0, 1) two-token forms [] nested [('otol', 'otoldy'), ('otol', 'otoly')]
+All non-bath labels 913 bath slots 40 (19, 1, 16, 1, 3) two-token forms ['otolor'] nested [('okal', 'okalo'), ('okal', 'okaly'), ('okol', 'okoldy'), ('okol', 'okolshy'), ('otol', 'otoldy'), ('otol', 'otolor'), ('otol', 'otoly')]
+Controls for Ls
+Clean single groups 70 106 3 (0, 0, 3, 0, 0)
+Include pieces of labels, minimum 1 6 (1, 0, 5, 0, 0) ['daiin', 'o', 'okoldy', 'otol', 'otolor']
+Include pieces of labels, minimum 3 5 (0, 0, 5, 0, 0) ['daiin', 'okoldy', 'otol', 'otolor']
+Controls for All astronomical labels
+Clean single groups 93 106 4 (0, 0, 4, 0, 0)
+Include pieces of labels, minimum 1 13 (3, 0, 10, 0, 0) ['daiin', 'o', 'okain', 'okal', 'okar', 'okol', 'okoldy', 'otol', 'otolor', 's']
+Include pieces of labels, minimum 3 10 (0, 0, 10, 0, 0) ['daiin', 'okain', 'okal', 'okar', 'okol', 'okoldy', 'otol', 'otolor']
+Additional quire 9 edges [('f67v2.1 La', 'f77r.49 Ln', 'otchdy')]
+Bath labels with initial short form [('f75v.37 Ln', 'otoly'), ('f77r.5 Lt', 'otol'), ('f77r.50 Lt', 'otolaiino'), ('f77v.2 Lt', 'otol.shedy'), ('f77v.4 Lt', 'otolor'), ('f82v.45 Lt', 'otoldy'), ('f84r.11 Ln', 'otoly')]
+Contrasting readings [('f68r1.23 Ls', 'otchdo'), ('f77r.49 Ln', 'otchdy'), ('f82r.37 Ln', 'okoldy'), ('f82v.45 Lt', 'otoldy')]
+Sector 11 paragraph ['ofydy sheody aiin', 'ycheody es odaiiin', 'yekees oraly']
+Counts of query groups by page containing them [('aiin', 18), ('es', 0), ('odaiiin', 0), ('ofydy', 0), ('oraly', 0), ('sheody', 0), ('ycheody', 0), ('yekees', 0)]
+Complete matches by page [('f75v', ['aiin']), ('f76r', ['aiin']), ('f76v', ['aiin']), ('f77r', ['aiin']), ('f77v', ['aiin']), ('f78r', ['aiin']), ('f78v', ['aiin']), ('f79r', ['aiin']), ('f79v', ['aiin']), ('f80r', ['aiin']), ('f80v', ['aiin']), ('f81r', ['aiin']), ('f81v', ['aiin']), ('f82r', ['aiin']), ('f82v', ['aiin']), ('f83r', ['aiin']), ('f84r', ['aiin']), ('f84v', ['aiin'])]
+page target hits ['aiin'] pairs []
+words forward ranks (1, 18) of 20 reverse ranks (8, 12) of 12 max 1 4
+Forward scores [0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1] reverse scores [1, 4, 2, 1, 1, 2, 1, 3, 3, 2, 1, 3]
+reciprocal_df forward ranks (1, 18) of 20 reverse ranks (11, 12) of 12 max 1/18 1
+pairs forward ranks (1, 20) of 20 reverse ranks (1, 12) of 12 max 0 0
+leaf target hits ['aiin'] pairs []
+words forward ranks (1, 10) of 10 reverse ranks (10, 12) of 12 max 1 4
+Forward scores [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] reverse scores [3, 4, 3, 2, 1, 2, 1, 4, 4, 2, 1, 3]
+reciprocal_df forward ranks (1, 10) of 10 reverse ranks (11, 12) of 12 max 1/10 11/10
+pairs forward ranks (1, 10) of 10 reverse ranks (1, 12) of 12 max 0 0
+sheet target hits ['aiin'] pairs []
+words forward ranks (1, 5) of 5 reverse ranks (10, 12) of 12 max 1 4
+Forward scores [1, 1, 1, 1, 1] reverse scores [3, 4, 3, 2, 1, 2, 1, 4, 4, 2, 1, 4]
+reciprocal_df forward ranks (1, 5) of 5 reverse ranks (11, 12) of 12 max 1/5 6/5
+pairs forward ranks (1, 5) of 5 reverse ranks (1, 12) of 12 max 0 0
+Remaining four labels over or under pipes ['archedal', 'okain', 'olkeedal', 'otol', 'shedy', 'ykal']
+Which small paragraphs contain one of their groups []
+Any exact word pair of target sector anywhere on the twenty pages []
+Sector 11 predictions ['Scorpio', 'Aries']
+Zodiac complete all []
+Two fixed readings [0, 0] all placements, score and multiplicity [(0, 24)]
+Zodiac final four transcription characters all [(2, 'dchodar', 'Aries'), (2, 'dchodar', 'Taurus'), (2, 'dchodar', 'Cancer'), (2, 'dchodar', 'Virgo'), (3, 'ysaldal', 'Pisces'), (4, 'ytodal', 'Aries'), (4, 'ytodal', 'Taurus'), (4, 'ytodal', 'Gemini'), (4, 'ytodal', 'Leo'), (4, 'ytodal', 'Virgo'), (4, 'ytodal', 'Libra'), (4, 'ytodal', 'Scorpio'), (5, 'toldaiin', 'Aries'), (5, 'toldaiin', 'Taurus'), (5, 'toldaiin', 'Gemini'), (5, 'toldaiin', 'Cancer'), (5, 'toldaiin', 'Leo'), (5, 'toldaiin', 'Virgo'), (5, 'toldaiin', 'Libra'), (5, 'toldaiin', 'Scorpio'), (5, 'toldaiin', 'Sagittarius'), (5, 'toldaiin', 'Pisces'), (6, 'otardy', 'Virgo'), (10, 'ytokar', 'Taurus'), (10, 'ytokar', 'Gemini'), (10, 'ytokar', 'Cancer'), (10, 'ytokar', 'Libra'), (11, 'otolor', 'Taurus'), (12, 'okodar', 'Aries'), (12, 'okodar', 'Taurus'), (12, 'okodar', 'Cancer'), (12, 'okodar', 'Virgo')]
+Two fixed readings [4, 4] all placements, score and multiplicity [(1, 3), (2, 9), (3, 6), (4, 5), (5, 1)]
+
+Exact locations stable across four files and both spacing conventions
+('f67r2', 22) ('f82r', 36)
+('f67r2', 62) ('f77v', 4)
+('f68r1', 25) ('f77r', 5)
