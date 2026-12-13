@@ -1,0 +1,176 @@
+ZL3b-n.txt join uncertain spaces
+   okeodaly panel, ring (0=other), record, position [('f71v', 1, 1, 28), ('f72r1', 1, 1, 10)]
+   otolor panel, ring (0=other), record, position [('f67r2', 0, 62, 1), ('f77v', 0, 4, 1)]
+  Across two wheels in circular text, exactly twice in manuscript: [('sheodaly', 'f70v2', 'f72v2', 1, 3), ('okeolol', 'f70v1', 'f72v2', 2, 1), ('okeodaly', 'f71v', 'f72r1', 1, 1), ('qokeodal', 'f72r2', 'f72v2', 1, 2), ('okeolaiin', 'f72r3', 'f72v3', 1, 3)]
+  Readable labels 271 types 238 distinct sign count -> types {1: 216, 2: 18, 3: 3, 4: 1}
+  Pair f70v1 f71r common labels [] band words shared / union 3 99 Jaccard 0.0303 rank 51 of 66 shared ['daiin', 'oteody', 's']
+  Pair f71v f72r1 common labels [] band words shared / union 14 113 Jaccard 0.1239 rank 1 of 66 shared ['aiin', 'al', 'ar', 'chal', 'cheol', 'cheor', 'dar', 'okaiin', 'okeo', 'okeodaly', 'otaiin', 'otar', 'oteey', 'oteodar']
+  Labels echoed by own bands 13 permutations 967680 mean 10.875 fraction >= observed 0.3011
+   Signs literal individual fits [0, 0, 0, 0, 2, 2, 5, 8, 0, 0] best compatible 2 one example [('leo', 'oky'), ('libra', 'otear')]
+   Latin months literal individual fits [2, 0, 2, 0, 0, 0, 0, 0, 0, 0] best compatible 1 one example [('maius', 'cheol')]
+   Month notes literal individual fits [11, 0, 1, 11, 3, 9, 2, 0, 0, 0] best compatible 3 one example [('mars', 'daim'), ('may', 'dar'), ('jong', 'cheo')]
+   Signs grouped individual fits [1, 0, 0, 0, 2, 7, 12, 11, 0, 0] best compatible 2 one example [('leo', 'Ces'), ('libra', 'Cdary')]
+   Latin months grouped individual fits [1, 0, 0, 0, 0, 0, 0, 0, 0, 0] best compatible 1 one example [('martius', 'Seodaly')]
+   Month notes grouped individual fits [10, 0, 3, 9, 1, 9, 3, 0, 0, 0] best compatible 3 one example [('mars', 'daim'), ('may', 'dar'), ('jong', 'Ceol')]
+  Initial o Z label starts, text tokens, text starts [(210, 274), (362, 807), (28, 33)] positive panels 12 / 12 same-length on same panel 209 / 272 vs expected 125.12
+  After removing ot and ok Z label starts vs running text [(60, 124), (51, 496)]
+  Initial o P label starts, text tokens, text starts [(113, 213), (475, 2066), (24, 210)] positive panels 13 / 15 same-length on same panel 111 / 208 vs expected 48.61
+  After removing ot and ok P label starts vs running text [(42, 142), (228, 1819)]
+  Initial o B label starts, text tokens, text starts [(65, 108), (1239, 5710), (60, 721)] positive panels 11 / 11 same-length on same panel 64 / 102 vs expected 18.31
+  After removing ot and ok B label starts vs running text [(17, 60), (701, 5172)]
+  Initial o f99v label starts, text tokens, text starts [(16, 25), (59, 134), (6, 18)] positive panels 1 / 1 same-length on same panel 16 / 25 vs expected 11.29
+  After removing ot and ok f99v label starts vs running text [(6, 15), (23, 98)]
+  Initial o f77v label starts, text tokens, text starts [(5, 6), (29, 298), (2, 34)] positive panels 1 / 1 same-length on same panel 5 / 6 vs expected 0.69
+  After removing ot and ok f77v label starts vs running text [(1, 2), (24, 293)]
+  Circles zodiac first, last, after first [(28, 33), (13, 33), (334, 774)]
+  Circles elsewhere first, last, after first [(28, 44), (14, 40), (482, 1178)]
+  Single word labels Z largest excess o initial o 187 / 245
+  Single word labels P largest excess o initial o 109 / 205
+  Single word labels B largest excess o initial o 59 / 102
+  Trial dar 276 tokens. In zodiac and two photographs: [('f70v2', 1, 1, 2), ('f71v', 3, 18, 9), ('f72r1', 1, 1, 35), ('f72r1', 1, 1, 38), ('f72r2', 3, 32, 9), ('f73r', 2, 22, 2), ('f77v', 0, 6, 6), ('f77v', 0, 13, 5), ('f77v', 0, 22, 8), ('f77v', 0, 33, 6), ('f77v', 0, 39, 9), ('f77v', 0, 41, 6), ('f99v', 0, 5, 1), ('f99v', 0, 39, 1)]
+  Trial daim 10 tokens. In zodiac and two photographs: [('f70v2', 3, 32, 20)]
+  Trial cheo 38 tokens. In zodiac and two photographs: [('f72r2', 1, 6, 5)]
+  All plain tokens shared, including words within labels ('f70v1', 'f71r') ['daiin', 'oteody', 's']
+  All plain tokens shared, including words within labels ('f71v', 'f72r1') ['aiin', 'al', 'ar', 'chal', 'char', 'cheol', 'cheor', 'dar', 'okaiin', 'okeey', 'okeo', 'okeodaly', 'otaiin', 'otar', 'oteey', 'oteodar']
+  Check the March and June readings f70v2 32 [('otal', 'daly', 'oteoal', 'dalaildy', 'otaiin', 'ar', 'oteey', 'shal', 'o', 'qoteeal', 'ar', 'al', 'otaiin', 'al', 'teodaiin', 'oteeocthey', 'oteeos', 'oteos', 'aiin', 'daim')]
+  Check the March and June readings f72r2 6 [('oteos', 'aiin', 'okeodaiin', 'okeey', 'cheo', 'keodal', 'chol', 'okeol', 'ol{ckhh}y', 'oteeykeey', 'tey', 'okalaiin', 'okalchalchey', 'al', 'o', 'keey', 'daiin', 'otar', 'al', 'chotaiin', 'otchey', 'qoeeeos', '[ckh:?]al', 'chekaiin', 'otaiin', 'chy', 'd', 'r', 'aiin', 'al', 'y', '{chh}o', 'chekaiin', 'okedal', 'qokeodal', 'saiin', 'otois', 'otees')]
+Signs shuffles fitting at least 2 anchors 37368 40320 0.9267857142857143
+Month notes shuffles fitting at least 3 anchors 9480 40320 0.23511904761904762
+ZL3b-n.txt split uncertain spaces
+   okeodaly panel, ring (0=other), record, position [('f71v', 1, 1, 29), ('f72r1', 1, 1, 10)]
+   otolor panel, ring (0=other), record, position [('f67r2', 0, 62, 1), ('f77v', 0, 4, 1)]
+  Across two wheels in circular text, exactly twice in manuscript: [('sheodaly', 'f70v2', 'f72v2', 1, 3), ('okeolol', 'f70v1', 'f72v2', 2, 1), ('okeodaly', 'f71v', 'f72r1', 1, 1), ('qokeodal', 'f72r2', 'f72v2', 1, 2), ('chas', 'f72r2', 'f72v3', 2, 2), ('okeolaiin', 'f72r3', 'f72v3', 1, 3)]
+  Readable labels 271 types 238 distinct sign count -> types {1: 216, 2: 18, 3: 3, 4: 1}
+  Pair f70v1 f71r common labels [] band words shared / union 6 102 Jaccard 0.0588 rank 57 of 66 shared ['al', 'ar', 'daiin', 'oteo', 'oteody', 's']
+  Pair f71v f72r1 common labels [] band words shared / union 14 116 Jaccard 0.1207 rank 9 of 66 shared ['aiin', 'al', 'ar', 'chal', 'cheol', 'cheor', 'dar', 'okaiin', 'okeo', 'okeodaly', 'otaiin', 'otar', 'oteey', 'oteodar']
+  Labels echoed by own bands 14 permutations 967680 mean 13.375 fraction >= observed 0.4813
+   Signs literal individual fits [0, 0, 0, 0, 2, 4, 11, 12, 0, 0] best compatible 2 one example [('leo', 'del'), ('virgo', 'tchol')]
+   Latin months literal individual fits [2, 0, 2, 0, 0, 0, 0, 0, 0, 0] best compatible 1 one example [('maius', 'cheol')]
+   Month notes literal individual fits [12, 0, 1, 14, 3, 11, 2, 0, 0, 0] best compatible 3 one example [('mars', 'daim'), ('may', 'dar'), ('jong', 'cheo')]
+   Signs grouped individual fits [1, 0, 0, 0, 2, 9, 13, 12, 0, 0] best compatible 2 one example [('leo', 'Cdy'), ('libra', 'Cotar')]
+   Latin months grouped individual fits [1, 0, 0, 0, 0, 0, 0, 0, 0, 0] best compatible 1 one example [('martius', 'Seodaly')]
+   Month notes grouped individual fits [10, 0, 3, 10, 1, 9, 3, 0, 0, 0] best compatible 3 one example [('mars', 'daim'), ('may', 'dar'), ('jong', 'Ceol')]
+  Initial o Z label starts, text tokens, text starts [(210, 274), (371, 912), (28, 33)] positive panels 12 / 12 same-length on same panel 210 / 273 vs expected 125.65
+  After removing ot and ok Z label starts vs running text [(60, 124), (60, 601)]
+  Initial o P label starts, text tokens, text starts [(113, 213), (497, 2240), (24, 211)] positive panels 13 / 15 same-length on same panel 111 / 208 vs expected 45.91
+  After removing ot and ok P label starts vs running text [(42, 142), (250, 1993)]
+  Initial o B label starts, text tokens, text starts [(65, 109), (1306, 6140), (60, 721)] positive panels 11 / 11 same-length on same panel 65 / 109 vs expected 19.4
+  After removing ot and ok B label starts vs running text [(17, 61), (761, 5595)]
+  Initial o f99v label starts, text tokens, text starts [(16, 25), (63, 143), (6, 18)] positive panels 1 / 1 same-length on same panel 16 / 25 vs expected 11.36
+  After removing ot and ok f99v label starts vs running text [(6, 15), (26, 106)]
+  Initial o f77v label starts, text tokens, text starts [(5, 6), (30, 313), (2, 34)] positive panels 1 / 1 same-length on same panel 5 / 6 vs expected 0.44
+  After removing ot and ok f77v label starts vs running text [(1, 2), (25, 308)]
+  Circles zodiac first, last, after first [(28, 33), (11, 33), (343, 879)]
+  Circles elsewhere first, last, after first [(28, 44), (14, 41), (496, 1286)]
+  Single word labels Z largest excess o initial o 180 / 235
+  Single word labels P largest excess o initial o 105 / 199
+  Single word labels B largest excess o initial o 58 / 100
+  Trial dar 321 tokens. In zodiac and two photographs: [('f70v2', 1, 1, 2), ('f71v', 2, 12, 8), ('f71v', 3, 18, 9), ('f72r1', 1, 1, 35), ('f72r1', 1, 1, 38), ('f72r2', 3, 32, 11), ('f73r', 2, 22, 2), ('f77v', 0, 6, 6), ('f77v', 0, 13, 5), ('f77v', 0, 22, 8), ('f77v', 0, 33, 6), ('f77v', 0, 39, 9), ('f77v', 0, 41, 6), ('f99v', 0, 5, 1), ('f99v', 0, 39, 1)]
+  Trial daim 11 tokens. In zodiac and two photographs: [('f70v2', 3, 32, 22)]
+  Trial cheo 75 tokens. In zodiac and two photographs: [('f72r2', 1, 6, 6), ('f72r3', 2, 14, 11)]
+  All plain tokens shared, including words within labels ('f70v1', 'f71r') ['al', 'ar', 'daiin', 'otal', 'oteo', 'oteody', 's']
+  All plain tokens shared, including words within labels ('f71v', 'f72r1') ['aiin', 'al', 'ar', 'chal', 'char', 'cheol', 'cheor', 'dar', 'okaiin', 'okeey', 'okeo', 'okeodaly', 'otaiin', 'otar', 'oteey', 'oteodar']
+  Check the March and June readings f70v2 32 [('otal', 'daly', 'oteoal', 'dal', 'aildy', 'otaiin', 'ar', 'oteey', 'shal', 'o', 'qoteeal', 'ar', 'al', 'otaiin', 'al', 'teodaiin', 'oteeo', 'cthey', 'oteeos', 'oteos', 'aiin', 'daim')]
+  Check the March and June readings f72r2 6 [('oteos', 'aiin', 'okeo', 'daiin', 'okeey', 'cheo', 'keodal', 'chol', 'okeol', 'ol{ckhh}y', 'oteeykeey', 'tey', 'okalaiin', 'okalchal', 'chey', 'al', 'o', 'keey', 'daiin', 'otar', 'al', 'chotaiin', 'otchey', 'qoeeeo', 's', '[ckh:?]al', 'chekaiin', 'otaiin', 'chy', 'd', 'r', 'aiin', 'al', 'y', '{chh}o', 'chekaiin', 'okedal', 'qokeodal', 'saiin', 'otois', 'otees')]
+IT2a-n.txt join uncertain spaces
+   okeodaly panel, ring (0=other), record, position [('f71v', 1, 1, 30), ('f72r1', 1, 1, 10)]
+   otolor panel, ring (0=other), record, position [('f67r2', 0, 62, 1), ('f77v', 0, 4, 1)]
+  Across two wheels in circular text, exactly twice in manuscript: [('sheodaly', 'f70v2', 'f72v2', 1, 3), ('okeodaly', 'f71v', 'f72r1', 1, 1), ('qokeodal', 'f72r2', 'f72v2', 1, 2), ('yly', 'f72r2', 'f72v2', 3, 1)]
+  Readable labels 295 types 266 distinct sign count -> types {1: 247, 2: 15, 3: 4}
+  Pair f70v1 f71r common labels [] band words shared / union 5 106 Jaccard 0.0472 rank 52 of 66 shared ['al', 'daiin', 'oteey', 'oteody', 's']
+  Pair f71v f72r1 common labels [] band words shared / union 16 119 Jaccard 0.1345 rank 2 of 66 shared ['aiin', 'al', 'ar', 'chal', 'cheol', 'cheor', 'dar', 'okaiin', 'okeo', 'okeodaly', 'otaiin', 'otam', 'otar', 'oteey', 'oteodar', 'otor']
+  Labels echoed by own bands 16 permutations 967680 mean 13.125 fraction >= observed 0.2265
+   Signs literal individual fits [0, 0, 0, 0, 2, 9, 8, 11, 0, 0] best compatible 2 one example [('leo', 'aly'), ('virgo', 'cthey')]
+   Latin months literal individual fits [2, 0, 2, 0, 0, 0, 0, 0, 0, 0] best compatible 1 one example [('maius', 'cheol')]
+   Month notes literal individual fits [13, 0, 1, 13, 3, 15, 2, 0, 0, 0] best compatible 2 one example [('iollet', 'sheedy'), ('augst', 'okaly')]
+   Signs grouped individual fits [1, 0, 0, 0, 2, 11, 11, 14, 0, 0] best compatible 2 one example [('leo', 'Cdy'), ('libra', 'Cotar')]
+   Latin months grouped individual fits [1, 0, 0, 0, 0, 0, 0, 0, 0, 0] best compatible 1 one example [('martius', 'Seodaly')]
+   Month notes grouped individual fits [12, 0, 3, 11, 1, 9, 2, 0, 0, 0] best compatible 2 one example [('may', 'Cal'), ('septeb', 'Seokey')]
+  Initial o Z label starts, text tokens, text starts [(228, 296), (379, 936), (28, 36)] positive panels 12 / 12 same-length on same panel 228 / 295 vs expected 131.67
+  After removing ot and ok Z label starts vs running text [(72, 140), (64, 621)]
+  Initial o P label starts, text tokens, text starts [(119, 224), (496, 2282), (26, 223)] positive panels 14 / 15 same-length on same panel 117 / 219 vs expected 47.2
+  After removing ot and ok P label starts vs running text [(45, 150), (244, 2030)]
+  Initial o B label starts, text tokens, text starts [(72, 116), (1322, 6227), (64, 743)] positive panels 11 / 11 same-length on same panel 70 / 108 vs expected 17.33
+  After removing ot and ok B label starts vs running text [(21, 65), (769, 5674)]
+  Initial o f99v label starts, text tokens, text starts [(15, 25), (64, 147), (7, 19)] positive panels 1 / 1 same-length on same panel 15 / 25 vs expected 11.7
+  After removing ot and ok f99v label starts vs running text [(5, 15), (24, 107)]
+  Initial o f77v label starts, text tokens, text starts [(7, 8), (31, 325), (2, 37)] positive panels 1 / 1 same-length on same panel 7 / 8 vs expected 0.46
+  After removing ot and ok f77v label starts vs running text [(3, 4), (26, 320)]
+  Circles zodiac first, last, after first [(28, 36), (12, 33), (351, 900)]
+  Circles elsewhere first, last, after first [(21, 35), (9, 34), (315, 1003)]
+  Single word labels Z largest excess o initial o 184 / 241
+  Single word labels P largest excess o initial o 108 / 202
+  Single word labels B largest excess o initial o 62 / 103
+  Trial dar 318 tokens. In zodiac and two photographs: [('f70v2', 1, 1, 2), ('f70v2', 0, 11, 2), ('f70v1', 1, 1, 22), ('f71r', 0, 17, 2), ('f71v', 2, 12, 8), ('f71v', 3, 18, 9), ('f72r1', 1, 1, 35), ('f72r1', 1, 1, 38), ('f72r2', 3, 32, 11), ('f73r', 2, 22, 2), ('f77v', 0, 6, 6), ('f77v', 0, 13, 5), ('f77v', 0, 22, 8), ('f77v', 0, 39, 9), ('f77v', 0, 41, 6), ('f99v', 0, 5, 1)]
+  Trial daim 11 tokens. In zodiac and two photographs: []
+  Trial cheo 65 tokens. In zodiac and two photographs: []
+  All plain tokens shared, including words within labels ('f70v1', 'f71r') ['al', 'ar', 'daiin', 'dar', 'otal', 'oteey', 'oteody', 'otol', 's', 'sal']
+  All plain tokens shared, including words within labels ('f71v', 'f72r1') ['aiin', 'al', 'ar', 'chal', 'char', 'cheol', 'cheor', 'dar', 'okaiin', 'okeey', 'okeo', 'okeodaly', 'otaiin', 'otam', 'otar', 'oteey', 'oteodar', 'otor']
+  Check the March and June readings f70v2 32 [('otal', 'dlay', 'oteoal', 'dal', 'aildy', 'otaiir', 'ar', 'oteey', 'shal', 'o', 'qoteeal', 'ar', 'al', 'otaiin', 'al', 'teodaiin', 'oteeo', 'cthey', 'otchos', 'oteos', 'aiin', 'd?iy')]
+  Check the March and June readings f72r2 6 [('oteos', 'aiin', 'okeo', 'daiin', 'okeey', 'cheokeodal', 'cheol', 'okeol', 'olcthhy', 'oteeykeey', 'tey', 'okalaiin', 'okalchal', 'chey', 'al', 'okeey', 'daiin', 'otar', 'al', 'chtaiin', 'otseey', 'qooeel', 'ckhal', 'chekaiin', 'otaiin', 'chy', 'd', 'r', 'aiin', 'al', 'y', 'sho', 'chekaiin', 'otedo?', 'qokeodal', 'saiin', 'otais', 'otees')]
+IT2a-n.txt split uncertain spaces
+   okeodaly panel, ring (0=other), record, position [('f71v', 1, 1, 30), ('f72r1', 1, 1, 10)]
+   otolor panel, ring (0=other), record, position [('f67r2', 0, 62, 1), ('f77v', 0, 4, 1)]
+  Across two wheels in circular text, exactly twice in manuscript: [('sheodaly', 'f70v2', 'f72v2', 1, 3), ('okeodaly', 'f71v', 'f72r1', 1, 1), ('qokeodal', 'f72r2', 'f72v2', 1, 2), ('yly', 'f72r2', 'f72v2', 3, 1)]
+  Readable labels 295 types 266 distinct sign count -> types {1: 247, 2: 15, 3: 4}
+  Pair f70v1 f71r common labels [] band words shared / union 5 106 Jaccard 0.0472 rank 52 of 66 shared ['al', 'daiin', 'oteey', 'oteody', 's']
+  Pair f71v f72r1 common labels [] band words shared / union 16 119 Jaccard 0.1345 rank 2 of 66 shared ['aiin', 'al', 'ar', 'chal', 'cheol', 'cheor', 'dar', 'okaiin', 'okeo', 'okeodaly', 'otaiin', 'otam', 'otar', 'oteey', 'oteodar', 'otor']
+  Labels echoed by own bands 16 permutations 967680 mean 13.125 fraction >= observed 0.2265
+   Signs literal individual fits [0, 0, 0, 0, 2, 9, 8, 11, 0, 0] best compatible 2 one example [('leo', 'aly'), ('virgo', 'cthey')]
+   Latin months literal individual fits [2, 0, 2, 0, 0, 0, 0, 0, 0, 0] best compatible 1 one example [('maius', 'cheol')]
+   Month notes literal individual fits [13, 0, 1, 13, 3, 15, 2, 0, 0, 0] best compatible 2 one example [('iollet', 'sheedy'), ('augst', 'okaly')]
+   Signs grouped individual fits [1, 0, 0, 0, 2, 11, 11, 14, 0, 0] best compatible 2 one example [('leo', 'Cdy'), ('libra', 'Cotar')]
+   Latin months grouped individual fits [1, 0, 0, 0, 0, 0, 0, 0, 0, 0] best compatible 1 one example [('martius', 'Seodaly')]
+   Month notes grouped individual fits [12, 0, 3, 11, 1, 9, 2, 0, 0, 0] best compatible 2 one example [('may', 'Cal'), ('septeb', 'Seokey')]
+  Initial o Z label starts, text tokens, text starts [(228, 296), (379, 936), (28, 36)] positive panels 12 / 12 same-length on same panel 228 / 295 vs expected 131.67
+  After removing ot and ok Z label starts vs running text [(72, 140), (64, 621)]
+  Initial o P label starts, text tokens, text starts [(119, 224), (496, 2282), (26, 223)] positive panels 14 / 15 same-length on same panel 117 / 219 vs expected 47.2
+  After removing ot and ok P label starts vs running text [(45, 150), (244, 2030)]
+  Initial o B label starts, text tokens, text starts [(72, 116), (1322, 6227), (64, 743)] positive panels 11 / 11 same-length on same panel 70 / 108 vs expected 17.33
+  After removing ot and ok B label starts vs running text [(21, 65), (769, 5674)]
+  Initial o f99v label starts, text tokens, text starts [(15, 25), (64, 147), (7, 19)] positive panels 1 / 1 same-length on same panel 15 / 25 vs expected 11.7
+  After removing ot and ok f99v label starts vs running text [(5, 15), (24, 107)]
+  Initial o f77v label starts, text tokens, text starts [(7, 8), (31, 325), (2, 37)] positive panels 1 / 1 same-length on same panel 7 / 8 vs expected 0.46
+  After removing ot and ok f77v label starts vs running text [(3, 4), (26, 320)]
+  Circles zodiac first, last, after first [(28, 36), (12, 33), (351, 900)]
+  Circles elsewhere first, last, after first [(21, 35), (9, 34), (315, 1003)]
+  Single word labels Z largest excess o initial o 184 / 241
+  Single word labels P largest excess o initial o 108 / 202
+  Single word labels B largest excess o initial o 62 / 103
+  Trial dar 318 tokens. In zodiac and two photographs: [('f70v2', 1, 1, 2), ('f70v2', 0, 11, 2), ('f70v1', 1, 1, 22), ('f71r', 0, 17, 2), ('f71v', 2, 12, 8), ('f71v', 3, 18, 9), ('f72r1', 1, 1, 35), ('f72r1', 1, 1, 38), ('f72r2', 3, 32, 11), ('f73r', 2, 22, 2), ('f77v', 0, 6, 6), ('f77v', 0, 13, 5), ('f77v', 0, 22, 8), ('f77v', 0, 39, 9), ('f77v', 0, 41, 6), ('f99v', 0, 5, 1)]
+  Trial daim 11 tokens. In zodiac and two photographs: []
+  Trial cheo 65 tokens. In zodiac and two photographs: []
+  All plain tokens shared, including words within labels ('f70v1', 'f71r') ['al', 'ar', 'daiin', 'dar', 'otal', 'oteey', 'oteody', 'otol', 's', 'sal']
+  All plain tokens shared, including words within labels ('f71v', 'f72r1') ['aiin', 'al', 'ar', 'chal', 'char', 'cheol', 'cheor', 'dar', 'okaiin', 'okeey', 'okeo', 'okeodaly', 'otaiin', 'otam', 'otar', 'oteey', 'oteodar', 'otor']
+  Check the March and June readings f70v2 32 [('otal', 'dlay', 'oteoal', 'dal', 'aildy', 'otaiir', 'ar', 'oteey', 'shal', 'o', 'qoteeal', 'ar', 'al', 'otaiin', 'al', 'teodaiin', 'oteeo', 'cthey', 'otchos', 'oteos', 'aiin', 'd?iy')]
+  Check the March and June readings f72r2 6 [('oteos', 'aiin', 'okeo', 'daiin', 'okeey', 'cheokeodal', 'cheol', 'okeol', 'olcthhy', 'oteeykeey', 'tey', 'okalaiin', 'okalchal', 'chey', 'al', 'okeey', 'daiin', 'otar', 'al', 'chtaiin', 'otseey', 'qooeel', 'ckhal', 'chekaiin', 'otaiin', 'chy', 'd', 'r', 'aiin', 'al', 'y', 'sho', 'chekaiin', 'otedo?', 'qokeodal', 'saiin', 'otais', 'otees')]
+RF1b-er.txt join uncertain spaces
+   okeodaly panel, ring (0=other), record, position [('f71v', 1, 1, 29), ('f72r1', 1, 1, 10)]
+   otolor panel, ring (0=other), record, position [('f67r2', 0, 62, 1), ('f77v', 0, 4, 1)]
+  Across two wheels in circular text, exactly twice in manuscript: [('sheodaly', 'f70v2', 'f72v2', 1, 3), ('oteosaiin', 'f70v1', 'f72v1', 2, 3), ('okeolol', 'f70v1', 'f72v2', 2, 1), ('okeodaly', 'f71v', 'f72r1', 1, 1), ('qokeodal', 'f72r2', 'f72v2', 1, 2), ('chas', 'f72r2', 'f72v3', 2, 2), ('okeolaiin', 'f72r3', 'f72v3', 1, 3)]
+  Readable labels 297 types 262 distinct sign count -> types {1: 239, 2: 19, 3: 3, 4: 1}
+  Pair f70v1 f71r common labels [] band words shared / union 5 109 Jaccard 0.0459 rank 53 of 66 shared ['ar', 'daiin', 'oteey', 'oteody', 's']
+  Pair f71v f72r1 common labels [] band words shared / union 14 117 Jaccard 0.1197 rank 3 of 66 shared ['aiin', 'al', 'ar', 'chal', 'cheol', 'cheor', 'dar', 'okaiin', 'okeo', 'okeodaly', 'otaiin', 'otar', 'oteey', 'oteodar']
+  Labels echoed by own bands 14 permutations 967680 mean 13.75 fraction >= observed 0.5262
+RF1b-er.txt split uncertain spaces
+   okeodaly panel, ring (0=other), record, position [('f71v', 1, 1, 29), ('f72r1', 1, 1, 10)]
+   otolor panel, ring (0=other), record, position [('f67r2', 0, 62, 1), ('f77v', 0, 4, 1)]
+  Across two wheels in circular text, exactly twice in manuscript: [('sheodaly', 'f70v2', 'f72v2', 1, 3), ('oteosaiin', 'f70v1', 'f72v1', 2, 3), ('okeolol', 'f70v1', 'f72v2', 2, 1), ('okeodaly', 'f71v', 'f72r1', 1, 1), ('qokeodal', 'f72r2', 'f72v2', 1, 2), ('chas', 'f72r2', 'f72v3', 2, 2), ('okeolaiin', 'f72r3', 'f72v3', 1, 3)]
+  Readable labels 297 types 264 distinct sign count -> types {1: 243, 2: 17, 3: 3, 4: 1}
+  Pair f70v1 f71r common labels [] band words shared / union 5 109 Jaccard 0.0459 rank 49 of 66 shared ['ar', 'daiin', 'oteey', 'oteody', 's']
+  Pair f71v f72r1 common labels [] band words shared / union 15 117 Jaccard 0.1282 rank 3 of 66 shared ['aiin', 'al', 'ar', 'chal', 'cheol', 'cheor', 'dar', 'kaiin', 'okaiin', 'okeo', 'okeodaly', 'otaiin', 'otar', 'oteey', 'oteodar']
+  Labels echoed by own bands 14 permutations 967680 mean 13.875 fraction >= observed 0.5395
+RF1b-e.txt join uncertain spaces
+   okeodaly [('f71v', 1, 1, 29)]
+   okeo@152;aly [('f72r1', 1, 1, 10)]
+  Outside zodiac, one d, otherwise plain after folding, seen twice: 304 different shapes 88
+RF1b-e.txt split uncertain spaces
+   okeodaly [('f71v', 1, 1, 29)]
+   okeo@152;aly [('f72r1', 1, 1, 10)]
+  Outside zodiac, one d, otherwise plain after folding, seen twice: 295 different shapes 83
+GC2a-n.txt join uncertain spaces
+   ohco8ae9 [('f71v', 1, 1, 29)]
+   ohco7ae9 [('f72r1', 1, 1, 9)]
+GC2a-n.txt split uncertain spaces
+   ohco8ae9 [('f71v', 1, 1, 32)]
+   ohco7ae9 [('f72r1', 1, 1, 10)]

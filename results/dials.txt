@@ -1,0 +1,25 @@
+
+ZL3b-n.txt
+Fixed dial, eight unsplit signs: 214 slots, 190 plain labels
+Within 30 degrees: 1 of 19 equal-label pairs
+Mean count over 50000 independent rotation trials: 3.9708
+Exploratory offset, only pair with at least three shared labels: f73r f73v
+  okeody: f73r.7 to f73v.6, -45 degrees
+  okeos: f73r.20 to f73v.19, -60 degrees
+  oky: f73r.26 to f73v.25, -60 degrees
+Shifts for three distinct labels fit a 15-degree arc in the original: True
+All independent cyclic rotations: 2092/25600 (8.17%)
+The arc width and follow-up question were chosen after seeing the data.
+
+IT2a-n.txt
+Fixed dial, eight unsplit signs: 214 slots, 210 plain labels
+Within 30 degrees: 2 of 18 equal-label pairs
+Mean count over 50000 independent rotation trials: 3.7859
+Exploratory offset, only pair with at least three shared labels: f73r f73v
+  okeody: f73r.7 to f73v.6, -45 degrees
+  okeody: f73r.7 to f73v.13, +105 degrees
+  okeos: f73r.20 to f73v.19, -60 degrees
+  oky: f73r.26 to f73v.25, -60 degrees
+Shifts for three distinct labels fit a 15-degree arc in the original: True
+All independent cyclic rotations: 2092/25600 (8.17%)
+The arc width and follow-up question were chosen after seeing the data.

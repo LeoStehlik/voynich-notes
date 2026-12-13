@@ -1,0 +1,68 @@
+ZL3b-n.txt split uncertain spaces
+{'otolor': ['f67r2.62 (position 1)', 'f77v.4 (position 1)'], 'shedy qotol': ['f77r.15 (position 2)', 'f77v.6 (position 2)'], 'doldam': ['f99v.31 (position 1)', 'f99v.34 (position 11)']}
+Moon labels 12 pool and pipe labels including figures 116 shared [('f77v', 4, ('otolor',))]
+Astronomical Ls records 76 with bath matches [('f67r2', 62, ('otolor',)), ('f68r1', 23, ('otchdy',)), ('f68r1', 25, ('otol',)), ('f68r1', 28, ('okoldy',))]
+Fraction of equally sized subsets with any match 0.5048
+f88r labels 11 blocks 3 matches [(15, 'okol')]
+f88v labels 5 blocks 2 matches []
+f89r1 labels 5 blocks 2 matches []
+f89r2 labels 10 blocks 3 matches []
+f89v2 labels 7 blocks 2 matches [(5, 'sheol')]
+f99r labels 26 blocks 4 matches []
+f99v labels 17 blocks 3 matches [(31, 'doldam')]
+f100r labels 14 blocks 2 matches []
+f102v2 labels 16 blocks 2 matches []
+f102v1 labels 7 blocks 2 matches []
+Labels 118 blocks 25 observed 3 mean across all assignments 4.917
+All assignments 331776 fraction with at least as many matches 0.877
+ZL3b-n.txt join uncertain spaces
+{'otolor': ['f67r2.62 (position 1)', 'f77v.4 (position 1)'], 'shedy qotol': ['f77r.15 (position 2)', 'f77v.6 (position 2)'], 'doldam': ['f99v.31 (position 1)', 'f99v.34 (position 10)']}
+Moon labels 12 pool and pipe labels including figures 116 shared [('f77v', 4, ('otolor',))]
+Astronomical Ls records 76 with bath matches [('f67r2', 62, ('otolor',)), ('f68r1', 23, ('otchdy',)), ('f68r1', 25, ('otol',)), ('f68r1', 28, ('okoldy',))]
+Fraction of equally sized subsets with any match 0.5048
+f88r labels 12 blocks 3 matches [(15, 'okol')]
+f88v labels 5 blocks 2 matches []
+f89r1 labels 7 blocks 2 matches []
+f89r2 labels 10 blocks 3 matches []
+f89v2 labels 7 blocks 2 matches [(5, 'sheol')]
+f99r labels 28 blocks 4 matches []
+f99v labels 17 blocks 3 matches [(31, 'doldam')]
+f100r labels 14 blocks 2 matches []
+f102v2 labels 16 blocks 2 matches []
+f102v1 labels 7 blocks 2 matches []
+Labels 123 blocks 25 observed 3 mean across all assignments 4.083
+All assignments 331776 fraction with at least as many matches 0.805
+IT2a-n.txt split uncertain spaces
+{'otolor': ['f67r2.62 (position 1)', 'f77v.4 (position 1)'], 'shedy qotol': ['f77r.15 (position 2)', 'f77v.6 (position 2)'], 'doldam': ['f99v.31 (position 1)'], 'dol dam': ['f99v.34 (position 11)']}
+Moon labels 12 pool and pipe labels including figures 116 shared [('f77v', 4, ('otolor',))]
+Astronomical Ls records 76 with bath matches [('f67r2', 62, ('otolor',)), ('f68r1', 25, ('otol',)), ('f68r1', 28, ('okoldy',))]
+Fraction of equally sized subsets with any match 0.4073
+f88r labels 11 blocks 3 matches [(15, 'okol')]
+f88v labels 6 blocks 2 matches []
+f89r1 labels 5 blocks 2 matches []
+f89r2 labels 8 blocks 3 matches []
+f89v2 labels 7 blocks 2 matches [(5, 'sheol')]
+f99r labels 29 blocks 4 matches [(35, 'dor')]
+f99v labels 17 blocks 3 matches []
+f100r labels 16 blocks 2 matches []
+f102v2 labels 16 blocks 2 matches []
+f102v1 labels 8 blocks 2 matches []
+Labels 123 blocks 25 observed 3 mean across all assignments 3.833
+All assignments 331776 fraction with at least as many matches 0.792
+IT2a-n.txt join uncertain spaces
+{'otolor': ['f67r2.62 (position 1)', 'f77v.4 (position 1)'], 'shedy qotol': ['f77r.15 (position 2)', 'f77v.6 (position 2)'], 'doldam': ['f99v.31 (position 1)'], 'dol dam': ['f99v.34 (position 11)']}
+Moon labels 12 pool and pipe labels including figures 116 shared [('f77v', 4, ('otolor',))]
+Astronomical Ls records 76 with bath matches [('f67r2', 62, ('otolor',)), ('f68r1', 25, ('otol',)), ('f68r1', 28, ('okoldy',))]
+Fraction of equally sized subsets with any match 0.4073
+f88r labels 11 blocks 3 matches [(15, 'okol')]
+f88v labels 6 blocks 2 matches []
+f89r1 labels 5 blocks 2 matches []
+f89r2 labels 8 blocks 3 matches []
+f89v2 labels 7 blocks 2 matches [(5, 'sheol')]
+f99r labels 29 blocks 4 matches [(35, 'dor')]
+f99v labels 17 blocks 3 matches []
+f100r labels 16 blocks 2 matches []
+f102v2 labels 16 blocks 2 matches []
+f102v1 labels 8 blocks 2 matches []
+Labels 123 blocks 25 observed 3 mean across all assignments 3.833
+All assignments 331776 fraction with at least as many matches 0.792

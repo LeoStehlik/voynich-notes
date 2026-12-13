@@ -4,7 +4,9 @@ What could a reader have looked up in [Yale, Beinecke MS 408](https://collection
 
 **[Read the illustrated guide](notes/Voynich-If-the-book-could-speak.pdf)** · 28 pages · [Open the research notebook in Wrenlore](https://kb.cuveebits.com/s/general/p/8IkGX32WrY)
 
-The guide follows the two photographs through the book. Page 3 has a prediction you can check with a finger. Turn to pages 8 to 11 to try the jar count. On page 17 try a date from the life of a Japanese monk. On pages 18 to 20 watch a change between editions make a missing word easier to interpret, then try restoring it. Pages 21 to 24 test two astronomical wheels and a tempting key to the zodiac. Page 28 brings together two channels that disappear into the binding. For bookmarks and clickable sources, open the PDF in a reader.
+Start with page 3 for a prediction you can check with a finger. Turn to pages 8 to 11 to try the jar count. Page 17 traces a date from the life of a Japanese monk. On pages 18 to 20 see how a change between editions can reveal a missing word and try restoring it. Pages 21 to 24 test the astronomical wheels and a tempting key to the zodiac. Page 28 brings together two channels that disappear into the binding. For bookmarks and clickable sources, open the PDF in a reader.
+
+One finding is especially easy to inspect. Compare [the front of folio 100](https://collections.library.yale.edu/iiif/2/1006248/140,74,2490,3450/765,/0/default.jpg) with [its reverse](https://collections.library.yale.edu/iiif/2/1006249/590,53,2325,3500/739,/0/default.jpg). Both have three plant rows. The side with two jars has two passages. The side with one has one. The vessels may help a reader group the plants. [An exception](notes/10-jars.md#try-to-break-it) and [a check with the pictures hidden](notes/11-openings.md) show how far to trust that impression.
 
 ## Field notes
 
@@ -21,6 +23,12 @@ The guide follows the two photographs through the book. Page 3 has a prediction 
 11. [Hide the jars and keep the writing](notes/11-openings.md) tests whether the writing can locate those divisions when the illustrations are hidden.
 12. [The words move with the spokes](notes/12-spokes.md) asks how a scribe fits writing into a wheel with unequal spokes.
 13. [Which shoulder did the visitor touch?](notes/13-shoulders.md) compares a Ming variant with an 1897 print and tests whether one could restore a missing word in a known 28-part list.
+
+## Verify the saved runs
+
+From the repository root, `python3 -B scripts/verify.py` runs all 15 text and coordinate studies and compares each complete report with the saved copy. Use `python3 -B scripts/verify.py --with-ink` for all 16 reports if Pillow and NumPy are installed. This check also includes the optional measurement of the ink on folio 69v. Python 3.9 or later is required. The reports were checked on Python 3.9 and 3.10. Different interpreters and JPEG decoders can change formatting or individual pixel counts. A difference is reported for investigation.
+
+The verifier fetches the seven source files into a temporary directory, checks them against SHA-256 digests and removes the temporary copies on exit. To work offline, prepare a directory containing **ZL3b-n.txt**, **IT2a-n.txt**, **RF1b-er.txt**, **RF1b-e.txt**, **GC2a-n.txt**, **T21n1299.xml** and **data.tsv**. The first five are public [IVTFF data files](https://www.voynich.nu/transcr.html). For the two versioned sources see [the exact addresses](scripts/data408.py). Use `python3 -B scripts/verify.py --data DIRECTORY` or add `--image FILE` with the [unaltered Yale crop](https://collections.library.yale.edu/iiif/2/1006199/1010,830,1800,1800/full/0/default.jpg). No network is used in this mode. The calculation checks only the stated models. It cannot verify the historical interpretations or the manual identifications in the scans.
 
 ## Repeat the checks
 
