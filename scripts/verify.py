@@ -98,6 +98,7 @@ def main():
         ("trail", "trail"),
         ("echoes", "echoes"),
         ("order", "order"),
+        ("cues", "cues"),
     ]:
         jobs.append((name, ["--data", "."], text))
     for name in ("handbook", "stanza"):

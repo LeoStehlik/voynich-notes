@@ -1,0 +1,176 @@
+Derived table SHA-256 29845c4f0ebcebe4c20e5b11e7303a09ac0a6b37e32b93e5a094baa9424dabc3
+
+ Feb by-hand/bencao-fu-chu-clean.ivp 5033000a10ec07421702ca2464ac24dfd0c6c047824dbbda64d327299b54826a records 359 after exclusion 358
+  including b1.4.096 total 398
+  主 occurrences 391 present 357/358 (99.72%) zero/one/more 1 329 28
+   first occurrence by quarter 344 13 0 0 unique and early 316 median start when present 0.1562
+  including b1.4.096 total 338
+  主治 occurrences 333 present 318/358 (88.83%) zero/one/more 40 307 11
+   first occurrence by quarter 305 12 1 0 unique and early 295 median start when present 0.1562
+  including b1.4.096 total 362
+  味 occurrences 361 present 356/358 (99.44%) zero/one/more 2 351 5
+   first occurrence by quarter 356 0 0 0 unique and early 351 median start when present 0.0606
+  Exploratory exact string search, learn 179 test 179
+    味 176 175
+    主治 151 144
+    平主治 58 43
+  next sign after first 味 [('苦', 132), ('辛', 93), ('甘', 76), ('咸', 34), ('酸', 20), ('味', 1)]
+  next two [('苦寒', 45), ('苦平', 43), ('甘平', 41), ('辛温', 37), ('辛平', 21), ('辛寒', 18), ('苦微', 16), ('甘寒', 15), ('咸平', 15)]
+  甘平 after first 味 [('1', 6), ('2', 12), ('3', 7), ('4', 7), ('5', 7), ('6', 2)]
+    b1.1.007 cue offsets 2 after first 甘平
+    b1.2.033 cue offsets 2 after first 甘平
+    b2.2.025 cue offsets 1 2 after first 味酸
+
+ Sep bencao/res/bencao-fu-ch-par.ivt 33dd0097590f2b6adeb3fc86cb3ee54c4356cadd0b62479933f95119e3a5d931 records 366 after exclusion 365
+  including b1.4.096 total 401
+  主 occurrences 393 present 365/365 (100.00%) zero/one/more 0 340 25
+   first occurrence by quarter 350 15 0 0 unique and early 325 median start when present 0.1562
+  including b1.4.096 total 310
+  主治 occurrences 310 present 302/365 (82.74%) zero/one/more 63 295 7
+   first occurrence by quarter 292 8 2 0 unique and early 285 median start when present 0.1562
+  including b1.4.096 total 365
+  味 occurrences 364 present 361/365 (98.90%) zero/one/more 4 358 3
+   first occurrence by quarter 361 0 0 0 unique and early 358 median start when present 0.0606
+  Exploratory exact string search, learn 182 test 183
+    味 178 180
+    主治 143 142
+    平主治 53 41
+
+ SPS res/starps-fu-ec-par.ivt 13ea3b3a986b88b4f78b6447497d513710c00848e02ce94599de9a888a768474 records 330 after exclusion 329
+  including f105v.32 total 306
+  daiin occurrences 301 present 165/329 (50.15%) zero/one/more 164 96 69
+   first occurrence by quarter 67 35 37 26 unique and early 25 median start when present 0.3533
+  including f105v.32 total 436
+  daiin|dair|laiin occurrences 428 present 216/329 (65.65%) zero/one/more 113 115 101
+   first occurrence by quarter 97 44 45 30 unique and early 39 median start when present 0.2953
+  including f105v.32 total 671
+  [pf] occurrences 667 present 258/329 (78.42%) zero/one/more 71 81 177
+   first occurrence by quarter 223 32 2 1 unique and early 61 median start when present 0.0000
+  Exploratory exact string search, learn 164 test 165
+    p 35 33
+    pc 31 35
+    opc 33 14
+    opch 33 14
+    opche 21 13
+    edyqot 19 10
+    chedyqo 17 15
+    chedyqot 8 7
+Line source res/starps-fu-ec-lin.ivt 3a385cded5fa21f60422ddf871d8d36f5c159b38907bf4ea5be64541ce20a572
+Held out 105v.32 to end of 105v. Retained lines 1054
+All choices of extra forms. The paper's group uses the first three.
+daiin
+  Maximum intervals (separate optima), any/once/early/once and early 247 200 184 142
+daiin+dair
+  Maximum intervals (separate optima), any/once/early/once and early 283 222 214 160
+daiin+laiin
+  Maximum intervals (separate optima), any/once/early/once and early 302 247 222 170
+daiin+dair+laiin
+  Maximum intervals (separate optima), any/once/early/once and early 338 269 248 184
+daiin+kaiin
+  Maximum intervals (separate optima), any/once/early/once and early 450 298 303 160
+daiin+dair+kaiin
+  Maximum intervals (separate optima), any/once/early/once and early 481 315 325 172
+daiin+laiin+kaiin
+  Maximum intervals (separate optima), any/once/early/once and early 491 323 335 177
+daiin+dair+laiin+kaiin
+  Maximum intervals (separate optima), any/once/early/once and early 522 340 354 187
+daiin+dain
+  Maximum intervals (separate optima), any/once/early/once and early 360 272 267 182
+daiin+dair+dain
+  Maximum intervals (separate optima), any/once/early/once and early 393 290 293 195
+daiin+laiin+dain
+  Maximum intervals (separate optima), any/once/early/once and early 408 306 299 197
+daiin+dair+laiin+dain
+  Maximum intervals (separate optima), any/once/early/once and early 441 324 323 207
+daiin+kaiin+dain
+  Maximum intervals (separate optima), any/once/early/once and early 545 343 373 188
+daiin+dair+kaiin+dain
+  Maximum intervals (separate optima), any/once/early/once and early 573 355 391 193
+daiin+laiin+kaiin+dain
+  Maximum intervals (separate optima), any/once/early/once and early 582 363 400 197
+daiin+dair+laiin+kaiin+dain
+  union occurrences 935 present 293/329 (89.06%) zero/one/more 36 74 219
+   first occurrence by quarter 154 66 55 18 unique and early 23 median start when present 0.2287
+  Maximum intervals (separate optima), any/once/early/once and early 610 375 417 201
+Largest possible count both once and early for one of these sets 207 daiin+dair+laiin+dain
+
+Alternative passage boundaries applied to ZL and IT readings
+All ordinary lines on 23 starred panels through f116r.30.
+ZL3b-n.txt
+Own 283 passages (through f116r.30)
+  Note 22 rerun, including 105v.32. All 1284/2470 (51.98%) middle 382/794 (48.11%)
+  Without 105v.32 282
+  daiin occurrences 308 present 153/282 (54.26%) zero/one/more 129 84 69
+   first occurrence by quarter 57 39 32 25 unique and early 17 median start when present 0.4061
+  daiin|dair|laiin occurrences 430 present 199/282 (70.57%) zero/one/more 83 101 98
+   first occurrence by quarter 87 45 38 29 unique and early 32 median start when present 0.3191
+  [pf] occurrences 674 present 249/282 (88.30%) zero/one/more 33 69 180
+   first occurrence by quarter 219 26 4 0 unique and early 53 median start when present 0.0000
+  Exploratory search by length, first half then second half
+    p 26/141 (18.44%) 34/141 (24.11%)
+    po 27/141 (19.15%) 39/141 (27.66%)
+    opc 29/141 (20.57%) 16/141 (11.35%)
+    opch 29/141 (20.57%) 16/141 (11.35%)
+    chedy 18/141 (12.77%) 10/141 (7.09%)
+    chedyq 15/141 (10.64%) 15/141 (10.64%)
+    chedyqo 15/141 (10.64%) 15/141 (10.64%)
+    chedyqot 8/141 (5.67%) 6/141 (4.26%)
+  boundaries lacking an ordinary line []
+GC starts 318 passages (through f116r.30)
+  Note 22 rerun, including 105v.32. All 1299/2475 (52.48%) middle 309/642 (48.13%)
+  Without 105v.32 317
+  daiin occurrences 308 present 167/317 (52.68%) zero/one/more 150 97 70
+   first occurrence by quarter 65 40 36 26 unique and early 24 median start when present 0.3721
+  daiin|dair|laiin occurrences 430 present 218/317 (68.77%) zero/one/more 99 118 100
+   first occurrence by quarter 98 47 43 30 unique and early 41 median start when present 0.2953
+  [pf] occurrences 674 present 254/317 (80.13%) zero/one/more 63 74 180
+   first occurrence by quarter 219 28 7 0 unique and early 53 median start when present 0.0000
+  boundaries lacking an ordinary line []
+SPS starts 330 passages (through f116r.30)
+  Note 22 rerun, including 105v.32. All 1249/2398 (52.09%) middle 269/573 (46.95%)
+  Without 105v.32 329
+  daiin occurrences 308 present 167/329 (50.76%) zero/one/more 162 95 72
+   first occurrence by quarter 67 37 37 26 unique and early 24 median start when present 0.3533
+  daiin|dair|laiin occurrences 430 present 217/329 (65.96%) zero/one/more 112 116 101
+   first occurrence by quarter 97 46 44 30 unique and early 39 median start when present 0.2905
+  [pf] occurrences 674 present 259/329 (78.72%) zero/one/more 70 81 178
+   first occurrence by quarter 225 30 3 1 unique and early 60 median start when present 0.0000
+IT2a-n.txt
+Own 283 passages (through f116r.30)
+  Note 22 rerun, including 105v.32. All 1909/3663 (52.12%) middle 550/1084 (50.74%)
+  Without 105v.32 282
+  daiin occurrences 295 present 150/282 (53.19%) zero/one/more 132 88 62
+   first occurrence by quarter 54 37 34 25 unique and early 20 median start when present 0.4202
+  daiin|dair|laiin occurrences 415 present 195/282 (69.15%) zero/one/more 87 104 91
+   first occurrence by quarter 81 45 40 29 unique and early 33 median start when present 0.3433
+  [pf] occurrences 676 present 245/282 (86.88%) zero/one/more 37 68 177
+   first occurrence by quarter 216 27 2 0 unique and early 51 median start when present 0.0000
+  Exploratory search by length, first half then second half
+    p 26/141 (18.44%) 32/141 (22.70%)
+    po 29/141 (20.57%) 37/141 (26.24%)
+    opc 30/141 (21.28%) 18/141 (12.77%)
+    opch 30/141 (21.28%) 18/141 (12.77%)
+    chedy 18/141 (12.77%) 7/141 (4.96%)
+    chedyq 16/141 (11.35%) 13/141 (9.22%)
+    chedyqo 16/141 (11.35%) 13/141 (9.22%)
+    chedyqot 8/141 (5.67%) 6/141 (4.26%)
+  boundaries lacking an ordinary line []
+GC starts 318 passages (through f116r.30)
+  Note 22 rerun, including 105v.32. All 1915/3705 (51.69%) middle 396/833 (47.54%)
+  Without 105v.32 317
+  daiin occurrences 295 present 163/317 (51.42%) zero/one/more 154 97 66
+   first occurrence by quarter 63 38 38 24 unique and early 24 median start when present 0.3733
+  daiin|dair|laiin occurrences 415 present 214/317 (67.51%) zero/one/more 103 120 94
+   first occurrence by quarter 91 48 46 29 unique and early 40 median start when present 0.3350
+  [pf] occurrences 676 present 254/317 (80.13%) zero/one/more 63 74 180
+   first occurrence by quarter 218 30 6 0 unique and early 52 median start when present 0.0000
+  boundaries lacking an ordinary line []
+SPS starts 330 passages (through f116r.30)
+  Note 22 rerun, including 105v.32. All 1853/3612 (51.30%) middle 354/736 (48.10%)
+  Without 105v.32 329
+  daiin occurrences 295 present 163/329 (49.54%) zero/one/more 166 95 68
+   first occurrence by quarter 65 35 39 24 unique and early 24 median start when present 0.3733
+  daiin|dair|laiin occurrences 415 present 214/329 (65.05%) zero/one/more 115 119 95
+   first occurrence by quarter 91 46 47 30 unique and early 39 median start when present 0.3317
+  [pf] occurrences 676 present 260/329 (79.03%) zero/one/more 69 82 178
+   first occurrence by quarter 224 32 3 1 unique and early 60 median start when present 0.0000
