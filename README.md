@@ -6,6 +6,7 @@ What could a reader have looked up in [Yale, Beinecke MS 408](https://collection
 
 1. [The blue root and the red moon](notes/01-blue-root.md) follows two photographs, f99v and f77v, into the adjoining pages.
 2. [The two bulls](notes/02-two-bulls.md) asks what an ancient text can leave behind in a later copy. It follows a rare word across the zodiac foldout and tests apparent keys against shuffled signs.
+3. [Could the script record Chinese sounds?](notes/03-sounds.md) tests two historical homophones, a Sanskrit false key and the effect of moving word boundaries.
 
 ## Repeat the checks
 
