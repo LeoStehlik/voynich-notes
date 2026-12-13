@@ -2,7 +2,9 @@
 
 What could a reader have looked up in [Yale, Beinecke MS 408](https://collections.library.yale.edu/catalog/2002046)? These are exploratory tests. No word here has an established translation. Lowercase labels in the notes represent marks in a modern transcription. No pronunciation has been assigned to them. Uppercase codes in the puzzle are invented for a separate experiment.
 
-**[Read the illustrated guide](notes/Voynich-If-the-book-could-speak.pdf)** · 28 pages · [Open the research notebook in Wrenlore](https://kb.cuveebits.com/s/general/p/8IkGX32WrY)
+**[Download the complete research notebook (ZIP, 12.4 MB)](https://github.com/LeoStehlik/voynich-notes/releases/download/v1.0.0/Voynich-research-notebook.zip)** · [Read the 28-page illustrated guide](notes/Voynich-If-the-book-could-speak.pdf) · [Release notes and checksum](https://github.com/LeoStehlik/voynich-notes/releases/tag/v1.0.0)
+
+The ZIP includes all 13 chapters, the guide, the scripts and the saved results. The guide predates this public release. The [Wrenlore copy](https://kb.cuveebits.com/s/general/p/8IkGX32WrY) may require sign-in.
 
 Start with page 3 for a prediction you can check with a finger. Turn to pages 8 to 11 to try the jar count. Page 17 traces a date from the life of a Japanese monk. On pages 18 to 20 see how a change between editions can reveal a missing word and try restoring it. Pages 21 to 24 test the astronomical wheels and a tempting key to the zodiac. Page 28 brings together two channels that disappear into the binding. For bookmarks and clickable sources, open the PDF in a reader.
 
