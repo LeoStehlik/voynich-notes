@@ -1,0 +1,196 @@
+
+Split uncertain spaces False
+Joint captions, distinct forms, frequency spectrum 537 492 [(1, 464), (2, 18), (3, 5), (4, 4), (6, 1)]
+okal/okal/ohae/okal 4 f72r2.9/Lz f72r2.11/Lz f73v.27/Lz f82r.36/Ln
+okaly/okaly/ohae9/okaly 4 f72r2.10/Lz f72r2.18/Lz f72v3.17/Lz f80r.3/Ln
+oky/oky/oh9/oky 4 f72v3.22/Lz f73r.26/Lz f99r.4/Lf f99r.24/Lf
+otaly/otaly/okae9/otaly 6 f70v2.15/Lz f72v3.31/Lz f73r.6/Lz f84r.47/Lt f88r.6/Lf f99v.6/Lf
+otedy/otedy/okc89/otedy 4 f75v.54/Lt f77r.3/Lt f82v.2/Ln f84r.8/Ln
+Starred section, through f116r.30, paragraph breaks from ZL
+Single-file captions and boundaries ZL3b-n.txt 8 forms page ends/total, other ends/total 4 23 5 260 hits f105r.37 f108v.53 f111r.54 f116r.30
+Single-file captions and boundaries IT2a-n.txt 12 forms page ends/total, other ends/total 4 23 4 264 hits f105r.37 f108v.53 f111r.54 f116r.30
+Single-file captions and boundaries GC2a-n.txt 8 forms page ends/total, other ends/total 4 23 2 296 hits f105r.37 f108v.53 f111r.54 f116r.30
+Single-file captions and boundaries RF1b-er.txt 10 forms page ends/total, other ends/total 4 23 0 0 hits f105r.37 f108v.53 f111r.54 f116r.30
+Joint 5 forms page ends/total, other ends/total 4 23 2 260 hits f105r.37 f108v.53 f111r.54 f116r.30
+Joint, using IT paragraph breaks 5 forms page ends/total, other ends/total 4 23 2 264 hits f105r.37 f108v.53 f111r.54 f116r.30
+Keep all of 116r 5 forms page ends/total, other ends/total 3 23 3 262 hits f105r.37 f108v.53 f111r.54
+Omit 116r 5 forms page ends/total, other ends/total 3 22 2 255 hits f105r.37 f108v.53 f111r.54
+No captions on 75v because grouping is debatable 4 forms page ends/total, other ends/total 3 23 2 260 hits f105r.37 f111r.54 f116r.30
+No figure or tube captions 2 forms page ends/total, other ends/total 1 23 0 260 hits f105r.37
+Actual endings. Numbers give positions with this label, other paragraph ends on that page with a top-five form, total other paragraph ends.
+f103r.54 P0 qoty/qoty/4ok9/qoty 0 0 17
+f103v.46 P0 chary/chary/1ay9/chary 0 0 12
+f104r.45 P0 otaiin/otain/okcm/otaiin 0 0 12
+f104v.44 P0 okeey/okeey/ohC9/okeey 0 0 12
+f105r.37 Pc otaly/otaly/okae9/otaly 6 0 9
+f105v.38 P0 okshey/okshey/oW3c9/okshey 0 0 9
+f106r.47 P0 cheokam/cheokam/1cohap/cheokam 0 1 14
+f106v.47 P0 shky/shky/2h9/shky 0 0 14
+f107r.51 P0 otaily/otaily/okaie9/otaily 0 1 13
+f107v.49 P0 qoy/qoy/4o9/qoy 0 0 14
+f108r.50 P0 okam/okam/ohap/okam 1 0 13
+f108v.53 Pr otedy/otedy/okc89/otedy 4 0 6
+f111r.54 P0 okal/okal/ohae/okal 4 0 5
+f111v.51 P0 chckhy/chckhy/1H9/chckhy 0 0 7
+f112r.45 P0 yky/yky/9h9/yky 0 0 10
+f112v.47 P0 ary/ary/aY9/ary 0 0 12
+f113r.51 P0 loary/loary/eoay9/loary 0 0 15
+f113v.49 P0 keedy/keedy/hC79/keedy 0 0 14
+f114r.45 P0 chocthy/chocthy/1oK9/chocthy 0 0 12
+f114v.41 P0 choty/choty/1ok9/choty 0 0 11
+f115r.45 P0 chols/chols/1oes/chols 1 0 12
+f115v.45 P0 cholaiim/cholaiim/1oeaq/cholaiim 0 0 12
+f116r.30 P0 okaly/okaly/ohae9/okaly 4 0 5
+All last-group hits on a line
+f103r.24 oky line
+f103v.35 otaly line
+f105r.37 otaly page
+f106r.33 okaly paragraph
+f106r.45 okal line
+f107r.33 okal paragraph
+f107r.40 okal line
+f108v.53 otedy page
+f111r.54 okal page
+f113v.28 oky line
+f114v.4 oky line
+f116r.30 okaly page
+Selected inset lines and their immediate successors in the surviving text
+f105r.10 Pr sairy.ore.daiindy.ytam next f105r.11 pdaroshedy
+f105r.37 Pc otoiir.chedaiin.otair.otaly next f105v.1 polairy
+f108v.53 Pr olchar.olchedy.lshy.otedy next f111r.1 kcholchdar
+f111r.54 P0 tair.chckhaiin.dair.qokal.otain.okal next f111v.1 koshey
+f114r.34 Pr ytain.olkaiin.ykar.chdar.alkam next f114r.35 pcheos
+f116r.30 P0 saraiin.shey.qokain.chcthy.okar.airollaiin.okaly next f116r.31 pchall[a:o]rar
+Joint caption frequency by position. Page / number of pages, other ends / number of other ends.
+all lines >= 1 6 23 91 1041
+all lines >= 2 4 23 22 1041
+all lines >= 3 4 23 10 1041
+all lines >= 4 4 23 8 1041
+paragraphs >= 1 6 23 29 260
+paragraphs >= 2 4 23 6 260
+paragraphs >= 3 4 23 2 260
+paragraphs >= 4 4 23 2 260
+Paragraph final lines, index 0 0 23 1 260
+Paragraph final lines, index -3 0 23 4 260
+Paragraph final lines, index -2 0 23 2 260
+Paragraph final lines, index -1 4 23 2 260
+ZL paragraph ends, families. Includes the four inset lines.
+ok or ot 9 23 38 260
+ending y 17 23 109 260
+ok or ot ending y 6 23 19 260
+o 9 23 76 260
+ZL comparison sets for the four hits (match initial two of last group)
+f105r.37 otey ot otaly
+f108v.53 otedy
+f111r.54 okal
+f116r.30 okeeylkaiin okaly
+104r and 104v. This extra pattern was noticed while checking the 23 page endings.
+ZL3b-n.txt
+f104r.45 daiin.olcheeo.l.s.aiin.otain.ar.chedy.qokaiin.otaiin.otaiin
+f104v.44 daiin.ycheeochey.okeeey.qokeeey.okeey.okeey
+  same last two groups 2 23 1 260
+  start daiin 2 23 8 260
+  all P0/Pc/Pr 3914
+   first group plus early sequence f99r.43 f104r.45 f104v.44
+   last trio f77v.18 f83r.7 f104r.45 f104v.44 f106v.12 f107r.41 f108r.49
+   both f104r.45 f104v.44
+IT2a-n.txt
+f104r.45 daiin.olcheeo.l.s.aiin.otain.ar.chedy.qokaiin.otaiin.otain
+f104v.44 daiin.ycheeo.chey.okeeey.qokeeey.okeey.okeey
+  same last two groups 1 23 1 264
+  start daiin 2 23 6 264
+  all P0/Pc/Pr 3913
+   first group plus early sequence f99r.43 f104r.45 f104v.44
+   last trio f77v.18 f83r.7 f104r.45 f104v.44 f106v.12 f107r.41 f108r.49 f108v.42
+   both f104r.45 f104v.44
+GC2a-n.txt
+f104r.45 8am.oe1Co.e.s.am.okan.ay.1c8(.4oham.okam.okcm
+f104v.44 8am.9.1Co.1c9.ohccc9.4ohd(.ohC(.ohC9
+  same last two groups 0 23 2 296
+  start 8am 2 23 7 296
+  all P0/Pc/Pr 3914
+   first group plus early sequence f99r.43 f104r.45 f104v.44
+   last trio f22v.8 f50v.3 f83r.7 f104r.45 f104v.44 f106v.12 f107r.41 f108r.49
+   both f104r.45 f104v.44
+RF1b-er.txt
+f104r.45 daiin.olcheeo.l.s.aiin.otain.ar.chedy.qokaiin.otaiin.otaiin
+f104v.44 daiin.y.cheeo.chey.okeeey.qokeeey.okeey.okeey
+  same last two groups 2 23 0 0
+  start daiin 2 23 0 0
+  all P0/Pc/Pr 3914
+   first group plus early sequence f99r.43 f104r.45 f104v.44
+   last trio f77v.18 f83r.7 f104r.45 f104v.44 f106v.12 f107r.41 f108r.49 f108v.42
+   both f104r.45 f104v.44
+All ordinary lines of the entire final gathering. Individual occurrences / those on f108v
+okal 38/2 41/2 44/3 42/2
+okaly 4/0 4/0 4/0 4/0
+oky 9/0 12/0 11/0 11/0
+otaly 1/0 3/0 2/0 2/0
+otedy 56/3 59/5 36/3 57/5
+Choose one paragraph end on each page. Independent choices, uniform within page. Descriptive only.
+all pages with alternatives 23 of 23
+  hit 4 vs 0.714, upper fraction 1139/529200 (0.0021523)
+  total caption positions 20 vs 5.612, upper fraction 46400818110955559/30166086158208000000 (0.0015382)
+omit both noticed pages pages with alternatives 21 of 21
+  hit 2 vs 0.471, upper fraction 103/1512 (0.0681217)
+  total caption positions 10 vs 4.341, upper fraction 19324027628764037/323208065980800000 (0.0597882)
+also omit 116r pages with alternatives 20 of 20
+  hit 1 vs 0.305, upper fraction 5/18 (0.2777778)
+  total caption positions 6 vs 3.507, upper fraction 54840012285953/256514338080000 (0.2137893)
+whole 116r pages with alternatives 23 of 23
+  hit 3 vs 0.673, upper fraction 2917/141120 (0.0206704)
+  total caption positions 16 vs 5.404, upper fraction 137388416024263/11719536192000000 (0.0117230)
+only ends starting o (on pages with final o-initial) pages with alternatives 8 of 9
+  hit 4 vs 2.250, upper fraction 11/128 (0.0859375)
+  total caption positions 19 vs 12.000, upper fraction 35/512 (0.0683594)
+only same two initial letters in ZL pages with alternatives 15 of 23
+  hit 4 vs 2.833, upper fraction 1/6 (0.1666667)
+  total caption positions 20 vs 14.452, upper fraction 239/2016 (0.1185516)
+only same length group in ZL pages with alternatives 19 of 23
+  hit 4 vs 1.667, upper fraction 1/36 (0.0277778)
+  total caption positions 20 vs 10.750, upper fraction 16871/559872 (0.0301337)
+only same last letter in ZL pages with alternatives 22 of 23
+  hit 4 vs 1.100, upper fraction 1/250 (0.0040000)
+  total caption positions 20 vs 8.104, upper fraction 381601/67200000 (0.0056786)
+All centred or right-aligned lines outside the final gathering
+f9r.10 Pc last record chkor 0
+f16r.4 Pc other ychealod 0
+f18r.14 Pc last record kchaiin 0
+f19v.14 Pr last record cthol 0
+f22v.16 Pc last record daldalol 0
+f24r.20 Pc last record chorly 0
+f27r.13 Pc last record o[t:k]chodeey 0
+f28v.6 Pr other chkaiin 0
+f31r.16 Pc last record aiicthy 0
+f39r.16 Pc last record ykdy 0
+f40v.19 Pc last record arody 0
+f42r.6 Pc other [{ih}:ch]ar 0
+f42r.15 Pr other dodaiin 0
+f42r.23 Pr last record kolschees 0
+f48r.8 Pr other damdr 0
+f48r.9 Pc last record okeoam 0
+f58v.22 Pc other shekealy 0
+f82r.19 Pr other lchy 1
+f85r1.19 Pr other lam 0
+f85r1.35 Pc last record otchedy 0
+f86v4.9 Pc last record yy 0
+f86v5.39 Pr last record dy 0
+f90r1.9 Pr last record okam 0
+f94r.9 Pc last record dytchdy 0
+f101v.28 Pc last record cholqkar 0
+Elsewhere. Last P0/Pc/Pr record by panel, using last of those records even if another kind follows
+5 forms page ends/total, other ends/total 0 180 26 2650 hits none
+
+Split uncertain spaces True
+Joint captions, distinct forms, frequency spectrum 522 480 [(1, 453), (2, 19), (3, 3), (4, 4), (6, 1)]
+okal/okal/ohae/okal 4 f72r2.9/Lz f72r2.11/Lz f73v.27/Lz f82r.36/Ln
+okaly/okaly/ohae9/okaly 4 f72r2.10/Lz f72r2.18/Lz f72v3.17/Lz f80r.3/Ln
+oky/oky/oh9/oky 4 f72v3.22/Lz f73r.26/Lz f99r.4/Lf f99r.24/Lf
+otaly/otaly/okae9/otaly 6 f70v2.15/Lz f72v3.31/Lz f73r.6/Lz f84r.47/Lt f88r.6/Lf f99v.6/Lf
+otedy/otedy/okc89/otedy 4 f75v.54/Lt f77r.3/Lt f82v.2/Ln f84r.8/Ln
+Starred section, through f116r.30, paragraph breaks from ZL
+Single-file captions and boundaries ZL3b-n.txt 8 forms page ends/total, other ends/total 4 23 5 260 hits f105r.37 f108v.53 f111r.54 f116r.30
+Single-file captions and boundaries IT2a-n.txt 12 forms page ends/total, other ends/total 4 23 4 264 hits f105r.37 f108v.53 f111r.54 f116r.30
+Single-file captions and boundaries GC2a-n.txt 8 forms page ends/total, other ends/total 4 23 2 296 hits f105r.37 f108v.53 f111r.54 f116r.30
+Single-file captions and boundaries RF1b-er.txt 10 forms page ends/total, other ends/total 4 23 0 0 hits f105r.37 f108v.53 f111r.54 f116r.30
+Joint 5 forms page ends/total, other ends/total 4 23 2 260 hits f105r.37 f108v.53 f111r.54 f116r.30
