@@ -1,0 +1,87 @@
+Sector numbers [1, 3, 5, 6, 7, 8, 11]
+Crescent colours RYRYRYYRRYRY
+Unlike pairs for each possible axis [6, 4, 4, 4, 4, 4]
+Colour folds after sector [1]
+Domicile folds with two singles after sector [7]
+Paired sectors beginning with luminaries [(7, 8), (6, 9), (5, 10), (4, 11), (3, 12), (2, 1)]
+Exaltation placements 0
+Domiciles [(1, 'Capricorn', 'Saturn'), (3, 'Pisces', 'Jupiter'), (5, 'Taurus', 'Venus'), (6, 'Gemini', 'Mercury'), (7, 'Cancer', 'Moon'), (8, 'Leo', 'Sun'), (11, 'Scorpio', 'Mars')]
+Domiciles [(1, 'Aquarius', 'Saturn'), (3, 'Sagittarius', 'Jupiter'), (5, 'Libra', 'Venus'), (6, 'Virgo', 'Mercury'), (7, 'Leo', 'Sun'), (8, 'Cancer', 'Moon'), (11, 'Aries', 'Mars')]
+All sets of seven total / any domicile fit / shares the colour axis / same end as the original
+792 336 64 32
+Whole rotations total / any domicile fit / shares the colour axis / same end as the original
+12 12 2 1
+Keep the five two-line blocks and choose two three-line blocks total / any domicile fit / shares the colour axis / same end as the original
+15 7 2 2
+ZL3b-n.txt join
+Shared distinct paragraph words by axis [1, 1, 1, 2, 2, 0]
+Each pair on the matching axis [[], [], ['aiin'], [], [], []]
+sector / isolated inscription / signs predicted / exact hits
+1 ['dolchsody'] ['Capricorn', 'Aquarius'] []
+3 ['okal'] ['Sagittarius', 'Pisces'] [('Taurus', 'f71v', 18), ('Gemini', 'f72r2', 9), ('Gemini', 'f72r2', 11), ('Gemini', 'f72r2', 22), ('Libra', 'f72v1', 16), ('Sagittarius', 'f73v', 27)]
+5 ['okainag', 'okainam'] ['Taurus', 'Libra'] []
+6 ['opcholdy'] ['Gemini', 'Virgo'] []
+7 ['ofaroeoldan'] ['Cancer', 'Leo'] []
+8 ['ytoaiin'] ['Cancer', 'Leo'] []
+11 ['yfain'] ['Aries', 'Scorpio'] []
+Final letters of readings [['y'], ['l'], ['g', 'm'], ['y'], ['n'], ['n'], ['n']]
+ZL3b-n.txt split
+Shared distinct paragraph words by axis [1, 1, 1, 2, 2, 0]
+Each pair on the matching axis [[], [], ['aiin'], [], [], []]
+sector / isolated inscription / signs predicted / exact hits
+1 ['dolchsody'] ['Capricorn', 'Aquarius'] []
+3 ['okal'] ['Sagittarius', 'Pisces'] [('Taurus', 'f71v', 18), ('Gemini', 'f72r2', 9), ('Gemini', 'f72r2', 11), ('Gemini', 'f72r2', 22), ('Virgo', 'f72v2', 20), ('Libra', 'f72v1', 16), ('Sagittarius', 'f73v', 27)]
+5 ['okainag', 'okainam'] ['Taurus', 'Libra'] []
+6 ['opcholdy'] ['Gemini', 'Virgo'] []
+7 ['ofaroeoldan'] ['Cancer', 'Leo'] []
+8 ['ytoaiin'] ['Cancer', 'Leo'] []
+11 ['yfain'] ['Aries', 'Scorpio'] []
+Final letters of readings [['y'], ['l'], ['g', 'm'], ['y'], ['n'], ['n'], ['n']]
+IT2a-n.txt join
+Shared distinct paragraph words by axis [1, 1, 1, 2, 3, 1]
+Each pair on the matching axis [[], [], ['aiin'], [], [], []]
+sector / isolated inscription / signs predicted / exact hits
+1 ['dylchsody'] ['Capricorn', 'Aquarius'] []
+3 ['okal'] ['Sagittarius', 'Pisces'] [('Taurus', 'f71v', 18), ('Gemini', 'f72r2', 9), ('Gemini', 'f72r2', 11), ('Gemini', 'f72r2', 22), ('Virgo', 'f72v2', 20), ('Sagittarius', 'f73v', 27)]
+5 ['okainam'] ['Taurus', 'Libra'] []
+6 ['opcholdy'] ['Gemini', 'Virgo'] []
+7 ['dfaroeoldan'] ['Cancer', 'Leo'] []
+8 ['ytoaiin'] ['Cancer', 'Leo'] []
+11 ['yfain'] ['Aries', 'Scorpio'] []
+Final letters of readings [['y'], ['l'], ['m'], ['y'], ['n'], ['n'], ['n']]
+IT2a-n.txt split
+Shared distinct paragraph words by axis [1, 1, 1, 2, 3, 1]
+Each pair on the matching axis [[], [], ['aiin'], [], [], []]
+sector / isolated inscription / signs predicted / exact hits
+1 ['dylchsody'] ['Capricorn', 'Aquarius'] []
+3 ['okal'] ['Sagittarius', 'Pisces'] [('Taurus', 'f71v', 18), ('Gemini', 'f72r2', 9), ('Gemini', 'f72r2', 11), ('Gemini', 'f72r2', 22), ('Virgo', 'f72v2', 20), ('Sagittarius', 'f73v', 27)]
+5 ['okainam'] ['Taurus', 'Libra'] []
+6 ['opcholdy'] ['Gemini', 'Virgo'] []
+7 ['dfaroeoldan'] ['Cancer', 'Leo'] []
+8 ['ytoaiin'] ['Cancer', 'Leo'] []
+11 ['yfain'] ['Aries', 'Scorpio'] []
+Final letters of readings [['y'], ['l'], ['m'], ['y'], ['n'], ['n'], ['n']]
+RF1b-er.txt join
+Shared distinct paragraph words by axis [1, 1, 1, 2, 1, 1]
+Each pair on the matching axis [[], [], ['aiin'], [], [], []]
+sector / isolated inscription / signs predicted / exact hits
+1 ['dolchsody'] ['Capricorn', 'Aquarius'] []
+3 ['okal'] ['Sagittarius', 'Pisces'] [('Taurus', 'f71v', 12), ('Taurus', 'f71v', 18), ('Gemini', 'f72r2', 9), ('Gemini', 'f72r2', 11), ('Gemini', 'f72r2', 22), ('Libra', 'f72v1', 16), ('Sagittarius', 'f73v', 1), ('Sagittarius', 'f73v', 27)]
+5 ['okainam'] ['Taurus', 'Libra'] []
+6 ['opcholdy'] ['Gemini', 'Virgo'] []
+7 ['ofaroeoldan'] ['Cancer', 'Leo'] []
+8 ['ytoaiin'] ['Cancer', 'Leo'] []
+11 ['yfain'] ['Aries', 'Scorpio'] []
+Final letters of readings [['y'], ['l'], ['m'], ['y'], ['n'], ['n'], ['n']]
+RF1b-er.txt split
+Shared distinct paragraph words by axis [1, 1, 1, 2, 2, 1]
+Each pair on the matching axis [[], [], ['aiin'], [], [], []]
+sector / isolated inscription / signs predicted / exact hits
+1 ['dolchsody'] ['Capricorn', 'Aquarius'] []
+3 ['okal'] ['Sagittarius', 'Pisces'] [('Taurus', 'f71v', 12), ('Taurus', 'f71v', 18), ('Gemini', 'f72r2', 9), ('Gemini', 'f72r2', 11), ('Gemini', 'f72r2', 22), ('Libra', 'f72v1', 16), ('Sagittarius', 'f73v', 1), ('Sagittarius', 'f73v', 27)]
+5 ['okainam'] ['Taurus', 'Libra'] []
+6 ['opcholdy'] ['Gemini', 'Virgo'] []
+7 ['ofaroeoldan'] ['Cancer', 'Leo'] []
+8 ['ytoaiin'] ['Cancer', 'Leo'] []
+11 ['yfain'] ['Aries', 'Scorpio'] []
+Final letters of readings [['y'], ['l'], ['m'], ['y'], ['n'], ['n'], ['n']]

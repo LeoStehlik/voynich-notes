@@ -11,6 +11,8 @@ What could a reader have looked up in [Yale, Beinecke MS 408](https://collection
 5. [How would someone use this book?](notes/05-reference.md) follows the two photographed pages into possible indexes and other illustrations.
 6. [What if the spaces are misleading?](notes/06-pieces.md) bounds the number of reusable units and compares genuine spellings with recombined strings.
 7. [Where the pen stopped](notes/07-gap.md) tests whether the writing can locate a plant without the picture. It includes a correction for two special transcription markers.
+8. [The day that survived a rewrite](notes/08-nectar.md) follows Ennin from a recorded date into two versions of an astronomical manual and tests whether we can recover known syllables.
+9. [The mirror across the moons](notes/09-mirror.md) checks two possible planetary readings of folio 67r2 against the colours, the spacing and the later zodiac series.
 
 ## Repeat the checks
 
@@ -26,6 +28,8 @@ python3 scripts/sounds.py
 python3 scripts/units.py
 python3 scripts/interruptions.py
 python3 scripts/tag_check.py
+python3 scripts/known_sounds.py
+python3 scripts/sectors.py
 ```
 
 These scripts read [public transcriptions](https://www.voynich.nu/transcr.html) over HTTPS. They also take local inputs as described in each file. A disagreement between transcriptions describes uncertainty about the same marks on one manuscript. The two readings are not independent sets of evidence.
@@ -58,3 +62,12 @@ For each eligible space take the fraction of the line before its midpoint in ten
 Ties for first share the credit equally. The log score is the average base-two logarithm of the normalized weight given to the correct site divided by its uniform weight. The comparison includes several exploratory models and filters. The columns vary both transcription and the set of eligible lines. An exact common subset is provided. In the separate count of q, only sets with both types of opening and both kinds of site can be informative. For each such set the expected value is the number of sites after a gap times the proportion of q forms in that set.
 
 [The markup audit](scripts/tag_check.py) preserves the initial analysis as a fixed baseline, including the archived numeric certificate indexed to its 6,197 sorted forms. For the updated calculation, recognize vertically offset interruptions and remove inline hand tags before tokenization. See the [expanded sample of 6,200 forms](results/tag-check.txt). The proof and key holdout results survive.
+
+
+## A known answer
+
+[known_sounds.py](scripts/known_sounds.py) checks the two mainland calendar rules, the two lists of seven auspicious pairs and the Persian weekday endings. The Japanese print is read by eye using the three linked scans. For the spacing experiment, split the encoded mainland text at the explicit second juan milestone. Preserve every mapped character in order, restart grouping at that boundary, and omit from testing any string that occurred in the first part. There are 7,513 mapped syllables in the first part and 6,729 in the second. Use the same threshold 90 and five-letter cap as in the main Voynich holdout. For the dictionary comparisons allow first-part or all mapped syllables. The latter uses test-set knowledge by design. A correct answer recovers all the original boundaries and introduces no others. No statistical comparison treats the two languages as samples from an identical spelling process.
+
+## The twelve sectors
+
+[sectors.py](scripts/sectors.py) records the colour sequence from Yale image 1006194, counting clockwise from the red crescent immediately above nine. The seven records are the extra L0 inscriptions following blocks of Pb lines, as distinguished in ZL and the aligned files. The phrase “one per ruler” is an experimental assumption. The program tests all 24 orientations, checks their equivalence to the reflection rule for every seven-sector subset and enumerates two alternative comparison sets. The vocabulary and paragraph checks exclude the red outer texts. In the zodiac lookup, the joining of a multiword heading and comparisons with a whole label are explicit choices. This does not test abbreviated forms or every way of referring to planets.

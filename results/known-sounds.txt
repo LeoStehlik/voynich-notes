@@ -1,0 +1,42 @@
+Month 5 day 8. 28-station table, 27-station calculation 張 軫
+Days 15 down to 8, second rule 箕尾心房氐亢角軫
+Literal same month and day agreements out of 360 slots 0
+First and second weekday lists in their own orders [('陽', '軫'), ('陰', '畢'), ('土', '星'), ('火', '尾'), ('水', '柳'), ('木', '鬼'), ('金', '房')] [('陽', '軫'), ('陰', '畢'), ('火', '尾'), ('水', '柳'), ('木', '鬼'), ('金', '房'), ('土', '星')]
+Common Persian tail in the Chinese manual 7 out of 7
+dictionary 9446 853 2140
+source 14319 1415 mapped 14242 1385
+dictionary 9446 853 2140
+source 7547 1123 mapped 7513 1104
+dictionary 9446 853 2140
+source 6772 1042 mapped 6729 1019
+number of syllables 7513 6729 spelling types 510 477 566
+group length 2 training 2314 new 1459 multiple known parses 0
+inferred units also actual in training 225 of 334
+If told exactly 2 units on full groups, sample / parseable / just one / just one and correct 1399 804 794 790
+inferred 334 pass 1371 ambiguous 1062 gold among guesses 829 only guess true 9
+training syllables 510 pass 1403 ambiguous 569 gold among guesses 1372 only guess true 808
+all syllables 566 pass 1459 ambiguous 615 gold among guesses 1459 only guess true 844
+order 0 mean (range) for inferred, training, all [(578.21, 544, 611), (352.24, 319, 386), (397.715, 363, 434)]
+order 1 mean (range) for inferred, training, all [(1231.46, 1207, 1259), (1080.435, 1052, 1109), (1123.905, 1100, 1152)]
+order 2 mean (range) for inferred, training, all [(1355.32, 1341, 1372), (1350.68, 1340, 1362), (1402.305, 1391, 1413)]
+limit, inferred pieces, recovered gold boundary, accepted 24 336 856 1397
+limit, inferred pieces, recovered gold boundary, accepted 40 339 870 1400
+limit, inferred pieces, recovered gold boundary, accepted 60 330 821 1378
+limit, inferred pieces, recovered gold boundary, accepted 120 349 826 1370
+limit, inferred pieces, recovered gold boundary, accepted 190 343 824 1363
+group length 3 training 2242 new 1664 multiple known parses 0
+inferred units also actual in training 367 of 642
+甘露日 units and code point counts ('ꡂꡏ', 'ꡙꡟ', 'ꡔꡞ') [2, 2, 2] only inferred ('ꡂ', 'ꡏꡙꡟ', 'ꡔꡞ') [1, 3, 2]
+group IDs 651 263 188
+If told exactly 3 units on full groups, sample / parseable / just one / just one and correct 1326 1143 971 953
+inferred 642 pass 1481 ambiguous 492 gold among guesses 1408 only guess true 957
+training syllables 510 pass 1570 ambiguous 148 gold among guesses 1563 only guess true 1415
+all syllables 566 pass 1664 ambiguous 162 gold among guesses 1664 only guess true 1502
+order 0 mean (range) for inferred, training, all [(210.945, 184, 234), (127.59, 103, 153), (145.955, 116, 175)]
+order 1 mean (range) for inferred, training, all [(906.56, 876, 941), (906.89, 875, 949), (967.77, 930, 998)]
+order 2 mean (range) for inferred, training, all [(1362.255, 1342, 1380), (1434.92, 1415, 1459), (1520.855, 1504, 1545)]
+limit, inferred pieces, recovered gold boundary, accepted 24 631 1409 1469
+limit, inferred pieces, recovered gold boundary, accepted 40 633 1413 1475
+limit, inferred pieces, recovered gold boundary, accepted 60 638 1410 1473
+limit, inferred pieces, recovered gold boundary, accepted 120 641 1425 1488
+limit, inferred pieces, recovered gold boundary, accepted 190 636 1427 1488
