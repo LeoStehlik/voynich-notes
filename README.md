@@ -4,7 +4,7 @@ What could a reader have looked up in [Yale, Beinecke MS 408](https://collection
 
 **[Download the complete research notebook (ZIP)](https://github.com/LeoStehlik/voynich-notes/releases/download/v1.1.0/Voynich-research-notebook.zip)** · [The little red moon, 14 pages](notes/Voynich-The-little-red-moon.pdf) · [Original illustrated guide, 28 pages](notes/Voynich-If-the-book-could-speak.pdf) · [Release notes and checksums](https://github.com/LeoStehlik/voynich-notes/releases/tag/v1.1.0)
 
-The ZIP includes all 17 chapters, both illustrated guides, 22 Python files, two data tables, two comparison photographs and 20 saved reports. You can read it offline. Repeating the calculations requires the source files described below. The [first edition](https://github.com/LeoStehlik/voynich-notes/releases/tag/v1.0.0) is preserved. Its original guide predates the public release. The [Wrenlore copy](https://kb.cuveebits.com/s/general/p/8IkGX32WrY) may require sign-in.
+The v1.1.0 ZIP includes the first 17 chapters, both illustrated guides, 22 Python files, two data tables, two comparison photographs and 20 saved reports. You can read it offline. Repeating the calculations requires the source files described below. The [first edition](https://github.com/LeoStehlik/voynich-notes/releases/tag/v1.0.0) is preserved. Its original guide predates the public release. The [Wrenlore copy](https://kb.cuveebits.com/s/general/p/8IkGX32WrY) may require sign-in.
 
 ## The little red moon
 
@@ -37,6 +37,8 @@ One finding is especially easy to inspect. Compare [the front of folio 100](http
 15. [Which way does a crescent face?](notes/15-colour.md) compares twelve small portraits with a known diagram of the Moon’s phases.
 16. [Three stars spell a question](notes/16-stars.md) reconstructs the longer label from three shorter ones and counts how easily the trick can work.
 17. [Back to the two photographs, by way of Aries](notes/17-trail.md) finds a candidate match on the ram’s inner circle, then tests all 24 orientations and a disputed letter.
+18. [What do peas and autumn have in common?](notes/18-peas.md) looks at an illustrated health manual and reconsiders the red crescent.
+19. [How would we recognise a question we cannot read?](notes/19-questions.md) sets out the comparisons before the new tests.
 
 ## Verify the saved runs
 
