@@ -6,6 +6,12 @@ What could a reader have looked up in [Yale, Beinecke MS 408](https://collection
 
 The v1.1.0 ZIP includes the first 17 chapters, both illustrated guides, 22 Python files, two data tables, two comparison photographs and 20 saved reports. You can read it offline. Repeating the calculations requires the source files described below. The [first edition](https://github.com/LeoStehlik/voynich-notes/releases/tag/v1.0.0) is preserved. Its original guide predates the public release. The [Wrenlore copy](https://kb.cuveebits.com/s/general/p/8IkGX32WrY) may require sign-in.
 
+## A lesson for two hands
+
+Start with [77v](https://collections.library.yale.edu/iiif/2/1006213/500,115,2200,795/1420,/0/default.jpg). Put one finger at each outer hand and follow both tubes towards the middle. Do the same on [82r](https://collections.library.yale.edu/iiif/2/1006222/31,68,2260,930/1450,/0/default.jpg). The two pictures occupy the same surface of one folded sheet. [What can take a woman's place?](notes/29-hands.md)
+
+Begin with the lesson, then try the experiments. [Find a field in a Chinese text](notes/23-taste.md), look for [a plant among the stars](notes/20-star.md) or test [the last word of a page](notes/27-last.md). Read the [plan](notes/19-questions.md) alongside the findings. Some of the most attractive resemblances were discovered after the planned comparisons.
+
 ## The little red moon
 
 Cover the ends of the inscription under [this red crescent](https://collections.library.yale.edu/iiif/2/1006194/3005,1495,540,540/full/130/default.jpg) two characters at a time. One pair of characters can be removed in the middle as well. Each of the three results is a whole label on [this one field of stars](https://collections.library.yale.edu/iiif/2/1006196/170,180,2540,3380/1280,/0/default.jpg). Try it on pages 7 and 8 of the [illustrated supplement](notes/Voynich-The-little-red-moon.pdf). A fourth star explains why the pattern is easier to produce than it seems.
@@ -48,6 +54,7 @@ One finding is especially easy to inspect. Compare [the front of folio 100](http
 26. [What if the horoscope was a table of contents?](notes/26-index.md) follows an Arabic author's explanation of his contents wheel and asks how many Voynich captions could lead to different passages at the back of the book.
 27. [The very last word](notes/27-last.md) traces the most frequent captions to the ends of pages and compares the two sides of a single leaf.
 28. [A habit that stayed at the back](notes/28-local.md) checks an ending from the starred pages against the rest of the manuscript.
+29. [A lesson for two hands](notes/29-hands.md) reconstructs a possible teaching exercise from the drawings and separates it from the evidence.
 
 ## Verify the saved runs
 
