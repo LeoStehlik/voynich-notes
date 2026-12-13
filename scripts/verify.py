@@ -96,6 +96,7 @@ def main():
         ("crescent", "crescent"),
         ("star_pairs", "star-pairs"),
         ("trail", "trail"),
+        ("echoes", "echoes"),
     ]:
         jobs.append((name, ["--data", "."], text))
     if opts.image or opts.with_ink:

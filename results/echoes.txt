@@ -1,0 +1,179 @@
+Eligible single-group captions Lf Ls Lz Ln Lt Lc
+ZL3b-n.txt 168 67 245 59 37 35
+  bands, category/distinct/top4 tokens ('Lf', 159, 10) ('Ls', 67, 4) ('Lz', 213, 16) ('Ln', 56, 7) ('Lt', 36, 5) ('Lc', 35, 4)
+IT2a-n.txt 169 70 241 58 39 31
+  bands, category/distinct/top4 tokens ('Lf', 160, 9) ('Ls', 70, 4) ('Lz', 214, 14) ('Ln', 55, 7) ('Lt', 38, 5) ('Lc', 31, 4)
+GC2a-n.txt 166 73 250 58 38 33
+  bands, category/distinct/top4 tokens ('Lf', 157, 8) ('Ls', 73, 4) ('Lz', 226, 16) ('Ln', 55, 7) ('Lt', 37, 5) ('Lc', 33, 4)
+RF1b-er.txt 177 74 263 62 41 36
+  bands, category/distinct/top4 tokens ('Lf', 166, 8) ('Ls', 74, 4) ('Lz', 229, 17) ('Ln', 59, 7) ('Lt', 39, 6) ('Lc', 36, 4)
+all files at once 147 64 208 55 35 28
+Pairs of locations, not types. ZL IT GC RF joint
+Lf Ls 3 5 4 5 1
+Lf Lz 40 40 32 36 20
+Lf Ln 9 5 6 7 3
+Lf Lt 5 8 6 8 3
+Lf Lc 3 4 3 5 0
+Ls Lz 1 0 0 1 0
+Ls Ln 1 1 1 1 0
+Ls Lt 3 2 2 2 2
+Ls Lc 0 0 0 0 0
+Lz Ln 21 19 14 19 9
+Lz Lt 10 6 6 11 3
+Lz Lc 1 0 1 2 0
+Ln Lt 6 6 5 5 5
+Ln Lc 1 2 1 1 1
+Lt Lc 0 1 1 1 0
+Joint slots, types, histogram (multiplicity:types) 537 492 [(1, 464), (2, 18), (3, 5), (4, 4), (6, 1)]
+Per role: slots, distinct, maximum multiplicity, largest 4 share
+Lf 147 141 2 0.054
+Ls 64 64 1 0.062
+Lz 208 195 3 0.053
+Ln 55 53 2 0.109
+Lt 35 34 2 0.143
+Lc 28 28 1 0.143
+Complete joint cross-role list. Order ZL/IT/GC/RF.
+darol/darol/8ayoe/darol Ln-f75v.21 Lt-f82r.35
+okaiin/okaiin/oham/okaiin Lt-f83v.35 Lf-f88v.14
+okain/okain/ohan/okain Ln-f82v.41 Lc-f89r2.29
+okal/okal/ohae/okal Lz-f72r2.9 Lz-f72r2.11 Lz-f73v.27 Ln-f82r.36
+okaly/okaly/ohae9/okaly Lz-f72r2.10 Lz-f72r2.18 Lz-f72v3.17 Ln-f80r.3
+okary/okary/ohay9/okary Lz-f72v3.27 Lf-f99r.2 Lf-f99r.11
+okeody/okeody/ohco89/okeody Lf-f102v1.3 Lz-f72v2.15 Lz-f73r.7
+okeoly/okeoly/ohcoe9/okeoly Lz-f70v2.18 Lz-f72v1.5 Lf-f99r.25
+okody/okody/oho79/okody Lf-f102v2.10 Lz-f70v2.12
+okol/okol/ohoe/okol Lf-f101v.10 Ln-f82v.44 Lf-f88r.15
+okolshy/okolshy/ohoe29/okolshy Lz-f70v1.9 Ln-f84r.10
+oky/oky/oh9/oky Lz-f72v3.22 Lz-f73r.26 Lf-f99r.4 Lf-f99r.24
+olky/olky/oeh9/olky Ln-f80r.7 Lf-f99v.30
+ory/ory/oy9/ory Lz-f72r3.18 Ln-f75v.27
+otal/otal/okae/otal Lz-f72r2.23 Lz-f73r.28 Lf-f99v.27
+otalam/otalam/okaeap/otalam Lz-f70v2.25 Lf-f99r.13
+otaly/otaly/okae9/otaly Lz-f70v2.15 Lz-f72v3.31 Lz-f73r.6 Lt-f84r.47 Lf-f88r.6 Lf-f99v.6
+otedy/otedy/okc89/otedy Lt-f75v.54 Lt-f77r.3 Ln-f82v.2 Ln-f84r.8
+otol/otol/okoe/otol Ls-f68r1.25 Lt-f77r.5
+otolor/otolor/okoeoy/otolor Ls-f67r2.62 Lt-f77v.4
+oty/oty/ok9/oty Lz-f70v2.5 Ln-f75v.28
+ykchdy/ykchdy/9h189/ykchdy Lf-f100v.7 Ls-f68r1.29
+>=3 illustrated families 1 otaly/otaly/okae9/otaly
+Shuffle within any
+ focal slots 537 P175 A64 Z208 B90 k 6 chance >=3 kinds conditional on k 0.8116
+ expected number of forms reaching 3+ kinds 4.524
+ expected Lf-Ls Lf-Lz pairs 4.707 15.297
+Shuffle within ZL length
+ focal slots 126 P40 A9 Z47 B30 k 6 chance >=3 kinds conditional on k 0.8188
+ expected number of forms reaching 3+ kinds 4.472
+ expected Lf-Ls Lf-Lz pairs 3.285 16.259
+Shuffle within ZL length + first two
+ focal slots 28 P8 A2 Z9 B9 k 6 chance >=3 kinds conditional on k 0.8831
+ expected number of forms reaching 3+ kinds 3.939
+ expected Lf-Ls Lf-Lz pairs 2.616 14.727
+
+EXPLORATORY. Reusing the 40 row groups in note 05.
+rows, tokens, nonempty 40 144 39
+outside map f102r1.2 f102r2.21 f102r2.22
+all four ('f88r', 1) ('f99v', 1) otaly otoky
+all four ('f88r', 2) ('f101v', 2) okol
+all four ('f89r1', 1) ('f99v', 1) otoldy
+all four cross-panel row comparisons 734 [(0, 731), (1, 2), (2, 1)]
+Panel pairs eligible for two identical types in any allocation [('f88r', 'f99v')]
+ZL only ('f88r', 1) ('f99v', 1) otaly otoky
+ZL only ('f88r', 2) ('f101v', 2) okol
+ZL only ('f88r', 2) ('f102v2', 1) okol
+ZL only ('f89r1', 1) ('f99r', 2) otoldy
+ZL only ('f89r1', 1) ('f99v', 1) otoldy
+ZL only ('f99r', 2) ('f99v', 1) otoldy
+ZL only ('f101v', 2) ('f102v2', 1) okol
+ZL only cross-panel row comparisons 734 [(0, 727), (1, 6), (2, 1)]
+Panel pairs eligible for two identical types in any allocation [('f88r', 'f99v')]
+all panels with an Lf, eligible for two types 15 [('f88r', 'f99v')]
+f88r joint rows ['osal orald oldar otoky otaly', 'oram dary okol sorory', 'ofaldo']
+  joint row sizes [(1, 5), (2, 4), (3, 1)] same row 16/45; cyclic 7/10
+  all map slots row sizes [(1, 5), (2, 5), (3, 2)] same row 21/66; cyclic 9/12
+  ot- only row sizes [(1, 2)] same row 1/1; cyclic 2/2
+f99v joint rows ['otoldy oldy otaly olsy arol otoky', 'oeeesary daiiinc sary saiino otolsar osary', 'okechy otal okeodor olky doldam', 'koleearol']
+  joint row sizes [(1, 6), (2, 6), (3, 5), (4, 1)] same row 40/153; cyclic 8/18
+  all map slots row sizes [(1, 8), (2, 6), (3, 6), (4, 1)] same row 58/210; cyclic 11/21
+  ot- only row sizes [(1, 3), (2, 1), (3, 1)] same row 3/10; cyclic 2/5
+Both on one row on each panel, any joint position 128/1377 9.30%
+Both on one row on each panel, rotate joint sequence 14/45 31.11%
+Both on one row on each panel, rotate with missing slots 11/28 39.29%
+Both on one row on each panel, shuffle ot- slots 3/10 30.00%
+Repeated forms and occupied slots in row map
+okary f99r.2 f99r.11
+okol f88r.15 f101v.10
+oky f99r.4 f99r.24
+otaly f88r.6 f99v.6
+otoky f88r.5 f99v.9
+otoldy f89r1.4 f99v.2
+ZL ot- five-character positions
+f100r.3 1 otear
+f100r.20 3 oteol
+f102v2.8 1 otory
+f88r.5 1 otoky
+f88r.6 1 otaly
+f99v.6 1 otaly
+f99v.9 1 otoky
+Stratum all
+  focal pair only 121412 / 103073256
+  expected pairs under relocation 151765/8589438 0.017669
+Stratum length
+  focal pair only 1064 / 396270
+  expected pairs under relocation 17074121/862264650 0.019801
+Stratum opening
+  focal pair only 156 / 63756
+  expected pairs under relocation 7983/407330 0.019598
+Stratum opening and length
+  focal pair only 4 / 210
+  expected pairs under relocation 2/105 0.019048
+Stratum opening, length, end
+  focal pair only 4 / 30
+  expected pairs under relocation 2/15 0.133333
+All rearrangements of two pairs among seven ot- slots. Other slots carry unique values.
+suffix held False 4 210
+suffix held True 4 30
+
+EXPLORATORY. Follow the complete forms into running, circular and radial text.
+ZL otaly 19 f58r.1.P0 f58r.3.P0 f58v.28.P0 f68v1.7.Ro f70v2.15.Lz f70v1.6.Lz f71v.12.Cc f72v3.31.Lz f73r.1.Lz f73r.6.Lz f78v.12.P0 f80r.51.P0 f82v.31.P0 f84r.47.Lt f88r.6.Lf f94r.6.P0 f99v.6.Lf f103v.35.P0 f105r.37.Pc
+IT otaly 19 f58r.1.P0 f58r.3.P0 f58v.28.P0 f68v1.7.Ro f70v2.15.Lz f71v.12.Cc f72v3.31.Lz f73r.6.Lz f78v.12.P0 f80r.51.P0 f82v.31.P0 f84r.47.Lt f88r.6.Lf f94r.6.P0 f99v.6.Lf f103v.15.P0 f103v.35.P0 f105r.37.Pc f112r.19.P0
+GC okae9 22 f58r.1.P0 f58r.3.P0 f58v.28.P0 f58v.34.P0 f68v1.7.Ro f70v2.15.Lz f70v1.6.Lz f71v.12.Cc f72r2.22.Cc f72v3.31.Lz f73r.1.Lz f73r.6.Lz f78v.12.P0 f80r.51.P0 f82v.31.P0 f84r.47.Lt f88r.6.Lf f94r.6.P0 f99v.6.Lf f103v.15.P0 f103v.35.P0 f105r.37.Pc
+RF otaly 22 f58r.1.P0 f58r.3.P0 f58v.28.P0 f58v.34.P0 f68v1.7.Ro f70v2.15.Lz f70v1.6.Lz f71v.12.Cc f72r2.22.Cc f72v3.31.Lz f73r.1.Lz f73r.6.Lz f78v.12.P0 f80r.51.P0 f82v.31.P0 f84r.47.Lt f88r.6.Lf f94r.6.P0 f99v.6.Lf f103v.15.P0 f103v.35.P0 f105r.37.Pc
+ZL otoky 3 f67r1.9.Ri f88r.5.Lf f99v.9.Lf
+IT otoky 3 f67r1.9.Ri f88r.5.Lf f99v.9.Lf
+GC okoh9 3 f67r1.9.Ri f88r.5.Lf f99v.9.Lf
+RF otoky 3 f67r1.9.Ri f88r.5.Lf f99v.9.Lf
+ZL ykchdy 8 f34r.9.P0 f46v.1.P0 f53r.6.P0 f66r.77.P0 f68r1.29.Ls f89r1.21.P0 f100v.7.Lf f104r.43.P0
+IT ykchdy 8 f34r.9.P0 f46v.1.P0 f53r.6.P0 f66r.77.P0 f68r1.29.Ls f89r1.21.P0 f100v.7.Lf f104r.43.P0
+GC 9h189 6 f34r.9.P0 f53r.6.P0 f66r.77.P0 f68r1.29.Ls f89r1.21.P0 f100v.7.Lf
+RF ykchdy 8 f34r.9.P0 f46v.1.P0 f53r.6.P0 f66r.77.P0 f68r1.29.Ls f89r1.21.P0 f100v.7.Lf f104r.43.P0
+Inspect uncertain matches and membership of whole spokes
+f70v1.6 otaly otyly okae9 otaly
+f72v3.32 otalyyty otoly.yty ohoe9.9k9 okoly.yty
+f73r.1 otaly otoly okae9 otaly
+f67r1.8 otaldy otaldy kae89 otaldy
+f67r1.9 otoky otoky okoh9 otoky
+f68v1.7 otol.ches.otaly otol.chcs.otaly okoe.1cs.okae9 otol.ches.otaly
+f88r.12 otaldy otaldy okae89 otaldy
+f101v.2 otaldy otaldy okae79 otaldy
+f101v.3 otol otal okAe otal
+Compare every Ri and Ro record with all Lf forms. Require the same index from the left.
+whole f67r1.9 1 otoky f88r.5 f99v.9
+part f67v1.14 2 cheody f89r2.19
+part f68v1.7 3 otaly f88r.6 f99v.6
+part f69r.25 3 oky f99r.4 f99r.24
+part f69r.26 1 doly f89r2.2
+part f69r.29 3 aloly f99r.21
+part f69r.40 2 cheody f89r2.19
+whole f69v.16 1 oteol f100r.20
+whole f69v.29 1 okeody f102v1.3
+whole f70r1.15 1 okeody f102v1.3
+Totals [('part', 6), ('records', 142), ('whole', 4)]
+Secondary check dropping the index constraint
+
+Split all uncertain spaces, retain only whole single-group captions
+slots 522 pairs Lf-Ls, Lf-Lz 1 18
+f88r.5 ['f88r.5', 'f99v.9']
+f88r.6 ['f70v2.15', 'f72v3.31', 'f73r.6', 'f84r.47', 'f88r.6', 'f99v.6']
+f99v.6 ['f70v2.15', 'f72v3.31', 'f73r.6', 'f84r.47', 'f88r.6', 'f99v.6']
+f99v.9 ['f88r.5', 'f99v.9']
+f100v.7 ['f100v.7', 'f68r1.29']

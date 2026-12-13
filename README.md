@@ -39,6 +39,8 @@ One finding is especially easy to inspect. Compare [the front of folio 100](http
 17. [Back to the two photographs, by way of Aries](notes/17-trail.md) finds a candidate match on the ram’s inner circle, then tests all 24 orientations and a disputed letter.
 18. [What do peas and autumn have in common?](notes/18-peas.md) looks at an illustrated health manual and reconsiders the red crescent.
 19. [How would we recognise a question we cannot read?](notes/19-questions.md) sets out the comparisons before the new tests.
+20. [A plant and a single star](notes/20-star.md) finds one match that survives in four files and considers the Pleiades and fennel.
+21. [Two rows, two wheels](notes/21-rows.md) follows two complete plant labels from 88r and 99v back to two different sky wheels.
 
 ## Verify the saved runs
 
@@ -69,6 +71,7 @@ python3 scripts/shoulders.py
 python3 scripts/crescent.py
 python3 scripts/star_pairs.py
 python3 scripts/trail.py
+python3 scripts/echoes.py
 ```
 
 These scripts read [public transcriptions](https://www.voynich.nu/transcr.html) over HTTPS. They also take local inputs as described in each file. A disagreement between transcriptions describes uncertainty about the same marks on one manuscript. Several readings of one book share much of their evidence.
@@ -142,3 +145,9 @@ In the control the shape of the four pairs is known. The character version uses 
 Use `python3 -B scripts/moon_colour.py` for the two bundled images or add `--fetch` to retrieve them from the institutions. See [image credits and coordinates](notes/15-colour.md#images-and-repeatable-measurements). For each of the other three programs use `--data DIRECTORY` for offline operation. See [the lookup](results/crescent.txt), [colour measurements](results/moon-colour.txt), [the star search](results/star-pairs.txt) and [the two photographs and zodiac](results/trail.txt). Each report includes the comparisons that weaken the proposed connection.
 
 This release keeps the earlier reports byte for byte. It makes the previous order of floating point additions explicit in `reference_book.py` so that the last decimal places agree across Python versions.
+
+## Peas and autumn
+
+The [questions](notes/19-questions.md) were committed before the comparisons. [echoes.py](scripts/echoes.py) checks whole, clear, single-group captions in six roles. It uses the same four input files and fragment 72 convention as the earlier studies. For a strict echo, require equality within each file at fixed addresses. The four spellings of a caption travel as one tuple in each comparison. This can undercount repeats if one source disagrees. A physical picture, a record and a word remain distinct units.
+
+The [full report](results/echoes.txt) includes exact expectations over placements conditional on the observed vocabulary, shifts that keep caption order, exploratory tests of a second returning form, and every match against radial writing. Lengths and opening letters in these controls use ZL transcription characters. A pair of rows counts at most once for each shared type. For two repeated types placed in a single pool of N slots there are C(N,2) × C(N−2,2) assignments of their two copies each. In different pools multiply the two independent binomial counts. Sum the fractions of assignments giving a shared row on each of two different panels across all pairs of repeated types to obtain the expected number of such double returns. These reference models say nothing about how a scribe chose the words.
