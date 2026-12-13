@@ -2,6 +2,8 @@
 
 *Research notebook 06 · 13 December 2026 · A test without a guessed alphabet*
 
+**Update.** [The markup check in notebook 07](07-gap.md) adds three rare forms to the initial 6,197. On the expanded sample the two-piece bounds are 1,082 to 1,206. The earlier numbers below are preserved so the proof can be reproduced.
+
 A space in the Voynich manuscript could separate syllables, words or groups of several words. Is it possible to give a precise answer to even one version of this question? Here is an experiment based on the letters visible in the two modern readings. The result is a statement about strings. We never have to declare that a Voynich character makes a particular sound.
 
 ## Suppose a group has at most two pieces

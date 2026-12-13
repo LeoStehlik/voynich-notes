@@ -2,6 +2,10 @@
 
 What could a reader have looked up in [Yale, Beinecke MS 408](https://collections.library.yale.edu/catalog/2002046)? These are exploratory tests. No word here has an established translation. Latin letters in code style stand for marks in a modern transcription. They do not assign sounds to the script.
 
+**[Read the illustrated guide](notes/Voynich-If-the-book-could-speak.pdf)** · 20 pages · [Open the research notebook in Wrenlore](https://kb.cuveebits.com/s/general/p/8IkGX32WrY)
+
+The guide follows the two photographs through the book. Page 3 has a prediction you can check with a finger. On page 13 try a date from the life of a Japanese monk. Pages 14 to 16 test the two wheels. Page 20 brings together two channels that disappear into the binding. For bookmarks and clickable sources, open the PDF in a reader.
+
 ## Field notes
 
 1. [The blue root and the red moon](notes/01-blue-root.md) follows two photographs, f99v and f77v, into the adjoining pages.

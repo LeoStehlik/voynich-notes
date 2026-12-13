@@ -2,6 +2,8 @@
 
 *Research notebook 03 · 13 December 2026 · Beinecke MS 408*
 
+**Update.** [The markup check in notebook 07](07-gap.md) adds three rare forms to the initial 6,197. On the expanded sample the two-piece bounds are 1,082 to 1,206. The earlier numbers below are preserved so the proof can be reproduced.
+
 Imagine that the scribe hears a word and writes down its sound. A reader who compared only the shapes of the script with Chinese characters would miss the connection entirely. We have a historical example of just such a problem.
 
 ## The book that actually did this
