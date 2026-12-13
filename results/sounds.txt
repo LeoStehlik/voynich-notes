@@ -1,0 +1,129 @@
+弓 宮 [('27', 'ꡂꡦꡟꡃ', '平')] [('27', 'ꡂꡦꡟꡃ', '平')]
+壁 畢 [('169', 'ꡎꡞ', '入')] [('169', 'ꡎꡞ', '入')]
+危 胃 [('228', 'ꡝꡟꡠ', '平')] [('228', 'ꡝꡟꡠ', '去')]
+Tokens, distinct forms, distinct recurring forms, fraction of types occurring once
+dictionary 9446 853 2140
+source 14319 1415 mapped 14242 1385
+T1299 grouping 1 [14242, 566, 481, 0.15]
+T1299 grouping 2 [7770, 3773, 1150, 0.695]
+T1299 grouping 3 [5884, 3908, 665, 0.83]
+False by record [30156, 6197, 2118, 0.658]
+False identical [10775, 3148, 998, 0.683]
+False clean identical [10767, 3144, 995, 0.684]
+by folio 2095
+True by record [32386, 6146, 2136, 0.652]
+True identical [12955, 3413, 1121, 0.672]
+True clean identical [12947, 3409, 1119, 0.672]
+by folio 2116
+Skt synthetic plain indiv [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+best 10 ((0, 0, 'mīna', 'jskc'), (1, 1, 'meṣa', 'jewc'), (2, 2, 'vṛṣa', 'pvwc'), (3, 3, 'miTuna', 'jgbokc'), (4, 4, 'karkaṭaka', 'hclhcxchc'), (5, 5, 'siṃha', 'mgufc'), (6, 6, 'kanyā', 'hckqr'), (7, 7, 'tulā', 'noir'), (8, 8, 'vṛścika', 'pvtdghc'), (9, 9, 'Danu', 'acko'))
+MZY synthetic plain indiv [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+best 10 ((0, 0, 'ꡝꡦꡟꡂꡦꡟꡃ', 'imkamkb'), (1, 1, 'ꡭꡃꡂꡦꡟꡃ', 'obamkb'), (2, 2, 'ꡃꡞꡓꡂꡦꡟꡃ', 'bjgamkb'), (3, 3, 'ꡭꡞꡏꡂꡦꡟꡃ', 'ojeamkb'), (4, 4, 'ꡯꡨꡭꡂꡦꡟꡃ', 'qnoamkb'), (5, 5, 'ꡮꡜꡞꡒꡜꡞꡂꡦꡟꡃ', 'phjfhjamkb'), (6, 6, 'ꡇꡦꡟꡂꡦꡟꡃ', 'dmkamkb'), (7, 7, 'ꡅꡞꡃꡂꡦꡟꡃ', 'cjbamkb'), (8, 8, 'ꡜꡠꡂꡦꡟꡃ', 'hlamkb'), (9, 9, 'ꡂꡦꡟꡃꡂꡦꡟꡃ', 'amkbamkb'))
+ZL3b-n.txt
+f69v.4-.31 clockwise okeeysar okeody ochoyk ykeey ytory oeesy ytody okody otody oke[a:o]l okeod oteeys oteol ykeydy okeod saral saiir okolar ykeody sarydy otchy okeeydy okey[d:g] okeod okodchy okeody okchey[s:r] oaralys
+counts 28 Counter({'o': 20, 'y': 5, 's': 3})
+repeats [(5, 29, 'okeody', 4), (14, 18, 'okeod', 4), (14, 27, 'okeod', 13), (18, 27, 'okeod', 9)]
+allow 0 changes. 14:19, both pairs 0 0
+5-step hits []
+allow 1 changes. 14:19, both pairs 4 0
+5-step hits [(13, 'oke[a:o]l', 'okeod'), (17, 'ykeydy', 'ykeody')]
+sk 6 ['oteeys', 'okeod', 'ochoyk', 'okeody', 'okodchy', 'okeod']
+sk 5 ['okolar', 'saiir', 'otody', 'okody', 'oaralys', '']
+pr 3 ['oeesy', 'ytory', 'ykeey', 'ochoyk', 'okeody', 'okeeysar']
+6 as good 7326 out of 10000 0.7326
+5 as good 7935 out of 10000 0.7935
+3 as good 9479 out of 10000 0.9479
+f70v2 doubles [(16, 'arar'), (21, 'arar')]
+f71r doubles [(2, 'arar')]
+f72r1 doubles [(1, 'otam otam')]
+f72r3 doubles [(26, 'olol'), (26, 'chedy chedy')]
+f72v1 doubles [(1, 'alal')]
+f73v doubles []
+Skt plain indiv [11, 0, 3, 8, 0, 9, 5, 6, 4, 9]
+best 2 ((3, 3, 'miTuna', 'okedal'), (0, 0, 'mīna', 'otal'))
+>= as good 40320 40320 1.0
+MZY plain indiv [0, 0, 0, 3, 2, 0, 0, 0, 4, 0]
+best 1 ((3, 3, 'ꡭꡞꡏꡂꡦꡟꡃ', 'chokaly'),)
+>= as good 40320 40320 1.0
+SktAlt plain indiv [11, 0, 3, 8, 0, 9, 5, 6, 4, 23]
+best 2 ((3, 3, 'miTuna', 'okedal'), (0, 0, 'mīna', 'otal'))
+>= as good 40320 40320 1.0
+MZYshort plain indiv [6, 0, 1, 6, 2, 0, 1, 1, 2, 9]
+best 3 ((8, 8, 'ꡜꡠ', 'al'), (0, 0, 'ꡝꡦꡟ', 'cho'), (3, 3, 'ꡭꡞꡏ', 'tey'))
+>= as good 38602 40320 0.957390873015873
+Skt grouped indiv [10, 0, 3, 7, 0, 9, 12, 8, 2, 12]
+best 2 ((2, 2, 'vṛṣa', 'Ceor'), (0, 0, 'mīna', 'dair'))
+>= as good 40320 40320 1.0
+MZY grouped indiv [0, 0, 0, 2, 0, 0, 0, 0, 4, 0]
+best 1 ((3, 3, 'ꡭꡞꡏꡂꡦꡟꡃ', 'ofCdamy'),)
+>= as good 40320 40320 1.0
+SktAlt grouped indiv [10, 0, 3, 7, 0, 9, 12, 8, 2, 22]
+best 2 ((2, 2, 'vṛṣa', 'Ceor'), (0, 0, 'mīna', 'dair'))
+>= as good 40320 40320 1.0
+MZYshort grouped indiv [9, 0, 3, 7, 6, 0, 3, 2, 2, 12]
+best 4 ((7, 7, 'ꡅꡞꡃ', 'air'), (6, 6, 'ꡇꡦꡟ', 'dCy'), (4, 4, 'ꡯꡨꡭ', 'Ses'), (0, 0, 'ꡝꡦꡟ', 'tCy'))
+>= as good 30018 40320 0.7444940476190476
+IT2a-n.txt
+f69v.4-.31 clockwise okchysar okeody ochoyk ykeey ytary oeesa ytody okody otody okeol okeod oteeys oteol ykeydy okeod saral saiir okolar ykeody sarydy otchy okchydy okeyd okeod okodchy okeody okcheys oaralys
+counts 28 Counter({'o': 20, 'y': 5, 's': 3})
+repeats [(5, 29, 'okeody', 4), (14, 18, 'okeod', 4), (14, 27, 'okeod', 13), (18, 27, 'okeod', 9)]
+allow 0 changes. 14:19, both pairs 0 0
+5-step hits []
+allow 1 changes. 14:19, both pairs 4 0
+5-step hits [(13, 'okeol', 'okeod'), (17, 'ykeydy', 'ykeody')]
+sk 8 ['otody', 'okody', 'oaralys', 'okcheys', 'okchydy', 'otchy']
+sk 7 ['otody', 'okody', 'oaralys', 'okcheys', 'ykeody', 'okolar']
+pr 4 ['oeesa', 'ytody', 'okody', 'otody', 'okeol', 'okeod']
+8 as good 4331 out of 10000 0.4332
+7 as good 4797 out of 10000 0.4798
+4 as good 8828 out of 10000 0.8828
+f70v2 doubles [(21, 'ar ar')]
+f71r doubles [(2, 'arar')]
+f72r3 doubles [(26, 'olol'), (26, 'chedy chedy')]
+f72v2 doubles [(1, 'olal olal'), (33, 'al al')]
+f72v1 doubles [(1, 'alal')]
+f73v doubles []
+Skt plain indiv [13, 1, 4, 7, 0, 15, 8, 11, 4, 13]
+best 2 ((3, 3, 'miTuna', 'otchey'), (0, 0, 'mīna', 'okey'))
+>= as good 40320 40320 1.0
+MZY plain indiv [1, 0, 0, 2, 2, 0, 0, 0, 9, 0]
+best 1 ((0, 0, 'ꡝꡦꡟꡂꡦꡟꡃ', 'oteatey'),)
+>= as good 40320 40320 1.0
+SktAlt plain indiv [13, 1, 4, 7, 0, 15, 8, 11, 4, 37]
+best 2 ((3, 3, 'miTuna', 'otchey'), (0, 0, 'mīna', 'okey'))
+>= as good 40320 40320 1.0
+MZYshort plain indiv [8, 2, 1, 9, 6, 0, 3, 2, 2, 13]
+best 3 ((1, 1, 'ꡭꡃ', 'al'), (0, 0, 'ꡝꡦꡟ', 'cho'), (3, 3, 'ꡭꡞꡏ', 'air'))
+>= as good 40320 40320 1.0
+Skt grouped indiv [12, 1, 4, 5, 0, 9, 11, 14, 0, 16]
+best 2 ((2, 2, 'vṛṣa', 'Ceor'), (0, 0, 'mīna', 'dair'))
+>= as good 40320 40320 1.0
+MZY grouped indiv [1, 0, 0, 0, 2, 0, 0, 0, 7, 0]
+best 1 ((0, 0, 'ꡝꡦꡟꡂꡦꡟꡃ', 'oteatey'),)
+>= as good 40320 40320 1.0
+SktAlt grouped indiv [12, 1, 4, 5, 0, 9, 11, 14, 0, 34]
+best 2 ((2, 2, 'vṛṣa', 'Ceor'), (0, 0, 'mīna', 'dair'))
+>= as good 40320 40320 1.0
+MZYshort grouped indiv [13, 2, 3, 10, 11, 0, 8, 3, 2, 16]
+best 4 ((1, 1, 'ꡭꡃ', 'al'), (6, 6, 'ꡇꡦꡟ', 'Sey'), (3, 3, 'ꡭꡞꡏ', 'air'), (0, 0, 'ꡝꡦꡟ', 'Tey'))
+>= as good 40164 40320 0.9961309523809524
+RF1b-er.txt
+f69v.4-.31 clockwise okeeysar okeody ochoyk ykeey ytary oeesy ytody okody otody okeol okeod okeeys oteol ykeydy okeod saral saiir okolar ykeody sarydy otchy okeeydy okeyd okead okodchy okeody okcheys oaralys
+counts 28 Counter({'o': 20, 'y': 5, 's': 3})
+repeats [(5, 29, 'okeody', 4), (14, 18, 'okeod', 4)]
+allow 0 changes. 14:19, both pairs 0 0
+5-step hits []
+allow 1 changes. 14:19, both pairs 4 0
+5-step hits [(13, 'okeol', 'okeod'), (17, 'ykeydy', 'ykeody')]
+sk 8 ['otody', 'okody', 'oaralys', 'okcheys', 'okeeydy', 'otchy']
+sk 7 ['otody', 'okody', 'oaralys', 'okcheys', 'ykeody', 'okolar']
+pr 5 ['okcheys', 'okeody', 'okodchy', 'okead', 'okeyd', 'okeeydy']
+8 as good 4080 out of 10000 0.4081
+7 as good 4704 out of 10000 0.4705
+5 as good 6249 out of 10000 0.6249
+f70v2 doubles [(16, 'arar'), (21, 'arar')]
+f71r doubles [(2, 'arar')]
+f72r1 doubles [(1, 'otam otam')]
+f72r3 doubles [(26, 'olol'), (26, 'chedy chedy')]
+f72v1 doubles [(1, 'alal')]
+f73v doubles []
