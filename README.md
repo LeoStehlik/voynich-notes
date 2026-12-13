@@ -10,6 +10,7 @@ What could a reader have looked up in [Yale, Beinecke MS 408](https://collection
 4. [A late copy of an earlier world](notes/04-copy.md) compares calendars, Indian half-signs and older traditions in later witnesses.
 5. [How would someone use this book?](notes/05-reference.md) follows the two photographed pages into possible indexes and other illustrations.
 6. [What if the spaces are misleading?](notes/06-pieces.md) bounds the number of reusable units and compares genuine spellings with recombined strings.
+7. [Where the pen stopped](notes/07-gap.md) tests whether the writing can locate a plant without the picture. It includes a correction for two special transcription markers.
 
 ## Repeat the checks
 
@@ -23,6 +24,8 @@ python3 scripts/calendar_test.py
 python3 scripts/reference_book.py
 python3 scripts/sounds.py
 python3 scripts/units.py
+python3 scripts/interruptions.py
+python3 scripts/tag_check.py
 ```
 
 These scripts read [public transcriptions](https://www.voynich.nu/transcr.html) over HTTPS. They also take local inputs as described in each file. A disagreement between transcriptions describes uncertainty about the same marks on one manuscript. The two readings are not independent sets of evidence.
@@ -45,3 +48,13 @@ Run `python3 scripts/sounds.py` from the repository root. Compare the output wit
 [units.py](scripts/units.py) uses a disjoint-set lower bound and constructs candidate inventories for a two-piece and three-piece model. The [two-piece certificate](results/two-piece-proof.csv) indexes the sorted list of distinct matched forms, using zero-based indices for both words and letters. The verifier checks all possible cuts, including no cut. Use Python without optimization. The results are deterministic for the specified input versions.
 
 For the three-piece search, rank observed substrings of one to five letters by counts over distinct training types, with overlaps. Prefer those seen at least 90 times and every individual letter. Visit the longest training forms first, in alphabetical order within lengths. Minimize new pieces, then inverse-frequency cost of new pieces, number of pieces, maximum length and lexical order. The returned inventory contains only the pieces used. Other thresholds are reported as sensitivity checks. Each shuffled sample preserves the number of records of each length. At column i draw the next letter without replacement from the pool of original strings with the same preceding k letters at the same position. An assertion verifies the first shuffle in each run. Each comparison uses 200 shuffles with seed 69485. Recombined sequences can repeat. The two withheld gatherings are Q13 and Q19 (IVTFF M and S). Q20 (T) is a second diagnostic.
+
+## Predicting the position of an interruption
+
+See [interruptions.py](scripts/interruptions.py) and the [complete output](results/interruptions.txt). On ordinary P0 lines, count both interruption codes, including vertically offset writing. Omit malformed gaps at either end. Set aside each gathering (the IVTFF Q field) and train on the rest. No image, physical measurement or folio identifier enters the scoring rule. The target is a mark in a modern transcription. Lines with a break and lines without one are never classified against one another.
+
+For each eligible space take the fraction of the line before its midpoint in ten equal bins, using the number of EVA letters plus one per space. Count letters in the two adjacent groups, capping lengths at seven. These three measurements define the geometry estimate. The near model adds the last letter on the left and the first on the right. The far model adds the first on the left and the last on the right. For each feature value take (observed interruptions + 1)/(expected interruptions + 1), assuming a uniformly random site on each training line for the expectation. Multiply the ratios and normalize across all possible positions on that line. The scores are relative weights, without a claim of probability calibration.
+
+Ties for first share the credit equally. The log score is the average base-two logarithm of the normalized weight given to the correct site divided by its uniform weight. The comparison includes several exploratory models and filters. The columns vary both transcription and the set of eligible lines. An exact common subset is provided. In the separate count of q, only sets with both types of opening and both kinds of site can be informative. For each such set the expected value is the number of sites after a gap times the proportion of q forms in that set.
+
+[The markup audit](scripts/tag_check.py) preserves the initial analysis as a fixed baseline, including the archived numeric certificate indexed to its 6,197 sorted forms. For the updated calculation, recognize vertically offset interruptions and remove inline hand tags before tokenization. See the [expanded sample of 6,200 forms](results/tag-check.txt). The proof and key holdout results survive.

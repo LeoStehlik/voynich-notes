@@ -1,0 +1,275 @@
+ZL3b-n.txt
+q count / all o or qo after break, one later and elsewhere on those lines [(23, 201), (50, 130), (337, 890)]
+matched by | informative strata / after gap / observed q / expected q / fewer / more
+panel record 106 110 13 45.511 93 13
+panel record previous 39 39 7 18.75 32 7
+h body 87 133 20 58.048 79 8
+h body previous 54 70 17 37.1 44 8
+panel body 24 29 12 15.64 16 8
+panel body previous 13 15 8 9.713 7 6
+Top-choice credit in percent, then information in bits over uniform guessing
+341 records 92 panels 14 quires
+uniform 15.5 0.0
+position 29.33 0.2706
+ink 30.21 0.3012
+lengths 24.95 0.1051
+geometry 34.31 0.4001
+first 27.62 0.2856
+geo_start 46.92 0.6794
+near 46.33 0.7763
+far 37.24 0.3942
+both 48.39 0.7585
+First picture. For each reading, the gaps are numbered after groups 1 through n-1.
+record | actual position | estimated position by geometry and by adjacent letters
+13 3 3 3 okoraiin okol shocthy qokor oloiram
+32 8 6 6 qokeeoy chokol qokeeo dy qokeeol olpchey daiir okeedy okolol
+38 6 5 6 ol cheey qokeol okeol okeol shokol ykey
+39 5 5 5 dar shol okchey ckhey qokololal okeol
+40 6 5 6 or aiin okeody okol odaiin qoky olaldy
+41 5 4 4 qockhol oiin shody qokol aiidal aiidaiim
+42 5 5 5 olsheol olkeol okol or oraloly ykeol okal okaldaly
+Information in bits over uniform guessing by held-out gathering. Size, geometry, near, far.
+A 61 0.1 0.524 0.053
+B 30 0.778 1.285 0.918
+C 19 0.896 1.155 0.876
+D 31 0.673 0.81 0.749
+E 42 0.145 0.413 0.133
+F 26 0.573 1.032 0.61
+G 29 0.662 0.959 0.645
+H 2 0.111 1.136 0.321
+I 4 -0.266 0.551 -0.251
+M 46 -0.212 0.279 -0.26
+N 3 0.243 0.562 -0.168
+O 19 0.799 1.178 0.609
+Q 20 0.956 1.266 1.062
+S 9 0.497 0.938 0.408
+Only the gatherings with the two photographs
+55 records 9 panels 2 quires
+uniform 13.85 0.0
+geometry 18.18 -0.0963
+near 30.91 0.387
+far 20.0 -0.1507
+separate uncertain spaces
+348 records 93 panels 14 quires
+uniform 14.62 0.0
+geometry 34.77 0.4181
+near 46.84 0.8315
+far 34.77 0.4447
+group common EVA sequences
+341 records 92 panels 14 quires
+uniform 15.5 0.0
+geometry 30.5 0.3577
+near 44.87 0.7142
+far 34.6 0.3921
+omit lines containing single EVA letters
+299 records 85 panels 14 quires
+uniform 15.81 0.0
+geometry 34.45 0.364
+near 43.14 0.7178
+far 36.45 0.3661
+at least 7 groups
+263 records 85 panels 14 quires
+uniform 13.73 0.0
+geometry 31.56 0.4425
+near 43.35 0.7692
+far 34.6 0.4312
+only herbal
+276 records 74 panels 10 quires
+uniform 15.81 0.0
+geometry 40.58 0.4824
+near 50.72 0.7981
+far 42.39 0.4927
+IT2a-n.txt
+q count / all o or qo after break, one later and elsewhere on those lines [(26, 211), (55, 138), (388, 1021)]
+matched by | informative strata / after gap / observed q / expected q / fewer / more
+panel record 115 120 17 49.751 98 17
+panel record previous 45 45 10 21.0 35 10
+h body 88 142 22 59.782 77 10
+h body previous 69 87 18 42.813 59 10
+panel body 25 28 12 16.013 16 9
+panel body previous 14 16 8 10.434 8 6
+Top-choice credit in percent, then information in bits over uniform guessing
+505 records 103 panels 14 quires
+uniform 14.18 0.0
+position 32.77 0.3225
+ink 29.8 0.363
+lengths 25.36 0.1063
+geometry 36.83 0.4642
+first 28.89 0.2958
+geo_start 45.35 0.7391
+near 47.33 0.8641
+far 40.0 0.5
+both 48.51 0.8862
+First picture. For each reading, the gaps are numbered after groups 1 through n-1.
+record | actual position | estimated position by geometry and by adjacent letters
+10 6 7 7 sol cheols ockhey qockhy qkoldy s ok oleees oteey dain
+11 5 5 7 okoiin choty qokchol qokeol okoldy qkholdy toly daiin
+12 6 6 6 qokeo qokeol chockhy otol daiin oty otockey da chosaiin
+32 8 7 6 qoteeoy chokol qokeeo dy qokeeol olpchey doiir okeedy okolol
+37 5 4 4 oteol socthey qokol olkeol daiin okoly
+38 5 4 4 olcheey qokeol okeol okeol shokol ykey
+39 5 5 5 dor shol okchey ckhey qokololal okeol
+40 6 5 6 or aiin okeody okol odaiin qoky olaldy
+41 5 6 6 qockhol aiin shody qokol aiidal aii daiim
+42 5 5 5 olsheol olkeol okol or oraloly ykeol okal okoldaly
+Information in bits over uniform guessing by held-out gathering. Size, geometry, near, far.
+A 81 0.071 0.44 0.065
+B 41 0.902 1.366 1.055
+C 27 1.076 1.352 1.137
+D 45 0.906 1.198 1.031
+E 54 0.278 0.576 0.323
+F 53 0.614 1.017 0.624
+G 57 0.63 1.078 0.666
+H 10 -0.084 0.438 0.118
+I 4 -0.001 0.856 0.101
+M 42 -0.258 0.343 -0.219
+N 4 -0.004 0.017 -0.225
+O 47 0.414 0.783 0.332
+Q 23 1.182 1.626 1.183
+S 17 0.203 0.668 0.241
+Only the gatherings with the two photographs
+59 records 9 panels 2 quires
+uniform 12.92 0.0
+geometry 11.86 -0.1254
+near 22.03 0.4365
+far 16.95 -0.0867
+separate uncertain spaces
+505 records 103 panels 14 quires
+uniform 14.18 0.0
+geometry 36.83 0.4642
+near 47.33 0.8641
+far 40.0 0.5
+group common EVA sequences
+505 records 103 panels 14 quires
+uniform 14.18 0.0
+geometry 35.64 0.4297
+near 46.53 0.8152
+far 36.24 0.5007
+omit lines containing single EVA letters
+402 records 97 panels 14 quires
+uniform 14.67 0.0
+geometry 36.07 0.3895
+near 46.52 0.7764
+far 38.81 0.4381
+at least 7 groups
+434 records 98 panels 14 quires
+uniform 13.0 0.0
+geometry 33.18 0.4503
+near 44.7 0.8447
+far 37.33 0.4887
+only herbal
+419 records 83 panels 10 quires
+uniform 14.53 0.0
+geometry 42.96 0.5654
+near 53.22 0.9402
+far 43.2 0.6005
+RF1b-er.txt
+q count / all o or qo after break, one later and elsewhere on those lines [(23, 203), (53, 133), (352, 920)]
+matched by | informative strata / after gap / observed q / expected q / fewer / more
+panel record 108 112 14 46.417 94 14
+panel record previous 42 42 6 19.75 36 6
+h body 88 134 21 57.9 79 9
+h body previous 56 75 16 38.33 48 8
+panel body 25 29 12 15.569 16 9
+panel body previous 14 16 8 10.215 8 6
+Top-choice credit in percent, then information in bits over uniform guessing
+500 records 104 panels 14 quires
+uniform 14.77 0.0
+position 31.6 0.3338
+ink 29.4 0.3682
+lengths 24.22 0.0985
+geometry 36.8 0.4629
+first 29.24 0.2898
+geo_start 46.6 0.746
+near 45.8 0.8614
+far 39.4 0.4848
+both 49.4 0.868
+First picture. For each reading, the gaps are numbered after groups 1 through n-1.
+record | actual position | estimated position by geometry and by adjacent letters
+10 6 7 7 sol cheols ockhey qockhhy qkoldy s ok oleees oteey dain
+11 5 5 7 okoiin choty qokchol qokeol okoldy qkhaldy taly daiin
+12 6 6 6 qokeo qokeol chockhy otol daiin oty otockey da chosaiin
+13 3 3 4 okaraiin okol shocthy qokor oloiram
+32 8 6 6 qoteeoy chokol qokeeo dy qokeeol olpchey daiir okeedy okolol
+37 5 4 4 cpeol socfhey qokol olkeol daiin okaly
+38 6 5 5 ol cheey qokeol okeol okeol shokol ykey
+39 5 5 5 dar shol akchey ckhey qokololal okeol
+40 6 5 6 or aiin okeody okol odaiin qoky olaldy
+41 5 4 4 qockhol aiin shody qokol aiidal aiidaiim
+42 6 6 6 ol sheol olkeol okol or oraloly ykeol okal okoldaly
+Information in bits over uniform guessing by held-out gathering. Size, geometry, near, far.
+A 83 0.071 0.47 0.066
+B 41 0.793 1.31 0.859
+C 30 1.08 1.169 1.125
+D 45 0.887 1.186 0.957
+E 54 0.115 0.453 0.103
+F 51 0.624 1.043 0.661
+G 57 0.703 1.135 0.759
+H 11 -0.095 0.596 0.086
+I 4 -0.139 0.82 -0.098
+M 51 -0.185 0.284 -0.146
+N 4 0.048 0.399 -0.178
+O 30 0.581 1.0 0.458
+Q 24 1.137 1.53 1.174
+S 15 0.58 0.971 0.537
+Only the gatherings with the two photographs
+66 records 11 panels 2 quires
+uniform 13.49 0.0
+geometry 15.15 -0.011
+near 22.73 0.4401
+far 16.67 0.0091
+separate uncertain spaces
+501 records 104 panels 14 quires
+uniform 14.57 0.0
+geometry 35.13 0.466
+near 46.91 0.8685
+far 38.32 0.4879
+group common EVA sequences
+500 records 104 panels 14 quires
+uniform 14.77 0.0
+geometry 35.6 0.4192
+near 46.4 0.7922
+far 34.4 0.4728
+omit lines containing single EVA letters
+412 records 97 panels 14 quires
+uniform 15.25 0.0
+geometry 33.74 0.4162
+near 46.6 0.8029
+far 36.17 0.4423
+at least 7 groups
+412 records 96 panels 14 quires
+uniform 13.36 0.0
+geometry 32.28 0.4943
+near 44.66 0.8636
+far 38.11 0.5098
+only herbal
+422 records 84 panels 10 quires
+uniform 14.96 0.0
+geometry 41.94 0.5337
+near 50.95 0.8978
+far 43.36 0.5598
+Exactly agreed lines in three readings
+120 records 51 panels 13 quires
+uniform 15.26 0.0
+position 31.67 0.236
+ink 27.08 0.3021
+lengths 31.67 0.1403
+geometry 40.83 0.446
+first 27.6 0.1927
+geo_start 45.83 0.6442
+near 46.67 0.7325
+far 35.0 0.4243
+both 47.5 0.7214
+Examples from first reading with entire quire removed
+f7v 8 qoteeeo r chocheeody qotchey tey okchor daiin truth 5
+geometry 0.005 0.0821 0.0599 0.2056 0.4396 0.2078
+near 0.0009 0.0271 0.0398 0.0377 0.7588 0.1357
+f75r 13 pchedy keedy qokedy qokedy qokedy qokedy qokain olshedy truth 3
+geometry 0.0092 0.0191 0.0925 0.1031 0.2847 0.286 0.2053
+near 0.0014 0.0155 0.0752 0.0838 0.2315 0.2325 0.3601
+f82r 1 qosheedy qokeol daiin shckhy okeeor cheey daiin shey truth 4
+geometry 0.0143 0.0242 0.1283 0.1283 0.3426 0.3263 0.036
+near 0.0074 0.0263 0.1324 0.2046 0.0943 0.4978 0.0372
+f99v 38 ol cheey qokeol okeol okeol shokol ykey truth 6
+geometry 0.0464 0.0492 0.1474 0.1978 0.352 0.2071
+near 0.0192 0.0175 0.1199 0.1609 0.2916 0.3909

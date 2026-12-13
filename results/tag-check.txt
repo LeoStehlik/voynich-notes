@@ -1,0 +1,27 @@
+ZL3b-n.txt uneven interruptions 6 inline metadata 2
+IT2a-n.txt uneven interruptions 0 inline metadata 2
+Previously excluded forms in matching records ['oltchedy', 'ykeedl', 'ysair']
+Old certificate tested on expanded forms 1082
+join agreed 6200 1081 1206
+join aligned 4604 886 988
+join identical 3151 692 776
+join repeated 2118 311 334
+split agreed 6147 1050 1166
+split aligned 5011 916 1007
+split identical 3414 712 794
+split repeated 2136 306 335
+Three pieces, maximum length 14 inventory 483
+Three pieces, maximum length 5 inventory 478
+held out quire codes MS
+train 5497 test 703 pieces 455 pass 657 ambiguous 608
+threshold, pieces, accepted, ambiguous 24 622 682 663
+threshold, pieces, accepted, ambiguous 40 495 675 640
+threshold, pieces, accepted, ambiguous 60 468 671 630
+threshold, pieces, accepted, ambiguous 120 454 663 609
+threshold, pieces, accepted, ambiguous 190 454 667 607
+split options olkeedal [('ol', 'kee', 'dal'), ('olk', 'ee', 'dal'), ('olk', 'eed', 'al'), ('olkee', 'dal'), ('olkee', 'd', 'al'), ('olkee', 'da', 'l')]
+split options doldam [('d', 'ol', 'dam'), ('d', 'old', 'am'), ('do', 'l', 'dam'), ('do', 'ld', 'am'), ('do', 'lda', 'm')]
+0 average 189.645 range 167 213 of novel n 693.66 covered 0.26 originals row 0.9338
+1 average 635.15 range 621 651 of novel n 511.51 covered 0.8719 originals row 0.9231
+2 average 656.075 range 647 664 of novel n 342.43 covered 0.9158 originals row 0.9278
+3 average 656.61 range 651 662 of novel n 152.65 covered 0.9391 originals row 0.941
