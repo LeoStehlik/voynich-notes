@@ -1,0 +1,89 @@
+Tang table T1299, 0388a22 to 0388b23. Rows, columns 30 12
+First month 虛危室壁奎婁胃昴畢觜參井鬼柳星張翼軫角亢氐房心尾箕斗牛女虛危
+Overlap of distinct labels between two halves [2]
+Shared labels per month pair [28]
+Distinct labels for days 2 and 17 in month one 危 翼
+ZL3b-n.txt
+Unordered paired halves, base and one edit in two alphabets
+f70v1 f71r 15 15 0 0 0 []
+f70v1 f71v 15 13 1 1 1 [('otalaiin', 'otalaiin')]
+f70v1 f72r1 15 14 0 1 1 [('okalal', 'okalam')]
+f71r f71v 15 13 0 0 0 []
+f71r f72r1 15 14 0 0 0 []
+f71v f72r1 13 14 0 0 1 []
+Readable and distinct in each sign [('Pisces', 27, 27), ('Aries', 30, 30), ('Taurus', 27, 27), ('Gemini', 28, 26), ('Cancer', 25, 25), ('Leo', 26, 25), ('Virgo', 25, 25), ('Libra', 27, 27), ('Scorpio', 28, 27), ('Sagittarius', 28, 26)]
+Pairs of signs. exact min/median/max (0, 2, 'Aries', 'Gemini') 1 (4, 10, 'Gemini', 'Leo')
+maximum allowing all unknown and missing slots to help (1, 11, 'Cancer', 'Virgo')
+Crossing sequence
+[('Pisces', 'Aries', ['otaldar', 'otaly']), ('Aries', 'Taurus', ['otalaiin']), ('Taurus', 'Gemini', ['okeeyary', 'otaraldy']), ('Gemini', 'Cancer', ['okalar']), ('Cancer', 'Leo', []), ('Leo', 'Virgo', ['oeedy']), ('Virgo', 'Libra', []), ('Libra', 'Scorpio', ['okeey']), ('Scorpio', 'Sagittarius', ['okeody', 'okeos', 'oky', 'otedy'])]
+Reading coverage out of 30 per sign [('Pisces', 30, 27), ('Aries', 30, 30), ('Taurus', 30, 27), ('Gemini', 29, 28), ('Cancer', 30, 25), ('Leo', 30, 26), ('Virgo', 30, 25), ('Libra', 30, 27), ('Scorpio', 30, 28), ('Sagittarius', 30, 28)]
+Real Chinese columns at same missing slots, first ten months, min/median/max 19 23 27
+Worst possible lower bound for any two 28-name columns 18
+slots [30, 15, 15, 15, 15, 29, 30, 30, 30, 30, 30, 30]
+caption
+0 1 0 30 0.0 unique [] other sides {}
+0 2 1 27 0.037 unique ['otalaiin'] other sides {'otalaiin': []}
+0 3 0 29 0.0 unique [] other sides {}
+1 2 0 28 0.0 unique [] other sides {}
+1 3 0 29 0.0 unique [] other sides {}
+2 3 0 27 0.0 unique [] other sides {}
+dark and pale intersections [] []
+band
+0 1 3 99 0.03 unique ['oteody', 's'] other sides {'oteody': ['Pisces', 'Cancer', 'Leo', 'Libra', 'Sagittarius'], 's': ['Pisces', 'Scorpio']}
+0 2 6 109 0.055 unique ['cheey', 'dal', 'otor', 'sheo'] other sides {'cheey': ['Cancer', 'Leo', 'Virgo'], 'dal': ['Scorpio'], 'otor': [], 'sheo': []}
+0 3 3 109 0.028 unique ['oteedy', 'shol'] other sides {'oteedy': ['Pisces', 'Cancer'], 'shol': ['Cancer', 'Leo', 'Virgo']}
+1 2 6 111 0.054 unique ['or'] other sides {'or': ['Leo']}
+1 3 8 106 0.075 unique ['cheky', 'o', 'oteos', 'otey'] other sides {'cheky': [], 'o': ['Pisces', 'Gemini'], 'oteos': ['Pisces', 'Gemini', 'Cancer', 'Leo', 'Virgo', 'Libra', 'Scorpio'], 'otey': ['Pisces', 'Gemini', 'Cancer', 'Leo', 'Virgo', 'Libra', 'Sagittarius']}
+2 3 14 113 0.124 unique ['chal', 'cheol', 'cheor', 'dar', 'okaiin', 'okeo', 'okeodaly', 'otar', 'oteodar'] other sides {'chal': [], 'cheol': ['Gemini'], 'cheor': ['Cancer', 'Leo'], 'dar': ['Pisces', 'Gemini', 'Scorpio'], 'okaiin': ['Gemini'], 'okeo': [], 'okeodaly': [], 'otar': ['Pisces', 'Gemini', 'Libra'], 'oteodar': ['Cancer']}
+dark and pale intersections ['otaiin', 'oteedy', 'shol'] ['aiin', 'al', 'ar', 'daiin', 'or', 'oteey']
+hold-out
+Pisces [[], ['otaldar']] [[], ['otaly']]
+Cancer [[], []] [[], []]
+Leo [[], []] [[], ['otaly']]
+Virgo [[], []] [[], []]
+Libra [[], []] [[], []]
+Scorpio [[], []] [[], ['otaly']]
+Sagittarius [[], []] [[], []]
+Same and opposite [1, 3] as good 128 128 two-sided 0.5
+IT2a-n.txt
+Unordered paired halves, base and one edit in two alphabets
+f70v1 f71r 15 15 0 0 0 []
+f70v1 f71v 15 15 0 1 1 [('otolaiin', 'otalaiin')]
+f70v1 f72r1 15 15 0 1 1 [('okalal', 'okalam')]
+f71r f71v 15 15 0 0 0 []
+f71r f72r1 15 15 0 0 0 []
+f71v f72r1 15 15 0 0 1 []
+Readable and distinct in each sign [('Pisces', 30, 30), ('Aries', 30, 30), ('Taurus', 30, 30), ('Gemini', 29, 27), ('Cancer', 30, 30), ('Leo', 28, 28), ('Virgo', 29, 29), ('Libra', 30, 30), ('Scorpio', 29, 28), ('Sagittarius', 30, 27)]
+Pairs of signs. exact min/median/max (0, 0, 'Aries', 'Cancer') 0 (4, 7, 'Leo', 'Scorpio')
+maximum allowing all unknown and missing slots to help (4, 7, 'Leo', 'Scorpio')
+Crossing sequence
+[('Pisces', 'Aries', ['otaldar']), ('Aries', 'Taurus', []), ('Taurus', 'Gemini', ['okeeyary', 'otaraldy']), ('Gemini', 'Cancer', ['okalar']), ('Cancer', 'Leo', []), ('Leo', 'Virgo', []), ('Virgo', 'Libra', []), ('Libra', 'Scorpio', ['okedy']), ('Scorpio', 'Sagittarius', ['okeody', 'okeos', 'oky'])]
+Reading coverage out of 30 per sign [('Pisces', 30, 30), ('Aries', 30, 30), ('Taurus', 30, 30), ('Gemini', 29, 29), ('Cancer', 30, 30), ('Leo', 30, 28), ('Virgo', 30, 29), ('Libra', 30, 30), ('Scorpio', 30, 29), ('Sagittarius', 30, 30)]
+Real Chinese columns at same missing slots, first ten months, min/median/max 25 27 28
+Worst possible lower bound for any two 28-name columns 25
+slots [30, 15, 15, 15, 15, 29, 30, 30, 30, 30, 30, 30]
+caption
+0 1 0 30 0.0 unique [] other sides {}
+0 2 0 30 0.0 unique [] other sides {}
+0 3 0 30 0.0 unique [] other sides {}
+1 2 0 30 0.0 unique [] other sides {}
+1 3 0 30 0.0 unique [] other sides {}
+2 3 0 30 0.0 unique [] other sides {}
+dark and pale intersections [] []
+band
+0 1 5 106 0.047 unique ['oteody', 's'] other sides {'oteody': ['Pisces', 'Cancer', 'Leo', 'Libra', 'Sagittarius'], 's': ['Pisces', 'Libra']}
+0 2 10 111 0.09 unique ['aly', 'cheey', 'dal', 'sheo'] other sides {'aly': ['Leo', 'Scorpio', 'Sagittarius'], 'cheey': ['Cancer', 'Leo', 'Virgo'], 'dal': ['Pisces', 'Gemini', 'Scorpio'], 'sheo': []}
+0 3 7 113 0.062 unique ['oteedy', 'shol'] other sides {'oteedy': ['Pisces', 'Cancer'], 'shol': ['Cancer', 'Leo', 'Virgo']}
+1 2 9 117 0.077 unique ['okol', 'or', 'otal', 'oto'] other sides {'okol': [], 'or': ['Cancer', 'Leo', 'Virgo'], 'otal': ['Pisces', 'Gemini', 'Cancer'], 'oto': ['Libra', 'Sagittarius']}
+1 3 9 116 0.078 unique ['cheky', 'o', 'oteos', 'otey', 'sal'] other sides {'cheky': ['Cancer'], 'o': ['Pisces'], 'oteos': ['Pisces', 'Gemini', 'Cancer', 'Leo', 'Virgo', 'Libra', 'Scorpio'], 'otey': ['Pisces', 'Gemini', 'Leo', 'Virgo', 'Libra', 'Sagittarius'], 'sal': ['Pisces']}
+2 3 16 119 0.134 unique ['chal', 'cheol', 'cheor', 'okaiin', 'okeo', 'okeodaly', 'otam', 'otar', 'oteodar'] other sides {'chal': [], 'cheol': ['Gemini', 'Virgo'], 'cheor': ['Cancer', 'Leo'], 'okaiin': ['Gemini'], 'okeo': ['Gemini'], 'okeodaly': [], 'otam': [], 'otar': ['Pisces', 'Gemini', 'Libra', 'Scorpio'], 'oteodar': ['Cancer']}
+dark and pale intersections ['al', 'dar', 'otaiin', 'oteedy', 'oteey', 'otor', 'shol'] ['aiin', 'al', 'ar', 'daiin', 'okol', 'or', 'otal', 'oteey', 'oto']
+hold-out
+Pisces [[], ['otaldar']] [[], []]
+Cancer [[], []] [[], []]
+Leo [['okoly'], []] [[], []]
+Virgo [[], []] [[], []]
+Libra [[], []] [[], []]
+Scorpio [[], []] [[], []]
+Sagittarius [[], []] [[], []]
+Same and opposite [2, 0] as good 32 128 two-sided 0.5

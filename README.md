@@ -7,6 +7,7 @@ What could a reader have looked up in [Yale, Beinecke MS 408](https://collection
 1. [The blue root and the red moon](notes/01-blue-root.md) follows two photographs, f99v and f77v, into the adjoining pages.
 2. [The two bulls](notes/02-two-bulls.md) asks what an ancient text can leave behind in a later copy. It follows a rare word across the zodiac foldout and tests apparent keys against shuffled signs.
 3. [Could the script record Chinese sounds?](notes/03-sounds.md) tests two historical homophones, a Sanskrit false key and the effect of moving word boundaries.
+4. [A late copy of an earlier world](notes/04-copy.md) compares calendars, Indian half-signs and older traditions in later witnesses.
 
 ## Repeat the checks
 
@@ -16,6 +17,7 @@ Python 3.9 or later and its standard library are enough. From the repository roo
 python3 scripts/voynich_check.py
 python3 scripts/zodiac.py
 python3 scripts/dials.py
+python3 scripts/calendar_test.py
 ```
 
 These scripts read [public transcriptions](https://www.voynich.nu/transcr.html) over HTTPS. They also take local inputs as described in each file. A disagreement between transcriptions describes uncertainty about the same marks on one manuscript. The two readings are not independent sets of evidence.
