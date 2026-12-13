@@ -1,0 +1,189 @@
+ZL3b-n.txt
+Three potentially related inscriptions
+f57v 8 olkeedal
+f77v 3 olkeedal
+f108v 20 polkeedal
+---- Row effects
+  f89v2 1 okam chokam
+  f89v1 2 opololaiin opaldaiin
+  f99r 1 okary okary
+  f99v 1 otoldy oldy
+  f99v 2 oeeesary sary
+  f99v 2 oeeesary osary
+  f99v 2 sary osary
+  f100v 2 ykchochdy ykchdy
+  f100v 2 ykchochdy dchdy
+  f100v 2 ykchdy dchdy
+  f102v1 1 okeody okeody
+panels / rows / labels / pairs / matched / shuffle mean 13 40 173 370 11 4.217
+rotation mean / fraction >= observed 6.037012 0.0016955266955266956
+Leave f99v and f100v out
+panels / rows / labels / pairs / matched / shuffle mean 11 33 139 290 4 1.9899
+rotation mean / fraction >= observed 1.817232 0.0215007215007215
+sizes Counter({4: 9, 5: 7, 3: 6, 2: 5, 6: 4, 1: 3, 7: 3, 9: 2, 8: 1})
+Running text comparison P 224 lines
+{} 11 expected 13.774 fraction >= 0.74461
+{'unique': True} 9 expected 10.031 fraction >= 0.60879
+{'each': True} 7 expected 9.392 fraction >= 0.88481
+{'compress': True} 8 expected 11.125 fraction >= 0.78124
+Running text comparison H 1225 lines
+{} 11 expected 12.821 fraction >= 0.69563
+{'unique': True} 9 expected 8.881 fraction >= 0.50493
+{'each': True} 7 expected 9.557 fraction >= 0.89357
+{'compress': True} 8 expected 7.733 fraction >= 0.47642
+Running text comparison S 1084 lines
+{} 11 expected 19.02 fraction >= 0.95953
+{'unique': True} 9 expected 15.853 fraction >= 0.94911
+{'each': True} 7 expected 12.344 fraction >= 0.99037
+{'compress': True} 8 expected 16.958 fraction >= 0.98191
+---- Quire 20
+Distinct complete single-token labels of length >=3 427
+Q20 True paragraph True n 272 intact 0
+ptkf 243 24 p 150 17 unique tails 13 len>=6 [('f103v', 27, 'fcheody'), ('f108r', 24, 'folaiin'), ('f108v', 5, 'polaiin'), ('f108v', 20, 'polkeedal'), ('f112r', 19, 'polchdy'), ('f112r', 39, 'polkeedy'), ('f113r', 10, 'pcheody'), ('f113v', 10, 'polaiin'), ('f113v', 21, 'polaiin'), ('f113v', 45, 'polaiin')]
+firsts [('polaiin', 5), ('pcheor', 4), ('tchoky', 1), ('poldar', 1), ('fcheody', 1), ('pdal', 1), ('fodal', 1), ('pchor', 1), ('pokar', 1), ('folaiin', 1), ('polkeedal', 1), ('polchdy', 1), ('polkeedy', 1), ('tchor', 1), ('pcheody', 1), ('tokary', 1), ('kcheor', 1)]
+Q20 True paragraph False n 773 intact 62
+ptkf 40 2 p 6 1 unique tails 2 len>=6 [('f116r', 19, 'porchey')]
+Q20 False paragraph True n 418 intact 8
+ptkf 347 30 p 174 17 unique tails 14 len>=6 [('f41v', 2, 'pcheody'), ('f79r', 26, 'polaiin'), ('f81r', 16, 'polchdy'), ('f82r', 11, 'kolchdy'), ('f90v2', 5, 'tcheody'), ('f99r', 15, 'pcheody'), ('f102r1', 3, 'polaiin')]
+firsts [('pchor', 5), ('tchor', 4), ('kchor', 2), ('pcheody', 2), ('polshy', 2), ('polaiin', 2), ('poror', 1), ('toror', 1), ('toees', 1), ('tchoky', 1), ('toeedy', 1), ('pokain', 1), ('polchdy', 1), ('kolchdy', 1), ('tokol', 1), ('pdar', 1), ('polky', 1), ('tcheody', 1), ('pcheor', 1)]
+Q20 False paragraph False n 2481 intact 204
+ptkf 244 31 p 37 1 unique tails 14 len>=6 [('f51r', 5, 'tcheody'), ('f58r', 6, 'torchey'), ('f58v', 36, 'tcheody'), ('f88r', 29, 'korchey')]
+1 obs 24 expected 26.18944771939911 movable 362 as good 0.9171155143806468
+2 obs 24 expected 24.495848925848925 movable 302 as good 0.711306132970496
+---- Picture pairs
+herbal docs 128
+11 f88r f90r2 False 95 [0.532, 0.268]
+22 f88v f94v False 6 [0.583, 0.75]
+25 f89r1 f57r False 6 [0.083, 0.083]
+28 f89r1 f30r False 95 [0.779, 0.479]
+31 f89r1 f33r False 20 [0.475, 0.525]
+35 f89r2 f35v False 95 [0.763, 0.668]
+50 f89v2 f10v False 95 [0.963, 0.984]
+54 look for chokam f48v found False [] near []
+54 f89v2 f48v True 6 [0.25, 0.083]
+56 f89v2 f24r False 95 [0.047, 0.163]
+61 look for daseky f48r found False [] near []
+61 f89v2 f48r True 6 [0.917, 0.917]
+80 f99r f51r False 95 [0.089, 0.1]
+94 f99r f96v False 95 [0.932, 0.511]
+95 f99v f44r False 95 [0.805, 0.795]
+110 f99v f34v False 20 [0.725, 0.625]
+116 f100r f96v False 95 [0.953, 0.889]
+133 f100v f13v False 95 [0.911, 0.921]
+136 f100v f90v2 False 95 [0.026, 0.037]
+150 f101r f30v False 95 [0.895, 0.774]
+155 f101r f49r False 95 [0.384, 0.447]
+168 f101r f4v False 95 [0.195, 0.216]
+188 f101v f37r False 95 [0.868, 0.942]
+203 f102r1 f37v True 95 [0.774, 0.858]
+204 f102r1 f1v True 95 [0.453, 0.605]
+205 f102r2 f47v True 95 [0.595, 0.595]
+206 f102r2 f32v True 95 [0.737, 0.868]
+209 f102r2 f53r False 95 [0.921, 0.847]
+212 look for koldarod f18v found False [] near []
+212 f102r2 f18v True 95 [0.853, 0.858]
+213 look for odalydary f23r found False [] near []
+213 f102r2 f23r True 95 [0.816, 0.805]
+225 f102v2 f36r False 95 [0.832, 0.816]
+240 look for loralody f19r found False [] near []
+240 f102v1 f19r True 95 [0.774, 0.942]
+strong True 9 mean percentile of rank from top [(0.685, 0.774), (0.726, 0.858)]
+strong False 21 mean percentile of rank from top [(0.608, 0.763), (0.564, 0.625)]
+strong None 30 mean percentile of rank from top [(0.631, 0.768), (0.612, 0.709)]
+IT2a-n.txt
+Three potentially related inscriptions
+f57v 8 olkchdal
+f77v 3 olkeedal
+f108v 20 polkeedal
+---- Row effects
+  f89v2 1 okam chokam
+  f89v1 2 opololaiin opaldaiin
+  f99r 1 okary okary
+  f99v 1 otoldy oldy
+  f99v 2 oeeesary osary
+  f100v 2 ykchochdy ykchdy
+  f100v 2 ykchochdy dchdy
+  f100v 2 ykchdy dchdy
+  f101v 1 sairaly soraly
+  f101v 1 orar otorar
+  f102v1 1 ykeody okeody
+panels / rows / labels / pairs / matched / shuffle mean 13 40 186 421 11 4.5869
+rotation mean / fraction >= observed 5.504963 8.66836566633727e-06
+Leave f99v and f100v out
+panels / rows / labels / pairs / matched / shuffle mean 11 33 152 341 6 2.9122
+rotation mean / fraction >= observed 2.475659 8.451656524678837e-05
+sizes Counter({3: 9, 4: 8, 5: 7, 6: 6, 8: 4, 2: 2, 9: 2, 1: 2})
+Running text comparison P 224 lines
+{} 11 expected 14.87 fraction >= 0.81684
+{'unique': True} 10 expected 10.463 fraction >= 0.55276
+{'each': True} 8 expected 10.205 fraction >= 0.85967
+{'compress': True} 8 expected 11.805 fraction >= 0.82726
+Running text comparison H 1225 lines
+{} 11 expected 13.454 fraction >= 0.74752
+{'unique': True} 10 expected 9.272 fraction >= 0.43967
+{'each': True} 8 expected 9.956 fraction >= 0.83241
+{'compress': True} 8 expected 7.783 fraction >= 0.4833
+Running text comparison S 1083 lines
+{} 11 expected 19.833 fraction >= 0.97252
+{'unique': True} 10 expected 16.276 fraction >= 0.92983
+{'each': True} 8 expected 12.917 fraction >= 0.98264
+{'compress': True} 8 expected 17.665 fraction >= 0.98767
+---- Quire 20
+Distinct complete single-token labels of length >=3 430
+Q20 True paragraph True n 287 intact 0
+ptkf 249 24 p 152 19 unique tails 13 len>=6 [('f103v', 27, 'pcheody'), ('f107v', 37, 'poraiin'), ('f108r', 24, 'folaiin'), ('f108v', 5, 'polaiin'), ('f108v', 20, 'polkeedal'), ('f112r', 19, 'polchdy'), ('f113r', 10, 'pcheody'), ('f113v', 10, 'polaiin'), ('f113v', 13, 'poraiin'), ('f113v', 21, 'polaiin')]
+firsts [('polaiin', 5), ('pcheor', 4), ('pcheody', 2), ('poraiin', 2), ('tchoky', 1), ('pdal', 1), ('fodal', 1), ('poral', 1), ('pokar', 1), ('folaiin', 1), ('porol', 1), ('polkeedal', 1), ('polchdy', 1), ('tokary', 1), ('kcheor', 1)]
+Q20 True paragraph False n 793 intact 61
+ptkf 43 2 p 8 1 unique tails 2 len>=6 []
+Q20 False paragraph True n 480 intact 14
+ptkf 375 21 p 185 13 unique tails 16 len>=6 [('f29r', 1, 'poraiin'), ('f41v', 2, 'pcheody'), ('f79r', 26, 'polaiin'), ('f81r', 16, 'polchdy'), ('f82r', 11, 'kolchdy'), ('f86v6', 30, 'polkchy'), ('f90v2', 5, 'tcheody'), ('f99r', 15, 'pcheody'), ('f102r1', 3, 'polaiin')]
+firsts [('pcheody', 2), ('polaiin', 2), ('poror', 1), ('toror', 1), ('poraiin', 1), ('toees', 1), ('korary', 1), ('tchoky', 1), ('toeedy', 1), ('pokain', 1), ('pykedy', 1), ('polchdy', 1), ('kolchdy', 1), ('tokol', 1), ('pdal', 1), ('polky', 1), ('polkchy', 1), ('tcheody', 1), ('pcheor', 1)]
+Q20 False paragraph False n 2539 intact 196
+ptkf 242 17 p 33 0 unique tails 10 len>=6 [('f51r', 5, 'tcheody'), ('f58v', 36, 'tcheody')]
+1 obs 24 expected 25.718699258431663 movable 360 as good 0.7907837549302911
+2 obs 24 expected 25.10443843210263 movable 310 as good 0.7667194892609959
+---- Picture pairs
+herbal docs 128
+11 f88r f90r2 False 95 [0.237, 0.184]
+22 f88v f94v False 6 [0.417, 0.417]
+25 f89r1 f57r False 6 [0.083, 0.083]
+28 f89r1 f30r False 95 [0.595, 0.521]
+31 f89r1 f33r False 20 [0.625, 0.675]
+35 f89r2 f35v False 95 [0.505, 0.247]
+50 f89v2 f10v False 95 [0.984, 0.995]
+54 look for chokam f48v found False ['f49v', 'f52r'] near []
+54 f89v2 f48v True 6 [0.25, 0.583]
+56 f89v2 f24r False 95 [0.163, 0.363]
+61 look for dareky f48r found False [] near []
+61 f89v2 f48r True 6 [0.75, 0.917]
+80 f99r f51r False 95 [0.026, 0.121]
+94 f99r f96v False 95 [0.732, 0.321]
+95 f99v f44r False 95 [0.468, 0.5]
+110 f99v f34v False 20 [0.825, 0.975]
+116 f100r f96v False 95 [0.805, 0.805]
+133 f100v f13v False 95 [0.816, 0.858]
+136 f100v f90v2 False 95 [0.037, 0.005]
+150 f101r f30v False 95 [0.921, 0.963]
+155 f101r f49r False 95 [0.195, 0.289]
+168 f101r f4v False 95 [0.089, 0.089]
+188 f101v f37r False 95 [0.616, 0.595]
+203 f102r1 f37v True 95 [0.395, 0.7]
+204 f102r1 f1v True 95 [0.805, 0.868]
+205 f102r2 f47v True 95 [0.563, 0.679]
+206 f102r2 f32v True 95 [0.426, 0.595]
+209 f102r2 f53r False 95 [0.974, 0.974]
+212 look for koldarod f18v found False [] near []
+212 f102r2 f18v True 95 [0.953, 0.953]
+213 look for odalydary f23r found False [] near []
+213 f102r2 f23r True 95 [0.795, 0.826]
+225 f102v2 f36r False 95 [0.837, 0.911]
+240 look for loralody f19r found False [] near []
+240 f102v1 f19r True 95 [0.858, 0.953]
+strong True 9 mean percentile of rank from top [(0.644, 0.75), (0.786, 0.826)]
+strong False 21 mean percentile of rank from top [(0.521, 0.595), (0.519, 0.5)]
+strong None 30 mean percentile of rank from top [(0.558, 0.605), (0.599, 0.635)]
+RF1b-er.txt
+Three potentially related inscriptions
+f57v 8 olkchdal
+f77v 3 olkeedal
+f108v 20 polkeedal

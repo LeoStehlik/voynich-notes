@@ -8,6 +8,7 @@ What could a reader have looked up in [Yale, Beinecke MS 408](https://collection
 2. [The two bulls](notes/02-two-bulls.md) asks what an ancient text can leave behind in a later copy. It follows a rare word across the zodiac foldout and tests apparent keys against shuffled signs.
 3. [Could the script record Chinese sounds?](notes/03-sounds.md) tests two historical homophones, a Sanskrit false key and the effect of moving word boundaries.
 4. [A late copy of an earlier world](notes/04-copy.md) compares calendars, Indian half-signs and older traditions in later witnesses.
+5. [How would someone use this book?](notes/05-reference.md) follows the two photographed pages into possible indexes and other illustrations.
 
 ## Repeat the checks
 
@@ -18,6 +19,7 @@ python3 scripts/voynich_check.py
 python3 scripts/zodiac.py
 python3 scripts/dials.py
 python3 scripts/calendar_test.py
+python3 scripts/reference_book.py
 ```
 
 These scripts read [public transcriptions](https://www.voynich.nu/transcr.html) over HTTPS. They also take local inputs as described in each file. A disagreement between transcriptions describes uncertainty about the same marks on one manuscript. The two readings are not independent sets of evidence.
@@ -26,7 +28,7 @@ The English labels for manuscript sections follow the illustrations. Historical 
 
 ## The sound tests
 
-Run `python3 scripts/sounds.py` from the repository root. Compare the output with [the saved run](results/sounds.txt). Four hundred years of scribal variation could change the result of a sound comparison. The script tests particular spellings under stated assumptions.
+Run `python3 scripts/sounds.py` from the repository root. Compare the output with [the saved run](results/sounds.txt). Centuries of scribal variation could change the result of a sound comparison. The script tests particular spellings under stated assumptions.
 
 * [data408.py](scripts/data408.py) records file URLs and SHA-256 digests. For an offline rerun, place the five files under the exact input filenames in one directory and supply `--data path/to/directory`. A changed file triggers an error. For the two versioned sources, use the indicated commits. No third-party corpus is included in this repository.
 * Transcription codes ZL, IT and RF refer to the specific releases in the [catalogue](https://www.voynich.nu/transcr.html). The main comparison joins uncertain spaces within words. The second inventory run separates them. Matched counts take the minimum number of occurrences of each lowercase form on the same panel, numbered record and record type in both IT and ZL. A record may contain more than one word. An identical record means identical normalized token sequences, after removal of comments and structural markers.
